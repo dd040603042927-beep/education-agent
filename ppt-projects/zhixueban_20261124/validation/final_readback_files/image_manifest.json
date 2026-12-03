@@ -1,0 +1,1241 @@
+[
+  {
+    "index": 1,
+    "filename": "image3.png",
+    "original_filename": "image3.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image3.png",
+    "content_type": "image/png",
+    "display_left_emu": 635,
+    "display_top_emu": 830580,
+    "display_width_emu": 12191365,
+    "display_height_emu": 5150485,
+    "display_width_in": 13.3326,
+    "display_height_in": 5.6326,
+    "display_ratio": 2.367032,
+    "pixel_width": 1716,
+    "pixel_height": 748,
+    "pixel_ratio": 2.294118,
+    "occurrences": [
+      {
+        "slide_index": 1,
+        "shape_name": "Image 1",
+        "display_left_emu": 635,
+        "display_top_emu": 830580,
+        "display_width_emu": 12191365,
+        "display_height_emu": 5150485,
+        "display_width_in": 13.3326,
+        "display_height_in": 5.6326,
+        "display_ratio": 2.367032
+      },
+      {
+        "slide_index": 6,
+        "shape_name": "Image 1",
+        "display_left_emu": 954615,
+        "display_top_emu": 1046997,
+        "display_width_emu": 10444905,
+        "display_height_emu": 4559935,
+        "display_width_in": 11.4227,
+        "display_height_in": 4.9868,
+        "display_ratio": 2.290582
+      },
+      {
+        "slide_index": 11,
+        "shape_name": "Image 0",
+        "display_left_emu": 188914,
+        "display_top_emu": 1998027,
+        "display_width_emu": 12054205,
+        "display_height_emu": 4859973,
+        "display_width_in": 13.1826,
+        "display_height_in": 5.3149,
+        "display_ratio": 2.480303
+      }
+    ],
+    "usage_count": 3,
+    "display_ratio_variants": [
+      2.290582,
+      2.367032,
+      2.480303
+    ]
+  },
+  {
+    "index": 2,
+    "filename": "image4.png",
+    "original_filename": "image4.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image4.png",
+    "content_type": "image/png",
+    "display_left_emu": 5670550,
+    "display_top_emu": 932180,
+    "display_width_emu": 7790180,
+    "display_height_emu": 4382135,
+    "display_width_in": 8.5194,
+    "display_height_in": 4.7924,
+    "display_ratio": 1.777713,
+    "pixel_width": 1228,
+    "pixel_height": 691,
+    "pixel_ratio": 1.777135,
+    "occurrences": [
+      {
+        "slide_index": 1,
+        "shape_name": "Image 2",
+        "display_left_emu": 5670550,
+        "display_top_emu": 932180,
+        "display_width_emu": 7790180,
+        "display_height_emu": 4382135,
+        "display_width_in": 8.5194,
+        "display_height_in": 4.7924,
+        "display_ratio": 1.777713
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      1.777713
+    ]
+  },
+  {
+    "index": 3,
+    "filename": "image7.png",
+    "original_filename": "image7.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image7.png",
+    "content_type": "image/png",
+    "display_left_emu": 8544560,
+    "display_top_emu": 226695,
+    "display_width_emu": 3445510,
+    "display_height_emu": 2959100,
+    "display_width_in": 3.7681,
+    "display_height_in": 3.2361,
+    "display_ratio": 1.164378,
+    "pixel_width": 439,
+    "pixel_height": 377,
+    "pixel_ratio": 1.164456,
+    "occurrences": [
+      {
+        "slide_index": 2,
+        "shape_name": "Image 1",
+        "display_left_emu": 8544560,
+        "display_top_emu": 226695,
+        "display_width_emu": 3445510,
+        "display_height_emu": 2959100,
+        "display_width_in": 3.7681,
+        "display_height_in": 3.2361,
+        "display_ratio": 1.164378
+      },
+      {
+        "slide_index": 5,
+        "shape_name": "Image 1",
+        "display_left_emu": 8544560,
+        "display_top_emu": 226695,
+        "display_width_emu": 3445510,
+        "display_height_emu": 2959100,
+        "display_width_in": 3.7681,
+        "display_height_in": 3.2361,
+        "display_ratio": 1.164378
+      }
+    ],
+    "usage_count": 2,
+    "display_ratio_variants": [
+      1.164378
+    ]
+  },
+  {
+    "index": 4,
+    "filename": "image6.png",
+    "original_filename": "image6.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image6.png",
+    "content_type": "image/png",
+    "display_left_emu": 167640,
+    "display_top_emu": 4953000,
+    "display_width_emu": 1951990,
+    "display_height_emu": 1690370,
+    "display_width_in": 2.1347,
+    "display_height_in": 1.8486,
+    "display_ratio": 1.154771,
+    "pixel_width": 798,
+    "pixel_height": 691,
+    "pixel_ratio": 1.154848,
+    "occurrences": [
+      {
+        "slide_index": 2,
+        "shape_name": "Image 0",
+        "display_left_emu": 167640,
+        "display_top_emu": 4953000,
+        "display_width_emu": 1951990,
+        "display_height_emu": 1690370,
+        "display_width_in": 2.1347,
+        "display_height_in": 1.8486,
+        "display_ratio": 1.154771
+      },
+      {
+        "slide_index": 5,
+        "shape_name": "Image 0",
+        "display_left_emu": 167640,
+        "display_top_emu": 4953000,
+        "display_width_emu": 1951990,
+        "display_height_emu": 1690370,
+        "display_width_in": 2.1347,
+        "display_height_in": 1.8486,
+        "display_ratio": 1.154771
+      },
+      {
+        "slide_index": 14,
+        "shape_name": "Image 0",
+        "display_left_emu": 6670578,
+        "display_top_emu": -444085,
+        "display_width_emu": 5062220,
+        "display_height_emu": 4384040,
+        "display_width_in": 5.5361,
+        "display_height_in": 4.7944,
+        "display_ratio": 1.154693
+      },
+      {
+        "slide_index": 14,
+        "shape_name": "Image 3",
+        "display_left_emu": 1185545,
+        "display_top_emu": 4703127,
+        "display_width_emu": 2080895,
+        "display_height_emu": 1802130,
+        "display_width_in": 2.2757,
+        "display_height_in": 1.9708,
+        "display_ratio": 1.154686
+      }
+    ],
+    "usage_count": 4,
+    "display_ratio_variants": [
+      1.154686,
+      1.154693,
+      1.154771
+    ]
+  },
+  {
+    "index": 5,
+    "filename": "image12.png",
+    "original_filename": "image12.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image12.png",
+    "content_type": "image/png",
+    "display_left_emu": 10419715,
+    "display_top_emu": 256540,
+    "display_width_emu": 1314450,
+    "display_height_emu": 257175,
+    "display_width_in": 1.4375,
+    "display_height_in": 0.2812,
+    "display_ratio": 5.111111,
+    "pixel_width": 138,
+    "pixel_height": 27,
+    "pixel_ratio": 5.111111,
+    "occurrences": [
+      {
+        "slide_index": 3,
+        "shape_name": "Image 4",
+        "display_left_emu": 10419715,
+        "display_top_emu": 256540,
+        "display_width_emu": 1314450,
+        "display_height_emu": 257175,
+        "display_width_in": 1.4375,
+        "display_height_in": 0.2812,
+        "display_ratio": 5.111111
+      },
+      {
+        "slide_index": 4,
+        "shape_name": "Image 1",
+        "display_left_emu": 10419715,
+        "display_top_emu": 256540,
+        "display_width_emu": 1314450,
+        "display_height_emu": 257175,
+        "display_width_in": 1.4375,
+        "display_height_in": 0.2812,
+        "display_ratio": 5.111111
+      },
+      {
+        "slide_index": 6,
+        "shape_name": "Image 2",
+        "display_left_emu": 10200640,
+        "display_top_emu": 254000,
+        "display_width_emu": 1314450,
+        "display_height_emu": 257175,
+        "display_width_in": 1.4375,
+        "display_height_in": 0.2812,
+        "display_ratio": 5.111111
+      },
+      {
+        "slide_index": 7,
+        "shape_name": "Image 1",
+        "display_left_emu": 10419715,
+        "display_top_emu": 256540,
+        "display_width_emu": 1314450,
+        "display_height_emu": 257175,
+        "display_width_in": 1.4375,
+        "display_height_in": 0.2812,
+        "display_ratio": 5.111111
+      },
+      {
+        "slide_index": 10,
+        "shape_name": "Image 1",
+        "display_left_emu": 10419715,
+        "display_top_emu": 256540,
+        "display_width_emu": 1314450,
+        "display_height_emu": 257175,
+        "display_width_in": 1.4375,
+        "display_height_in": 0.2812,
+        "display_ratio": 5.111111
+      },
+      {
+        "slide_index": 11,
+        "shape_name": "Image 6",
+        "display_left_emu": 10200640,
+        "display_top_emu": 50482,
+        "display_width_emu": 1314450,
+        "display_height_emu": 257175,
+        "display_width_in": 1.4375,
+        "display_height_in": 0.2812,
+        "display_ratio": 5.111111
+      }
+    ],
+    "usage_count": 6,
+    "display_ratio_variants": [
+      5.111111
+    ]
+  },
+  {
+    "index": 6,
+    "filename": "image8.png",
+    "original_filename": "image8.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image8.png",
+    "content_type": "image/png",
+    "display_left_emu": 480695,
+    "display_top_emu": 1831340,
+    "display_width_emu": 2868295,
+    "display_height_emu": 4530090,
+    "display_width_in": 3.1368,
+    "display_height_in": 4.9542,
+    "display_ratio": 0.633165,
+    "pixel_width": 452,
+    "pixel_height": 714,
+    "pixel_ratio": 0.633053,
+    "occurrences": [
+      {
+        "slide_index": 3,
+        "shape_name": "Image 0",
+        "display_left_emu": 480695,
+        "display_top_emu": 1831340,
+        "display_width_emu": 2868295,
+        "display_height_emu": 4530090,
+        "display_width_in": 3.1368,
+        "display_height_in": 4.9542,
+        "display_ratio": 0.633165
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      0.633165
+    ]
+  },
+  {
+    "index": 7,
+    "filename": "image9.png",
+    "original_filename": "image9.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image9.png",
+    "content_type": "image/png",
+    "display_left_emu": 3297555,
+    "display_top_emu": 1831340,
+    "display_width_emu": 2868295,
+    "display_height_emu": 4530090,
+    "display_width_in": 3.1368,
+    "display_height_in": 4.9542,
+    "display_ratio": 0.633165,
+    "pixel_width": 452,
+    "pixel_height": 714,
+    "pixel_ratio": 0.633053,
+    "occurrences": [
+      {
+        "slide_index": 3,
+        "shape_name": "Image 1",
+        "display_left_emu": 3297555,
+        "display_top_emu": 1831340,
+        "display_width_emu": 2868295,
+        "display_height_emu": 4530090,
+        "display_width_in": 3.1368,
+        "display_height_in": 4.9542,
+        "display_ratio": 0.633165
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      0.633165
+    ]
+  },
+  {
+    "index": 8,
+    "filename": "image10.png",
+    "original_filename": "image10.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image10.png",
+    "content_type": "image/png",
+    "display_left_emu": 6114415,
+    "display_top_emu": 1831340,
+    "display_width_emu": 2868295,
+    "display_height_emu": 4530090,
+    "display_width_in": 3.1368,
+    "display_height_in": 4.9542,
+    "display_ratio": 0.633165,
+    "pixel_width": 452,
+    "pixel_height": 714,
+    "pixel_ratio": 0.633053,
+    "occurrences": [
+      {
+        "slide_index": 3,
+        "shape_name": "Image 2",
+        "display_left_emu": 6114415,
+        "display_top_emu": 1831340,
+        "display_width_emu": 2868295,
+        "display_height_emu": 4530090,
+        "display_width_in": 3.1368,
+        "display_height_in": 4.9542,
+        "display_ratio": 0.633165
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      0.633165
+    ]
+  },
+  {
+    "index": 9,
+    "filename": "image11.png",
+    "original_filename": "image11.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image11.png",
+    "content_type": "image/png",
+    "display_left_emu": 8931275,
+    "display_top_emu": 1831340,
+    "display_width_emu": 2868295,
+    "display_height_emu": 4530090,
+    "display_width_in": 3.1368,
+    "display_height_in": 4.9542,
+    "display_ratio": 0.633165,
+    "pixel_width": 452,
+    "pixel_height": 714,
+    "pixel_ratio": 0.633053,
+    "occurrences": [
+      {
+        "slide_index": 3,
+        "shape_name": "Image 3",
+        "display_left_emu": 8931275,
+        "display_top_emu": 1831340,
+        "display_width_emu": 2868295,
+        "display_height_emu": 4530090,
+        "display_width_in": 3.1368,
+        "display_height_in": 4.9542,
+        "display_ratio": 0.633165
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      0.633165
+    ]
+  },
+  {
+    "index": 10,
+    "filename": "image14.png",
+    "original_filename": "image14.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image14.png",
+    "content_type": "image/png",
+    "display_left_emu": 7809865,
+    "display_top_emu": 1704340,
+    "display_width_emu": 2609850,
+    "display_height_emu": 1295400,
+    "display_width_in": 2.8542,
+    "display_height_in": 1.4167,
+    "display_ratio": 2.014706,
+    "pixel_width": 274,
+    "pixel_height": 136,
+    "pixel_ratio": 2.014706,
+    "occurrences": [
+      {
+        "slide_index": 4,
+        "shape_name": "Image 0",
+        "display_left_emu": 7809865,
+        "display_top_emu": 1704340,
+        "display_width_emu": 2609850,
+        "display_height_emu": 1295400,
+        "display_width_in": 2.8542,
+        "display_height_in": 1.4167,
+        "display_ratio": 2.014706
+      },
+      {
+        "slide_index": 7,
+        "shape_name": "Image 0",
+        "display_left_emu": 7809865,
+        "display_top_emu": 1703370,
+        "display_width_emu": 2609850,
+        "display_height_emu": 1295400,
+        "display_width_in": 2.8542,
+        "display_height_in": 1.4167,
+        "display_ratio": 2.014706
+      },
+      {
+        "slide_index": 10,
+        "shape_name": "Image 0",
+        "display_left_emu": 7809865,
+        "display_top_emu": 1703370,
+        "display_width_emu": 2609850,
+        "display_height_emu": 1295400,
+        "display_width_in": 2.8542,
+        "display_height_in": 1.4167,
+        "display_ratio": 2.014706
+      }
+    ],
+    "usage_count": 3,
+    "display_ratio_variants": [
+      2.014706
+    ]
+  },
+  {
+    "index": 11,
+    "filename": "image15.png",
+    "original_filename": "image15.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image15.png",
+    "content_type": "image/png",
+    "display_left_emu": 1089812,
+    "display_top_emu": 143510,
+    "display_width_emu": 6061710,
+    "display_height_emu": 883920,
+    "display_width_in": 6.6292,
+    "display_height_in": 0.9667,
+    "display_ratio": 6.857759,
+    "pixel_width": 362,
+    "pixel_height": 58,
+    "pixel_ratio": 6.241379,
+    "occurrences": [
+      {
+        "slide_index": 6,
+        "shape_name": "Image 0",
+        "display_left_emu": 1089812,
+        "display_top_emu": 143510,
+        "display_width_emu": 6061710,
+        "display_height_emu": 883920,
+        "display_width_in": 6.6292,
+        "display_height_in": 0.9667,
+        "display_ratio": 6.857759
+      },
+      {
+        "slide_index": 12,
+        "shape_name": "Image 0",
+        "display_left_emu": 3959860,
+        "display_top_emu": 230168,
+        "display_width_emu": 7550785,
+        "display_height_emu": 984250,
+        "display_width_in": 8.2576,
+        "display_height_in": 1.0764,
+        "display_ratio": 7.671613
+      },
+      {
+        "slide_index": 14,
+        "shape_name": "Image 1",
+        "display_left_emu": 210185,
+        "display_top_emu": 654050,
+        "display_width_emu": 6112510,
+        "display_height_emu": 883920,
+        "display_width_in": 6.6847,
+        "display_height_in": 0.9667,
+        "display_ratio": 6.91523
+      }
+    ],
+    "usage_count": 3,
+    "display_ratio_variants": [
+      6.857759,
+      6.91523,
+      7.671613
+    ]
+  },
+  {
+    "index": 12,
+    "filename": "image16.png",
+    "original_filename": "image16.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image16.png",
+    "content_type": "image/png",
+    "display_left_emu": -8644,
+    "display_top_emu": 4017072,
+    "display_width_emu": 6245268,
+    "display_height_emu": 3482093,
+    "display_width_in": 6.8299,
+    "display_height_in": 3.8081,
+    "display_ratio": 1.793539,
+    "pixel_width": 2276,
+    "pixel_height": 1269,
+    "pixel_ratio": 1.793538,
+    "occurrences": [
+      {
+        "slide_index": 6,
+        "shape_name": "图片 10",
+        "display_left_emu": -8644,
+        "display_top_emu": 4017072,
+        "display_width_emu": 6245268,
+        "display_height_emu": 3482093,
+        "display_width_in": 6.8299,
+        "display_height_in": 3.8081,
+        "display_ratio": 1.793539
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      1.793539
+    ]
+  },
+  {
+    "index": 13,
+    "filename": "image17.png",
+    "original_filename": "image17.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image17.png",
+    "content_type": "image/png",
+    "display_left_emu": 6746869,
+    "display_top_emu": 4017072,
+    "display_width_emu": 5445131,
+    "display_height_emu": 3793371,
+    "display_width_in": 5.9549,
+    "display_height_in": 4.1485,
+    "display_ratio": 1.435433,
+    "pixel_width": 1823,
+    "pixel_height": 1270,
+    "pixel_ratio": 1.435433,
+    "occurrences": [
+      {
+        "slide_index": 6,
+        "shape_name": "图片 12",
+        "display_left_emu": 6746869,
+        "display_top_emu": 4017072,
+        "display_width_emu": 5445131,
+        "display_height_emu": 3793371,
+        "display_width_in": 5.9549,
+        "display_height_in": 4.1485,
+        "display_ratio": 1.435433
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      1.435433
+    ]
+  },
+  {
+    "index": 14,
+    "filename": "image18.png",
+    "original_filename": "image18.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image18.png",
+    "content_type": "image/png",
+    "display_left_emu": 10406380,
+    "display_top_emu": -2811780,
+    "display_width_emu": 4383405,
+    "display_height_emu": 4383405,
+    "display_width_in": 4.7938,
+    "display_height_in": 4.7938,
+    "display_ratio": 1.0,
+    "pixel_width": 275,
+    "pixel_height": 275,
+    "pixel_ratio": 1.0,
+    "occurrences": [
+      {
+        "slide_index": 8,
+        "shape_name": "Image 6",
+        "display_left_emu": 10406380,
+        "display_top_emu": -2811780,
+        "display_width_emu": 4383405,
+        "display_height_emu": 4383405,
+        "display_width_in": 4.7938,
+        "display_height_in": 4.7938,
+        "display_ratio": 1.0
+      },
+      {
+        "slide_index": 8,
+        "shape_name": "Image 0",
+        "display_left_emu": 4510405,
+        "display_top_emu": 2032635,
+        "display_width_emu": 3282315,
+        "display_height_emu": 3282315,
+        "display_width_in": 3.5896,
+        "display_height_in": 3.5896,
+        "display_ratio": 1.0
+      },
+      {
+        "slide_index": 8,
+        "shape_name": "Image 7",
+        "display_left_emu": -2743200,
+        "display_top_emu": 3111500,
+        "display_width_emu": 4383405,
+        "display_height_emu": 4383405,
+        "display_width_in": 4.7938,
+        "display_height_in": 4.7938,
+        "display_ratio": 1.0
+      },
+      {
+        "slide_index": 8,
+        "shape_name": "Image 5",
+        "display_left_emu": 5520055,
+        "display_top_emu": 3111500,
+        "display_width_emu": 1179830,
+        "display_height_emu": 1179830,
+        "display_width_in": 1.2903,
+        "display_height_in": 1.2903,
+        "display_ratio": 1.0
+      }
+    ],
+    "usage_count": 4,
+    "display_ratio_variants": [
+      1.0
+    ]
+  },
+  {
+    "index": 15,
+    "filename": "image19.png",
+    "original_filename": "image19.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image19.png",
+    "content_type": "image/png",
+    "display_left_emu": 934085,
+    "display_top_emu": 1249045,
+    "display_width_emu": 5066030,
+    "display_height_emu": 2541905,
+    "display_width_in": 5.5403,
+    "display_height_in": 2.7799,
+    "display_ratio": 1.993005,
+    "pixel_width": 798,
+    "pixel_height": 400,
+    "pixel_ratio": 1.995,
+    "occurrences": [
+      {
+        "slide_index": 8,
+        "shape_name": "Image 4",
+        "display_left_emu": 934085,
+        "display_top_emu": 1249045,
+        "display_width_emu": 5066030,
+        "display_height_emu": 2541905,
+        "display_width_in": 5.5403,
+        "display_height_in": 2.7799,
+        "display_ratio": 1.993005
+      },
+      {
+        "slide_index": 8,
+        "shape_name": "Image 2",
+        "display_left_emu": 6184900,
+        "display_top_emu": 1250950,
+        "display_width_emu": 5066030,
+        "display_height_emu": 2541905,
+        "display_width_in": 5.5403,
+        "display_height_in": 2.7799,
+        "display_ratio": 1.993005
+      },
+      {
+        "slide_index": 8,
+        "shape_name": "Image 3",
+        "display_left_emu": 934085,
+        "display_top_emu": 3866515,
+        "display_width_emu": 5066030,
+        "display_height_emu": 2541905,
+        "display_width_in": 5.5403,
+        "display_height_in": 2.7799,
+        "display_ratio": 1.993005
+      },
+      {
+        "slide_index": 8,
+        "shape_name": "Image 1",
+        "display_left_emu": 6184900,
+        "display_top_emu": 3866515,
+        "display_width_emu": 5066030,
+        "display_height_emu": 2541905,
+        "display_width_in": 5.5403,
+        "display_height_in": 2.7799,
+        "display_ratio": 1.993005
+      }
+    ],
+    "usage_count": 4,
+    "display_ratio_variants": [
+      1.993005
+    ]
+  },
+  {
+    "index": 16,
+    "filename": "image21.png",
+    "original_filename": "image21.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image21.png",
+    "content_type": "image/png",
+    "display_left_emu": -304800,
+    "display_top_emu": 44132,
+    "display_width_emu": 6280785,
+    "display_height_emu": 3422650,
+    "display_width_in": 6.8688,
+    "display_height_in": 3.7431,
+    "display_ratio": 1.835065,
+    "pixel_width": 989,
+    "pixel_height": 539,
+    "pixel_ratio": 1.834879,
+    "occurrences": [
+      {
+        "slide_index": 11,
+        "shape_name": "Image 2",
+        "display_left_emu": -304800,
+        "display_top_emu": 44132,
+        "display_width_emu": 6280785,
+        "display_height_emu": 3422650,
+        "display_width_in": 6.8688,
+        "display_height_in": 3.7431,
+        "display_ratio": 1.835065
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      1.835065
+    ]
+  },
+  {
+    "index": 17,
+    "filename": "image20.jpg",
+    "original_filename": "image20.jpg",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".jpg",
+    "source_target": "ppt/media/image20.jpg",
+    "content_type": "image/jpg",
+    "display_left_emu": -635,
+    "display_top_emu": 688657,
+    "display_width_emu": 12192000,
+    "display_height_emu": 2295525,
+    "display_width_in": 13.3333,
+    "display_height_in": 2.5104,
+    "display_ratio": 5.311203,
+    "pixel_width": 960,
+    "pixel_height": 21,
+    "pixel_ratio": 45.714286,
+    "occurrences": [
+      {
+        "slide_index": 11,
+        "shape_name": "Image 1",
+        "display_left_emu": -635,
+        "display_top_emu": 688657,
+        "display_width_emu": 12192000,
+        "display_height_emu": 2295525,
+        "display_width_in": 13.3333,
+        "display_height_in": 2.5104,
+        "display_ratio": 5.311203
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      5.311203
+    ]
+  },
+  {
+    "index": 18,
+    "filename": "image22.png",
+    "original_filename": "image22.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image22.png",
+    "content_type": "image/png",
+    "display_left_emu": 2719705,
+    "display_top_emu": 1023302,
+    "display_width_emu": 4796790,
+    "display_height_emu": 2614295,
+    "display_width_in": 5.2458,
+    "display_height_in": 2.859,
+    "display_ratio": 1.834831,
+    "pixel_width": 989,
+    "pixel_height": 539,
+    "pixel_ratio": 1.834879,
+    "occurrences": [
+      {
+        "slide_index": 11,
+        "shape_name": "Image 3",
+        "display_left_emu": 2719705,
+        "display_top_emu": 1023302,
+        "display_width_emu": 4796790,
+        "display_height_emu": 2614295,
+        "display_width_in": 5.2458,
+        "display_height_in": 2.859,
+        "display_ratio": 1.834831
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      1.834831
+    ]
+  },
+  {
+    "index": 19,
+    "filename": "image23.png",
+    "original_filename": "image23.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image23.png",
+    "content_type": "image/png",
+    "display_left_emu": 775335,
+    "display_top_emu": 3166099,
+    "display_width_emu": 807720,
+    "display_height_emu": 807720,
+    "display_width_in": 0.8833,
+    "display_height_in": 0.8833,
+    "display_ratio": 1.0,
+    "pixel_width": 124,
+    "pixel_height": 124,
+    "pixel_ratio": 1.0,
+    "occurrences": [
+      {
+        "slide_index": 11,
+        "shape_name": "Image 4",
+        "display_left_emu": 775335,
+        "display_top_emu": 3166099,
+        "display_width_emu": 807720,
+        "display_height_emu": 807720,
+        "display_width_in": 0.8833,
+        "display_height_in": 0.8833,
+        "display_ratio": 1.0
+      },
+      {
+        "slide_index": 13,
+        "shape_name": "Image 1",
+        "display_left_emu": 2129155,
+        "display_top_emu": 1121590,
+        "display_width_emu": 752475,
+        "display_height_emu": 752475,
+        "display_width_in": 0.8229,
+        "display_height_in": 0.8229,
+        "display_ratio": 1.0
+      },
+      {
+        "slide_index": 15,
+        "shape_name": "Image 1",
+        "display_left_emu": 2129155,
+        "display_top_emu": 1121590,
+        "display_width_emu": 752475,
+        "display_height_emu": 752475,
+        "display_width_in": 0.8229,
+        "display_height_in": 0.8229,
+        "display_ratio": 1.0
+      }
+    ],
+    "usage_count": 3,
+    "display_ratio_variants": [
+      1.0
+    ]
+  },
+  {
+    "index": 20,
+    "filename": "image24.png",
+    "original_filename": "image24.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image24.png",
+    "content_type": "image/png",
+    "display_left_emu": 6809249,
+    "display_top_emu": 3166099,
+    "display_width_emu": 807720,
+    "display_height_emu": 807720,
+    "display_width_in": 0.8833,
+    "display_height_in": 0.8833,
+    "display_ratio": 1.0,
+    "pixel_width": 124,
+    "pixel_height": 124,
+    "pixel_ratio": 1.0,
+    "occurrences": [
+      {
+        "slide_index": 11,
+        "shape_name": "Image 5",
+        "display_left_emu": 6809249,
+        "display_top_emu": 3166099,
+        "display_width_emu": 807720,
+        "display_height_emu": 807720,
+        "display_width_in": 0.8833,
+        "display_height_in": 0.8833,
+        "display_ratio": 1.0
+      },
+      {
+        "slide_index": 13,
+        "shape_name": "Image 2",
+        "display_left_emu": 5544817,
+        "display_top_emu": 1874065,
+        "display_width_emu": 752475,
+        "display_height_emu": 752475,
+        "display_width_in": 0.8229,
+        "display_height_in": 0.8229,
+        "display_ratio": 1.0
+      },
+      {
+        "slide_index": 15,
+        "shape_name": "Image 2",
+        "display_left_emu": 5544817,
+        "display_top_emu": 1874065,
+        "display_width_emu": 752475,
+        "display_height_emu": 752475,
+        "display_width_in": 0.8229,
+        "display_height_in": 0.8229,
+        "display_ratio": 1.0
+      }
+    ],
+    "usage_count": 3,
+    "display_ratio_variants": [
+      1.0
+    ]
+  },
+  {
+    "index": 21,
+    "filename": "image26.png",
+    "original_filename": "image26.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image26.png",
+    "content_type": "image/png",
+    "display_left_emu": 140335,
+    "display_top_emu": 1303757,
+    "display_width_emu": 11911330,
+    "display_height_emu": 6011443,
+    "display_width_in": 13.0264,
+    "display_height_in": 6.5742,
+    "display_ratio": 1.981443,
+    "pixel_width": 1876,
+    "pixel_height": 793,
+    "pixel_ratio": 2.3657,
+    "occurrences": [
+      {
+        "slide_index": 12,
+        "shape_name": "Image 1",
+        "display_left_emu": 140335,
+        "display_top_emu": 1303757,
+        "display_width_emu": 11911330,
+        "display_height_emu": 6011443,
+        "display_width_in": 13.0264,
+        "display_height_in": 6.5742,
+        "display_ratio": 1.981443
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      1.981443
+    ]
+  },
+  {
+    "index": 22,
+    "filename": "image27.png",
+    "original_filename": "image27.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image27.png",
+    "content_type": "image/png",
+    "display_left_emu": 412113,
+    "display_top_emu": -4590732,
+    "display_width_emu": 11017885,
+    "display_height_emu": 6858000,
+    "display_width_in": 12.0493,
+    "display_height_in": 7.5,
+    "display_ratio": 1.606574,
+    "pixel_width": 1736,
+    "pixel_height": 1081,
+    "pixel_ratio": 1.60592,
+    "occurrences": [
+      {
+        "slide_index": 13,
+        "shape_name": "Image 0",
+        "display_left_emu": 412113,
+        "display_top_emu": -4590732,
+        "display_width_emu": 11017885,
+        "display_height_emu": 6858000,
+        "display_width_in": 12.0493,
+        "display_height_in": 7.5,
+        "display_ratio": 1.606574
+      },
+      {
+        "slide_index": 15,
+        "shape_name": "Image 0",
+        "display_left_emu": 412113,
+        "display_top_emu": -4590732,
+        "display_width_emu": 11017885,
+        "display_height_emu": 6858000,
+        "display_width_in": 12.0493,
+        "display_height_in": 7.5,
+        "display_ratio": 1.606574
+      }
+    ],
+    "usage_count": 2,
+    "display_ratio_variants": [
+      1.606574
+    ]
+  },
+  {
+    "index": 23,
+    "filename": "image28.png",
+    "original_filename": "image28.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image28.png",
+    "content_type": "image/png",
+    "display_left_emu": 9327515,
+    "display_top_emu": 1130162,
+    "display_width_emu": 735330,
+    "display_height_emu": 735330,
+    "display_width_in": 0.8042,
+    "display_height_in": 0.8042,
+    "display_ratio": 1.0,
+    "pixel_width": 116,
+    "pixel_height": 116,
+    "pixel_ratio": 1.0,
+    "occurrences": [
+      {
+        "slide_index": 13,
+        "shape_name": "Image 3",
+        "display_left_emu": 9327515,
+        "display_top_emu": 1130162,
+        "display_width_emu": 735330,
+        "display_height_emu": 735330,
+        "display_width_in": 0.8042,
+        "display_height_in": 0.8042,
+        "display_ratio": 1.0
+      },
+      {
+        "slide_index": 15,
+        "shape_name": "Image 3",
+        "display_left_emu": 9327515,
+        "display_top_emu": 1130162,
+        "display_width_emu": 735330,
+        "display_height_emu": 735330,
+        "display_width_in": 0.8042,
+        "display_height_in": 0.8042,
+        "display_ratio": 1.0
+      }
+    ],
+    "usage_count": 2,
+    "display_ratio_variants": [
+      1.0
+    ]
+  },
+  {
+    "index": 24,
+    "filename": "image29.png",
+    "original_filename": "image29.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "source_kind": "pptx_picture",
+    "source_ext": ".png",
+    "source_target": "ppt/media/image29.png",
+    "content_type": "image/png",
+    "display_left_emu": -12236,
+    "display_top_emu": 1721485,
+    "display_width_emu": 12192000,
+    "display_height_emu": 5034280,
+    "display_width_in": 13.3333,
+    "display_height_in": 5.5056,
+    "display_ratio": 2.421796,
+    "pixel_width": 1557,
+    "pixel_height": 586,
+    "pixel_ratio": 2.656997,
+    "occurrences": [
+      {
+        "slide_index": 14,
+        "shape_name": "Image 2",
+        "display_left_emu": -12236,
+        "display_top_emu": 1721485,
+        "display_width_emu": 12192000,
+        "display_height_emu": 5034280,
+        "display_width_in": 13.3333,
+        "display_height_in": 5.5056,
+        "display_ratio": 2.421796
+      }
+    ],
+    "usage_count": 1,
+    "display_ratio_variants": [
+      2.421796
+    ]
+  }
+]

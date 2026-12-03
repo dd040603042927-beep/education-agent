@@ -2,7 +2,7 @@
   "name": "education-agent-platform",
   "version": "1.0.0",
   "private": true,
-  "description": "知学伴：面向机器学习课程的学习诊断与个性化干预智能体",
+  "description": "循迹：面向机器学习课程的学习诊断与个性化干预智能体",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

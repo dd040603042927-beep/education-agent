@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;宋体&quot;, MiSans, sans-serif"><image href="../images/image5.jpeg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none" />
+<g id="shape-2" data-pptx-object="picture" data-pptx-frame="473.53 213.4 344.6 344.6" data-pptx-source-ref="slide:2">
+<image data-pptx-object="picture" data-pptx-frame="473.53 213.4 344.6 344.6" href="../images/image18.png" x="473.53" y="213.4" width="344.6" height="344.6" preserveAspectRatio="none" />
+</g>
+<g id="shape-3" data-pptx-object="picture" data-pptx-frame="649.33 405.93 531.87 266.87" data-pptx-source-ref="slide:3">
+<image data-pptx-object="picture" data-pptx-frame="649.33 405.93 531.87 266.87" href="../images/image19.png" x="649.33" y="405.93" width="531.87" height="266.87" preserveAspectRatio="none" />
+</g>
+<g id="shape-4" data-pptx-object="picture" data-pptx-frame="649.33 131.33 531.87 266.87" data-pptx-source-ref="slide:4">
+<image data-pptx-object="picture" data-pptx-frame="649.33 131.33 531.87 266.87" href="../images/image19.png" x="649.33" y="131.33" width="531.87" height="266.87" preserveAspectRatio="none" />
+</g>
+<g id="shape-5" data-pptx-object="picture" data-pptx-frame="98.07 405.93 531.87 266.87" data-pptx-source-ref="slide:5">
+<image data-pptx-object="picture" data-pptx-frame="98.07 405.93 531.87 266.87" href="../images/image19.png" x="98.07" y="405.93" width="531.87" height="266.87" preserveAspectRatio="none" />
+</g>
+<g id="shape-6" data-pptx-object="picture" data-pptx-frame="98.07 131.13 531.87 266.87" data-pptx-source-ref="slide:6">
+<image data-pptx-object="picture" data-pptx-frame="98.07 131.13 531.87 266.87" href="../images/image19.png" x="98.07" y="131.13" width="531.87" height="266.87" preserveAspectRatio="none" />
+</g>
+<g id="shape-7" data-pptx-object="shape" data-pptx-frame="99.8 20.8 499 81.79" data-pptx-prst="rect" data-pptx-source-ref="slide:7" data-pptx-semantic-object="shape">
+<path d="M 99.8 20.8 L 598.8 20.8 L 598.8 102.59 L 99.8 102.59 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="99.8" y="92.8" text-anchor="start" xml:space="preserve" font-family="&quot;楷体&quot;, MiSans, sans-serif" font-size="53.33" fill="#0D0D0D" data-pptx-text-baseline="metrics-v1">应用场景与项目价值</text>
+</g>
+<g id="shape-8" data-pptx-object="picture" data-pptx-frame="579.53 326.67 123.87 123.87" data-pptx-source-ref="slide:8">
+<image data-pptx-object="picture" data-pptx-frame="579.53 326.67 123.87 123.87" href="../images/image18.png" x="579.53" y="326.67" width="123.87" height="123.87" preserveAspectRatio="none" />
+</g>
+<g id="shape-9" data-pptx-object="picture" data-pptx-frame="1092.53 -295.2 460.2 460.2" data-pptx-source-ref="slide:9">
+<image data-pptx-object="picture" data-pptx-frame="1092.53 -295.2 460.2 460.2" href="../images/image18.png" x="1092.53" y="-295.2" width="460.2" height="460.2" preserveAspectRatio="none" />
+</g>
+<g id="shape-10" data-pptx-object="picture" data-pptx-frame="-288 326.67 460.2 460.2" data-pptx-source-ref="slide:10">
+<image data-pptx-object="picture" data-pptx-frame="-288 326.67 460.2 460.2" href="../images/image18.png" x="-288" y="326.67" width="460.2" height="460.2" preserveAspectRatio="none" />
+</g>
+<g id="shape-11" data-pptx-object="shape" data-pptx-frame="138.27 131.96 341.67 56.07" data-pptx-prst="rect" data-pptx-source-ref="slide:11" data-pptx-semantic-object="shape">
+<path d="M 138.27 131.96 L 479.93 131.96 L 479.93 188.02 L 138.27 188.02 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="138.27" y="173.59091864" text-anchor="start" xml:space="preserve" font-size="37.33" fill="#000000" data-pptx-text-baseline="metrics-v1">教师备课与教学辅助</text>
+</g>
+<g id="shape-12" data-pptx-object="shape" data-pptx-frame="124.37 206.42 458.73 137.73" data-pptx-prst="rect" data-pptx-source-ref="slide:12" data-pptx-semantic-object="shape">
+<path d="M 124.37 206.42 L 583.1 206.42 L 583.1 344.16 L 124.37 344.16 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="124.37" y="242.42425197" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#262626" data-pptx-text-baseline="metrics-v1" data-pptx-text-model="lines" data-paragraph-line-height="48"><tspan><tspan>教师上传课程资料，系统完成 </tspan><tspan>RAG </tspan><tspan>入</tspan></tspan><tspan data-paragraph-line-break="1">库与知识图谱生成，辅助生成教案、讲</tspan><tspan data-paragraph-line-break="1">解、练习与课堂方案，降低备课负担。</tspan></text>
+</g>
+<g id="shape-13" data-pptx-object="shape" data-pptx-frame="703.4 131.96 274.01 56.07" data-pptx-prst="rect" data-pptx-source-ref="slide:13" data-pptx-semantic-object="shape">
+<path d="M 703.4 131.96 L 977.41 131.96 L 977.41 188.02 L 703.4 188.02 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="703.4" y="173.59091864" text-anchor="start" xml:space="preserve" font-size="37.33" fill="#000000" data-pptx-text-baseline="metrics-v1">学生个性化学习</text>
+</g>
+<g id="shape-14" data-pptx-object="shape" data-pptx-frame="685.87 196.47 458.73 137.73" data-pptx-prst="rect" data-pptx-source-ref="slide:14" data-pptx-semantic-object="shape">
+<path d="M 685.87 196.47 L 1144.6 196.47 L 1144.6 334.2 L 685.87 334.2 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="685.87" y="232.46666667" text-anchor="start" xml:space="preserve" font-family="&quot;宋体&quot;, sans-serif" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1" data-pptx-text-model="lines" data-paragraph-line-height="48"><tspan><tspan>学生查看学科知识图谱，基于课程资料</tspan></tspan><tspan data-paragraph-line-break="1">向 AI 提问，系统结合学习记录提供诊</tspan><tspan data-paragraph-line-break="1">断反馈和复习建议。</tspan></text>
+</g>
+<g id="shape-15" data-pptx-object="shape" data-pptx-frame="138.27 417.9 272.3 56.07" data-pptx-prst="rect" data-pptx-source-ref="slide:15" data-pptx-semantic-object="shape">
+<path d="M 138.27 417.9 L 410.57 417.9 L 410.57 473.96 L 138.27 473.96 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="138.27" y="459.52855643" text-anchor="start" xml:space="preserve" font-size="37.33" fill="#000000" data-pptx-text-baseline="metrics-v1">作业全流程管理</text>
+</g>
+<g id="shape-16" data-pptx-object="shape" data-pptx-frame="138.27 489.13 458.73 137.73" data-pptx-prst="rect" data-pptx-source-ref="slide:16" data-pptx-semantic-object="shape">
+<path d="M 138.27 489.13 L 597 489.13 L 597 626.87 L 138.27 626.87 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="138.27" y="525.13333333" text-anchor="start" xml:space="preserve" font-family="&quot;宋体&quot;, sans-serif" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1" data-pptx-text-model="lines" data-paragraph-line-height="48"><tspan><tspan>教师发布作业，学生提交答案，AI 给出</tspan></tspan><tspan data-paragraph-line-break="1">批改建议与分项评分，教师确认后形成</tspan><tspan data-paragraph-line-break="1">正式成绩，兼顾效率与公平。</tspan></text>
+</g>
+<g id="shape-17" data-pptx-object="shape" data-pptx-frame="703.4 418.05 265.34 56.07" data-pptx-prst="rect" data-pptx-source-ref="slide:17" data-pptx-semantic-object="shape">
+<path d="M 703.4 418.05 L 968.74 418.05 L 968.74 474.12 L 703.4 474.12 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="703.4" y="459.68404199" text-anchor="start" xml:space="preserve" font-size="37.33" fill="#000000" data-pptx-text-baseline="metrics-v1">班级与教学管理</text>
+</g>
+<g id="shape-18" data-pptx-object="shape" data-pptx-frame="685.87 473.53 458.73 137.73" data-pptx-prst="rect" data-pptx-source-ref="slide:18" data-pptx-semantic-object="shape">
+<path d="M 685.87 473.53 L 1144.6 473.53 L 1144.6 611.27 L 685.87 611.27 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="685.87" y="509.53333333" text-anchor="start" xml:space="preserve" font-family="&quot;宋体&quot;, sans-serif" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1" data-pptx-text-model="lines" data-paragraph-line-height="48"><tspan><tspan>教师创建班级、导入学生，学生通过邀</tspan></tspan><tspan data-paragraph-line-break="1">请码加入；系统记录作业提交、学习情</tspan><tspan data-paragraph-line-break="1">况和互动数据，支撑教学过程管理。</tspan></text>
+</g></svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;宋体&quot;, sans-serif"><image href="../images/image5.jpeg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none" />
+<g id="shape-2" data-pptx-object="picture" data-pptx-frame="700.32 -46.62 531.47 460.27" data-pptx-source-ref="slide:2">
+<image data-pptx-object="picture" data-pptx-frame="700.32 -46.62 531.47 460.27" href="../images/image6.png" x="700.32" y="-46.62" width="531.47" height="460.27" preserveAspectRatio="none" />
+</g>
+<g id="shape-3" data-pptx-object="picture" data-pptx-frame="22.07 68.67 641.73 92.8" data-pptx-source-ref="slide:3">
+<image data-pptx-object="picture" data-pptx-frame="22.07 68.67 641.73 92.8" href="../images/image15.png" x="22.07" y="68.67" width="641.73" height="92.8" preserveAspectRatio="none" />
+</g>
+<g id="shape-4" data-pptx-object="picture" data-pptx-frame="-1.28 180.73 1280 528.53" data-pptx-source-ref="slide:4">
+<image data-pptx-object="picture" data-pptx-frame="-1.28 180.73 1280 528.53" href="../images/image29.png" x="-1.28" y="180.73" width="1280" height="528.53" preserveAspectRatio="none" />
+</g>
+<g id="shape-5" data-pptx-object="shape" data-pptx-frame="163.98 65.51 435.34 81.33" data-pptx-prst="rect" data-pptx-source-ref="slide:5" data-pptx-semantic-object="shape">
+<path d="M 163.98 65.51 L 599.31 65.51 L 599.31 146.84 L 163.98 146.84 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="163.98" y="130.17501312" text-anchor="start" xml:space="preserve" font-family="&quot;楷体&quot;, MiSans, sans-serif" font-size="53.33" fill="#0D0D0D" font-weight="bold" data-pptx-text-baseline="metrics-v1">测试与应用成效</text>
+</g>
+<g id="shape-6" data-pptx-object="picture" data-pptx-frame="124.47 493.77 218.47 189.2" data-pptx-source-ref="slide:6">
+<image data-pptx-object="picture" data-pptx-frame="124.47 493.77 218.47 189.2" href="../images/image6.png" x="124.47" y="493.77" width="218.47" height="189.2" preserveAspectRatio="none" />
+</g>
+<g id="shape-8" data-pptx-object="shape" data-pptx-frame="19.6 189.77 625.8 294.97" data-pptx-prst="rect" data-pptx-source-ref="slide:8">
+
+<path d="M 19.6 189.77 L 645.4 189.77 L 645.4 484.73 L 19.6 484.73 Z" fill="none" />
+
+
+<text x="19.6" y="215.09994751" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1">已验证能力</text>
+<text x="19.6" y="247.09994751" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1">检查入口：npm run check</text>
+<text x="19.6" y="279.09994751" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1">覆盖：健康检查、登录、越权、上传</text>
+<text x="19.6" y="343.09994751" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1">知识图谱：411 节点 / 754 关系</text>
+<text x="19.6" y="407.09994751" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1">部署基线：备份、审计、就绪检查</text>
+</g>
+<g id="shape-11" data-pptx-object="shape" data-pptx-frame="658.46 427.36 585.12 268.19" data-pptx-prst="rect" data-pptx-source-ref="slide:11">
+
+<path d="M 658.46 427.36 L 1243.58 427.36 L 1243.58 695.55 L 658.46 695.55 Z" fill="none" />
+
+
+<text x="668.06" y="457.49154856" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1">后续评估</text>
+<text x="668.06" y="489.49154856" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1">学习诊断命中率</text>
+<text x="668.06" y="521.49154856" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1">知识点掌握度提升</text>
+<text x="668.06" y="553.49154856" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1">作业反馈时效</text>
+<text x="668.06" y="617.49154856" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1">教师备课与批改用时</text>
+<text x="668.06" y="681.49154856" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1">班级分层干预覆盖率</text>
+</g></svg>

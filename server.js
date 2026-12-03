@@ -4388,6 +4388,89 @@ function knowledgeTestMasteryLevel(accuracy) {
   return "精通";
 }
 
+// Each entry ties a course concept to a concrete case and observable student output.
+// It supports teaching design and evidence collection; it does not label a student's values.
+const ML_CIVIC_INTEGRATION_MAP = [
+  {
+    id: "data-integrity",
+    keywords: ["数据集划分", "训练集", "验证集", "测试集", "数据泄漏", "标准化"],
+    element: "科研诚信与严谨求实",
+    caseTitle: "公开测试集反复调参",
+    caseContext: "团队用测试集反复挑选模型，报告的高分无法代表真实泛化能力。",
+    taskPrompt: "结合训练集、验证集和测试集的职责，说明问题所在，并提出一个可复现的改进流程。",
+    evidenceFocus: ["说明测试集隔离或适用边界", "识别数据泄漏或结果失真的风险", "提出可复现的划分、调参与记录方案"]
+  },
+  {
+    id: "algorithmic-fairness",
+    keywords: ["类别不平衡", "准确率", "精确率", "召回率", "F1", "混淆矩阵"],
+    element: "公平意识与技术向善",
+    caseTitle: "医疗筛查中的少数类漏检",
+    caseContext: "罕见病筛查模型准确率很高，却漏掉大量真正患病者。",
+    taskPrompt: "说明只看准确率可能带来的后果，选择应补充的评价指标，并给出兼顾少数类风险的改进建议。",
+    evidenceFocus: ["说明指标的适用边界", "识别少数类漏检或不公平风险", "提出补充指标、采样或阈值调整方案"]
+  },
+  {
+    id: "data-privacy",
+    keywords: ["特征工程", "隐私", "个人信息", "数据预处理", "缺失值", "数据集"],
+    element: "数据安全与个人信息保护",
+    caseTitle: "学生行为数据建模",
+    caseContext: "项目组计划将含身份和行为记录的学生数据用于预测学习风险。",
+    taskPrompt: "说明哪些特征或处理方式可能带来隐私风险，并提出最小必要、去标识化或授权方面的改进建议。",
+    evidenceFocus: ["说明数据使用的边界", "识别敏感信息或未经授权使用的风险", "提出最小必要、去标识化或授权方案"]
+  },
+  {
+    id: "scientific-reproducibility",
+    keywords: ["过拟合", "欠拟合", "泛化", "交叉验证", "随机种子", "正则化", "验证误差"],
+    element: "科学精神与工程责任",
+    caseTitle: "无法复现的高分实验",
+    caseContext: "实验报告只展示一次最佳结果，没有记录随机种子、数据版本或验证过程。",
+    taskPrompt: "说明该结果的可信边界，识别可能的工程风险，并提出至少两项可复现实验改进措施。",
+    evidenceFocus: ["说明泛化或结论的适用边界", "识别过拟合或不可复现风险", "提出随机种子、数据版本、交叉验证或实验记录方案"]
+  },
+  {
+    id: "responsible-deployment",
+    keywords: ["模型部署", "模型评估", "AUC", "SVM", "逻辑回归", "决策树", "模型选择"],
+    element: "社会责任、风险边界与工程规范",
+    caseTitle: "招聘筛选模型上线前评估",
+    caseContext: "团队准备把分类模型用于初筛，却只汇报离线分数，没有说明适用范围和人工复核机制。",
+    taskPrompt: "说明模型结论不能直接替代人工判断的原因，识别部署风险，并提出上线前的监测或复核措施。",
+    evidenceFocus: ["说明模型结论的适用边界", "识别误判、偏差或责任风险", "提出人工复核、监测、申诉或停止条件"]
+  }
+];
+
+function findMlCivicIntegration(subject = "", ...texts) {
+  const source = `${subject} ${texts.filter(Boolean).join(" ")}`.toLowerCase();
+  if (!/机器学习|machine learning|\bml\b/i.test(String(subject || "")) && !/knn|svm|逻辑回归|过拟合|数据泄漏|召回率|准确率|特征工程/i.test(source)) return null;
+  const entry = ML_CIVIC_INTEGRATION_MAP.find((item) => item.keywords.some((keyword) => source.includes(keyword.toLowerCase())));
+  return entry ? {
+    id: entry.id,
+    element: entry.element,
+    caseTitle: entry.caseTitle,
+    caseContext: entry.caseContext,
+    taskPrompt: entry.taskPrompt,
+    evidenceFocus: entry.evidenceFocus.slice()
+  } : null;
+}
+
+function assessCivicLearningEvidence(integration, answer = "") {
+  if (!integration) return null;
+  const text = String(answer || "");
+  const checks = [
+    { key: "boundary", label: integration.evidenceFocus[0], matched: /适用|边界|条件|限制|不能|不代表|仅|范围/.test(text) },
+    { key: "risk", label: integration.evidenceFocus[1], matched: /风险|偏差|泄漏|漏诊|误判|隐私|不公平|失真|责任/.test(text) },
+    { key: "improvement", label: integration.evidenceFocus[2], matched: /改进|补充|采用|使用|增加|调整|监测|复核|去标识|授权|记录|交叉验证/.test(text) }
+  ];
+  return {
+    integrationId: integration.id,
+    element: integration.element,
+    caseTitle: integration.caseTitle,
+    checks,
+    observed: checks.filter((item) => item.matched).map((item) => item.key),
+    missing: checks.filter((item) => !item.matched).map((item) => item.label),
+    complete: checks.every((item) => item.matched)
+  };
+}
+
 async function buildKnowledgeTestQuestions(db, userId, { subject = "", materialId = "", count = 4, phase = "diagnostic", nodeId = "" } = {}) {
   const user = ensureUser(db, userId);
   const requestedNodeId = String(nodeId || "").trim();
@@ -4420,15 +4503,27 @@ async function buildKnowledgeTestQuestions(db, userId, { subject = "", materialI
       id: uid("quiz"), graphId: targetGraph?.id || pool[0]?.graphId || "", nodeId: targetNode?.id || pool[0]?.nodeId || "", materialId: pool[0]?.materialId || requestedMaterialId,
       subject: cleanSubject, topic: targetNode?.label || pool[0]?.topic || cleanSubject, sourceNotice: "题目来自《动手学机器学习》并保留原文引用；扩展说明仅使用已核验知识点。",
       sourceMaterials: materials.slice(0, 3).map(publicCourseMaterial), phase: ["diagnostic", "remedial", "verify"].includes(String(phase)) ? String(phase) : "diagnostic",
-      questions: pool.map((item, index) => ({ ...item, id: uid("question"), order: index + 1,
-        version: `${String(phase).toLowerCase()}-v${index + 1}-${String(item.id || "bank").slice(-6)}`,
-        topic: targetNode?.label || item.topic || cleanSubject,
-        knowledgePoint: targetNode?.label || item.knowledgePoint || item.topic || cleanSubject,
-        graphId: targetGraph?.id || item.graphId || "",
-        nodeId: targetNode?.id || item.nodeId || "",
-        difficulty: item.difficulty || (phase === "verify" ? "中高" : "中"),
-        misconceptionTags: item.misconceptionTags || item.errorTags || ["概念边界混淆"],
-        source: item.source || item.sourceTitle || "课程题库" })),
+      questions: pool.map((item, index) => {
+        const topic = targetNode?.label || item.topic || cleanSubject;
+        const civicIntegration = findMlCivicIntegration(cleanSubject, topic, item.knowledgePoint, item.prompt, item.referenceAnswer);
+        const responsibilityTask = civicIntegration && index === pool.length - 1;
+        return {
+          ...item,
+          id: uid("question"),
+          order: index + 1,
+          version: `${String(phase).toLowerCase()}-v${index + 1}-${String(item.id || "bank").slice(-6)}`,
+          topic,
+          knowledgePoint: targetNode?.label || item.knowledgePoint || item.topic || cleanSubject,
+          graphId: targetGraph?.id || item.graphId || "",
+          nodeId: targetNode?.id || item.nodeId || "",
+          difficulty: item.difficulty || (phase === "verify" ? "中高" : "中"),
+          misconceptionTags: item.misconceptionTags || item.errorTags || ["概念边界混淆"],
+          source: item.source || item.sourceTitle || "课程题库",
+          civicIntegration,
+          responsibilityTask,
+          prompt: responsibilityTask ? `${item.prompt || "请结合课程知识完成分析。"}\n【责任性迁移】${civicIntegration.taskPrompt}` : item.prompt
+        };
+      }),
       citations: pool.flatMap((item) => item.citations || []).slice(0, 6), masteryRule: "按题目评分点与关键词覆盖计算；低置信或无引用内容不写入掌握度。", createdAt: now()
     };
   }
@@ -4540,6 +4635,8 @@ async function buildKnowledgeTestQuestions(db, userId, { subject = "", materialI
       const expectedKeywords = knowledgeTestKeywordList([itemTopic, hit.chapter, sourceText].join("\n"), 14, cleanSubject);
       const companionHits = [hit, ...hits.filter((item) => item.materialId !== hit.materialId || item.chunkId !== hit.chunkId)].slice(0, 3);
       const graphNode = graphNodeForTopic(itemTopic);
+      const civicIntegration = findMlCivicIntegration(cleanSubject, itemTopic, sourceText, targetNode?.details);
+      const responsibilityTask = Boolean(civicIntegration && index === questionHits.length - 1);
       return {
         id: uid("question"),
         version: `${phaseKey}-v${index + 1}-${String(hit.chunkId || hit.materialId || "source").slice(-6)}`,
@@ -4553,7 +4650,7 @@ async function buildKnowledgeTestQuestions(db, userId, { subject = "", materialI
         nodeId: targetNode?.id || graphNode?.id || "",
         materialId: hit.materialId || requestedMaterialId || "",
         subject: cleanSubject,
-        prompt: `${phaseKey === "diagnostic" ? "" : "【变式题】"}${template.prompt(itemTopic)}`,
+        prompt: `${phaseKey === "diagnostic" ? "" : "【变式题】"}${template.prompt(itemTopic)}${responsibilityTask ? `\n【责任性迁移】${civicIntegration.taskPrompt}` : ""}`,
         type: template.type,
         phase: phaseKey,
         rubric: template.rubric,
@@ -4562,7 +4659,9 @@ async function buildKnowledgeTestQuestions(db, userId, { subject = "", materialI
         sourceTitle: hit.title || hit.sourceName || "课程资料",
         sourceChapter: hit.chapter || "",
         sourceQuote: compactWorkflowText(hit.quote || hit.text || "", 180),
-        citations: citationsFromHits(companionHits).slice(0, 3)
+        citations: citationsFromHits(companionHits).slice(0, 3),
+        civicIntegration,
+        responsibilityTask
       };
     }),
     citations: citationsFromHits(hits).slice(0, 4),
@@ -4646,6 +4745,9 @@ function evaluateKnowledgeTestAnswer(db, userId, question, answer, options = {})
     missing,
     at: now()
   };
+  const civicEvidence = question?.responsibilityTask
+    ? assessCivicLearningEvidence(question.civicIntegration, cleanAnswer)
+    : null;
   const attemptsByQuestion = new Map(previousAttempts.map((item) => [item.questionId, item]));
   attemptsByQuestion.set(questionId, currentAttempt);
   const answeredAttempts = Array.from(attemptsByQuestion.values());
@@ -4722,11 +4824,17 @@ function evaluateKnowledgeTestAnswer(db, userId, question, answer, options = {})
     missing,
     overall,
     mastery,
+    civicEvidence,
     feedback: accuracy >= 85
       ? `本题回答覆盖充分，表达清晰。累计正确率 ${overallAccuracy}%，当前判断为「${masteryLevel}」。`
       : accuracy >= 70
         ? `本题基本掌握，建议补充：${missing.slice(0, 4).join("、") || "更完整的例子和条件"}。累计正确率 ${overallAccuracy}%，当前判断为「${masteryLevel}」。`
-        : `本题掌握还不稳定，需要补齐：${missing.slice(0, 5).join("、") || "定义、条件、步骤和例子"}。累计正确率 ${overallAccuracy}%，当前判断为「${masteryLevel}」。`
+        : `本题掌握还不稳定，需要补齐：${missing.slice(0, 5).join("、") || "定义、条件、步骤和例子"}。累计正确率 ${overallAccuracy}%，当前判断为「${masteryLevel}」。`,
+    civicFeedback: civicEvidence
+      ? civicEvidence.complete
+        ? "责任性迁移证据已记录：你说明了适用边界、风险，并提出了改进方案。"
+        : `责任性迁移还可补充：${civicEvidence.missing.join("；")}。`
+      : ""
   };
 }
 
@@ -6500,6 +6608,7 @@ async function callStudentModel(db, { user, mode, prompt, subject, chapter, know
     String(hit.text || hit.quote || "").replace(/\s+/g, " ").slice(0, 750)
   ].join("\n")).join("\n\n");
   const profileContext = studentProfileModelContext(profile);
+  const civicIntegration = findMlCivicIntegration(subject, knowledgePoint, chapter, prompt, studentAnswer);
   const requestId = uid("native_ai_req");
   const messages = [
     {
@@ -6512,6 +6621,7 @@ async function callStudentModel(db, { user, mode, prompt, subject, chapter, know
         "学生没有提供自我理解时，mastery_score 必须为 null，mastery_level 必须为“未诊断”。",
         "学生提供自我理解或处于批改模式时，才评估本轮回答并给出 0 到 100 的 mastery_score、错误标签和缺漏点；没有充分证据时应保守表达。",
         "不要直接代做考试或作业；此类请求应改为提示解题思路和自检步骤。",
+        civicIntegration ? "当前知识点关联课程思政案例。仅在回答自然涉及该案例时，引导学生说明技术结论的适用边界、相关风险和基于课程证据的改进方案；不要使用口号式评价或给学生贴价值标签。" : "",
         "只输出 JSON，不要 Markdown 围栏。字段：answer、topic_label、mastery_score、mastery_level、error_tags、missing_points、next_questions。",
         "answer 用中文，依次包含“直接回答”“依据与例子”“易错提醒”“下一步自检问题”。"
       ].join("\n")
@@ -6526,6 +6636,7 @@ async function callStudentModel(db, { user, mode, prompt, subject, chapter, know
         knowledgePoint ? `指定知识点：${knowledgePoint}` : "",
         `学生问题：${prompt}`,
         studentAnswer ? `学生自我理解：${studentAnswer}` : "",
+        civicIntegration ? `课程思政映射：${civicIntegration.element}；真实案例：${civicIntegration.caseTitle}。${civicIntegration.caseContext}。可观察证据：${civicIntegration.evidenceFocus.join("；")}` : "",
         `学生画像摘要：${JSON.stringify(profileContext)}`,
         `课程证据：\n${evidence || "未检索到可引用的课程证据。"}`
       ].filter(Boolean).join("\n\n")
@@ -6558,6 +6669,7 @@ async function callStudentModel(db, { user, mode, prompt, subject, chapter, know
         error_tags: list(structured.error_tags),
         missing_points: list(structured.missing_points),
         next_questions: list(structured.next_questions),
+        civic_integration: civicIntegration,
         rag_evidence: citations.slice(0, RAG_MAX_CONTEXT_CHUNKS),
         diagnosis_mode: studentAnswer || mode === "grade" ? "学习诊断模式" : "知识问答模式"
       }
@@ -6816,6 +6928,7 @@ async function buildStudentDiagnosisAnswer(db, user, body) {
     topic_probability: topicLocalization.confidence,
     top_topic_candidates: topicLocalization.candidates,
     topic_localization: topicLocalization,
+    civic_integration: workflowResult.civic_integration || findMlCivicIntegration(subject, topicLocalization.selectedTopic, prompt, studentAnswer),
     mastery_update_skipped: !hasStudentAnswer || topicLocalization.needsConfirmation
   };
   const workflowRequestId = String(workflowResult.request_id || workflowResult.requestId || "").trim();
@@ -6846,6 +6959,8 @@ async function buildStudentDiagnosisAnswer(db, user, body) {
       confidence: agent.confidence,
       answerBasis: agent.answerBasis,
       confidenceReason: agent.confidenceReason,
+      civicIntegration: enrichedWorkflowResult.civic_integration || null,
+      civicEvidence: hasStudentAnswer ? assessCivicLearningEvidence(enrichedWorkflowResult.civic_integration, studentAnswer) : null,
       workflowRunId: workflowResult.workflow_run_id || "",
       taskId: workflowResult.task_id || ""
     },
@@ -8503,6 +8618,23 @@ function buildStudentPortfolio(db, userId, options = {}) {
   const agentRuns = sortNewest((db.agentRuns || []).filter((item) => item.userId === userId));
   const subject = inferPortfolioSubject(db, userId, events);
   const comparison = buildMasteryComparison(events, mastery);
+  const civicEvidenceRecords = events.map((event) => {
+    const payload = event.payload || {};
+    const evidence = payload.civicEvidence;
+    const integration = payload.civicIntegration || evidence;
+    if (!integration || !evidence) return null;
+    return {
+      id: event.id,
+      time: event.occurredAt || event.createdAt,
+      topic: event.knowledgePoint || "课程知识点",
+      element: evidence.element || integration.element || "课程思政融入",
+      caseTitle: evidence.caseTitle || integration.caseTitle || "真实案例",
+      observed: Array.isArray(evidence.observed) ? evidence.observed : [],
+      missing: Array.isArray(evidence.missing) ? evidence.missing : [],
+      complete: Boolean(evidence.complete),
+      source: event.source || "学习任务"
+    };
+  }).filter(Boolean);
   const evidenceCounts = {
     aiDialogues: conversations.length,
     aiWorkflowRuns: agentRuns.length,
@@ -8516,7 +8648,8 @@ function buildStudentPortfolio(db, userId, options = {}) {
     nodeAnnotations: nodeAnnotations.length,
     learningCycles: (db.learningCycles || []).filter((item) => item.studentId === userId && item.status !== "archived").length,
     learningCards: nodeAnnotations.filter((item) => item.fromAiAnswer).length,
-    learningOutputs: submissions.length + nodeAnnotations.length
+    learningOutputs: submissions.length + nodeAnnotations.length,
+    civicEvidence: civicEvidenceRecords.length
   };
   const cycleView = buildLearningCycleView(db, userId, subject, evidenceCounts);
   const stage = cycleView.currentStage || portfolioStage(evidenceCounts);
@@ -8712,6 +8845,12 @@ function buildStudentPortfolio(db, userId, options = {}) {
     corrections,
     aiReviews,
     nodeAnnotations,
+    civicEvidence: {
+      title: "课程思政学习证据",
+      description: "系统只记录学生在具体机器学习任务中是否说明边界、识别风险并提出改进方案，不对价值取向作自动评价。",
+      records: civicEvidenceRecords.slice(0, 12),
+      completeCount: civicEvidenceRecords.filter((item) => item.complete).length
+    },
     teacherEvaluations,
     collaboration,
     ethics: {
@@ -9145,16 +9284,21 @@ function classLearningAnalytics(db, teacherId, classId) {
   const students = (db.users || []).filter((user) => studentIds.has(user.id) && user.role === "student");
   const graphs = (db.knowledgeGraphs || []).filter((graph) => graph.ownerId === teacherId && graph.subject === klass.subject && resourceMatchesLearningClass(db, graph, klass));
   const graph = graphs.find((item) => item.publishStatus === "published") || graphs.at(-1) || null;
-  const nodes = graph ? learningPartnerNodes(graph) : [];
+  const classEvents = (db.learningEvents || []).filter((item) => studentIds.has(item.studentId) && item.classId === klass.id);
+  const classEventIds = new Set(classEvents.map((item) => item.id));
+  const classMastery = (db.studentMastery || []).filter((item) => studentIds.has(item.studentId) && classEventIds.has(item.lastEventId));
+  const classDiagnoses = (db.diagnosisResults || []).filter((item) => studentIds.has(item.studentId) && classEventIds.has(item.eventId));
+  const nodes = graph ? learningPartnerNodes(graph) : Array.from(new Map(classMastery
+    .filter((item) => item.nodeId || item.knowledgePoint)
+    .map((item) => [String(item.nodeId || item.knowledgePoint), { id: String(item.nodeId || item.knowledgePoint), label: item.knowledgePoint || item.nodeId }])).values());
   const masteryFor = (studentId, node) => (db.studentMastery || [])
-    .filter((item) => item.studentId === studentId)
+    .filter((item) => item.studentId === studentId && classEventIds.has(item.lastEventId))
     .filter((item) => !graph || item.graphId === graph.id)
-    .filter((item) => !node || item.nodeId === node.id)
+    .filter((item) => !node || (graph ? item.nodeId === node.id : String(item.nodeId || item.knowledgePoint) === String(node.id)))
     .filter((item) => !graph || item.graphVersion === graphVersion(graph.version, "legacy"))
     .sort((a, b) => String(b.updatedAt || "").localeCompare(String(a.updatedAt || "")))[0] || null;
-  const recentEvents = (studentId, nodeId = "") => sortNewest((db.learningEvents || [])
+  const recentEvents = (studentId, nodeId = "") => sortNewest(classEvents
     .filter((item) => item.studentId === studentId)
-    .filter((item) => item.classId === klass.id)
     .filter((item) => !graph || item.graphId === graph.id)
     .filter((item) => !nodeId || item.nodeId === nodeId));
   const studentsData = students.map((student) => {
@@ -9180,7 +9324,7 @@ function classLearningAnalytics(db, teacherId, classId) {
       occurredAt: event.occurredAt,
       source: event.source
     }));
-    const diagnoses = sortNewest((db.diagnosisResults || []).filter((item) => item.studentId === student.id && (!graph || item.graphId === graph.id))).slice(0, 5)
+    const diagnoses = sortNewest(classDiagnoses.filter((item) => item.studentId === student.id && (!graph || item.graphId === graph.id))).slice(0, 5)
       .map((item) => ({ topic: item.topic, masteryScore: item.masteryScore, masteryLevel: item.masteryLevel, errorTags: item.errorTags || [], missingPoints: item.missingPoints || [], createdAt: item.createdAt }));
     return {
       id: student.id,
@@ -9208,6 +9352,19 @@ function classLearningAnalytics(db, teacherId, classId) {
     };
   }).sort((a, b) => (a.averageScore ?? 2) - (b.averageScore ?? 2));
   const assessedStudents = studentsData.filter((item) => item.assessedCount > 0);
+  const errors = new Map();
+  classDiagnoses.forEach((diagnosis) => {
+    (diagnosis.errorTags || []).map(String).filter(Boolean).forEach((tag) => {
+      const item = errors.get(tag) || { tag, studentIds: new Set(), evidence: [] };
+      item.studentIds.add(diagnosis.studentId);
+      const evidence = [diagnosis.topic, ...(diagnosis.missingPoints || [])].filter(Boolean).join("：");
+      if (evidence) item.evidence.push(evidence.slice(0, 180));
+      errors.set(tag, item);
+    });
+  });
+  const interventions = (db.interventionPlans || []).filter((item) => item.classId === klass.id);
+  const retestedCount = interventions.reduce((sum, item) => sum + Number(item.metrics?.retestedCount || 0), 0);
+  const improvedCount = interventions.reduce((sum, item) => sum + Number(item.metrics?.improvedCount || 0), 0);
   return {
     class: { id: klass.id, name: klass.name, subject: klass.subject },
     graph: graph ? { id: graph.id, title: graph.title, version: graph.version, publishStatus: graph.publishStatus, assessableCount: nodes.length } : null,
@@ -9218,8 +9375,57 @@ function classLearningAnalytics(db, teacherId, classId) {
       atRiskStudents: studentsData.filter((item) => item.weakNodes.length > 0).length
     },
     nodes: nodeSummary,
-    students: studentsData
+    students: studentsData,
+    errors: [...errors.values()]
+      .map((item) => ({ tag: item.tag, studentIds: [...item.studentIds], count: item.studentIds.size, evidence: item.evidence.slice(0, 3) }))
+      .sort((a, b) => b.count - a.count || b.evidence.length - a.evidence.length)
+      .slice(0, 10),
+    interventions: interventions.slice(0, 3).map((item) => ({
+      id: item.id,
+      topic: item.topic,
+      metrics: item.metrics || { targetCount: 0, retestedCount: 0, improvedCount: 0, improvementRate: 0 }
+    })),
+    interventionSummary: {
+      retestedCount,
+      improvedCount,
+      improvementRate: retestedCount ? Math.round(improvedCount / retestedCount * 100) : null
+    },
+    evidenceCount: classEvents.length + classMastery.length + classDiagnoses.length
   };
+}
+
+async function classStudentGuidance(db, teacherId, classId, studentId) {
+  const analytics = classLearningAnalytics(db, teacherId, classId);
+  const student = analytics.students.find((item) => item.id === String(studentId || ""));
+  if (!student) throw Object.assign(new Error("该学生不在当前班级"), { status: 404 });
+  const evidence = {
+    averageScore: student.averageScore,
+    assessedCount: student.assessedCount,
+    totalNodes: student.totalNodes,
+    weakNodes: student.weakNodes.map((item) => ({ knowledgePoint: item.nodeLabel, score: item.score, status: item.status })),
+    nodeMastery: student.nodeMastery.filter((item) => item.score !== null).map((item) => ({ knowledgePoint: item.nodeLabel, score: item.score, status: item.status, evidenceCount: item.evidenceCount })),
+    recentEvents: student.recentEvents.map((item) => ({ type: item.eventType, knowledgePoint: item.knowledgePoint, score: item.score, occurredAt: item.occurredAt })),
+    diagnoses: student.diagnoses.map((item) => ({ topic: item.topic, masteryScore: item.masteryScore, masteryLevel: item.masteryLevel, errorTags: item.errorTags, missingPoints: item.missingPoints, createdAt: item.createdAt }))
+  };
+  const evidenceCount = evidence.nodeMastery.length + evidence.recentEvents.length + evidence.diagnoses.length;
+  if (!evidenceCount) {
+    return { student, guidance: { content: "该学生在当前班级尚无可追溯的学习记录，暂不能生成个别化指导。", model: "", generatedAt: now() } };
+  }
+  const messages = [
+    {
+      role: "system",
+      content: "你是面向授课教师的个别化学习指导助手。只可依据用户提供的真实学习记录分析，不得补造学习行为、分数、错因或心理状态。记录不足时必须明确说明。使用中文 Markdown，按“学习判断”“优先问题”“下一步教学指导”“建议验证方式”四部分简洁作答。"
+    },
+    {
+      role: "user",
+      content: `班级：${analytics.class.name}；学科：${analytics.class.subject}；学生：${student.name}\n\n真实学习记录：\n${JSON.stringify(evidence)}`
+    }
+  ];
+  const { content, config } = await callConfiguredModel(db, messages, { maxTokens: 1600 });
+  const structured = extractJsonObject(content) || {};
+  const guidance = String(structured.guidance || structured.answer || structured.final_answer || content).trim();
+  if (!guidance) throw Object.assign(new Error("模型没有返回学生指导。"), { status: 502 });
+  return { student, guidance: { content: guidance.slice(0, 8000), model: config.model, generatedAt: now() } };
 }
 
 const INTERVENTION_TIERS = ["补基础", "巩固", "进阶"];
@@ -10584,7 +10790,7 @@ async function handleApi(req, res, pathname, searchParams) {
     if (!["teacher", "student"].includes(role)) throw Object.assign(new Error("身份必须是 teacher 或 student"), { status: 400 });
     const name = normalizeDisplayName(body.name);
     if (db.users.some((item) => String(item.name || "").trim().toLocaleLowerCase() === name.toLocaleLowerCase())) {
-      return sendError(res, 400, "用户名已存在，请更换用户名。");
+      return sendError(res, 409, "用户名已存在，请更换用户名。");
     }
     const password = normalizePasswordInput(body.password);
     const subject = role === "teacher" ? normalizeOptionalProfileField(body.subject, 40) : "";
@@ -11088,7 +11294,9 @@ async function handleApi(req, res, pathname, searchParams) {
         source: body.question?.source || body.question?.sourceTitle || "课程资料",
         durationMs: Number(body.durationMs || body.duration_ms || 0),
         answerLength: String(body.answer || "").length,
-        understandingCheck: result.accuracy >= 70 && (result.missing || []).length <= 2 ? "likely_understood" : "needs_variant_verification"
+        understandingCheck: result.accuracy >= 70 && (result.missing || []).length <= 2 ? "likely_understood" : "needs_variant_verification",
+        civicIntegration: body.question?.civicIntegration || null,
+        civicEvidence: result.civicEvidence || null
       },
       idempotencyKey: String(body.quizId || body.quiz_id || "") && String(body.question?.id || "")
         ? `knowledge-test:${body.quizId || body.quiz_id}:${body.question.id}:${result.overall?.answered || ""}`
@@ -12128,6 +12336,11 @@ async function handleApi(req, res, pathname, searchParams) {
     if (actor.role !== "admin" && klass.teacherId !== actor.id) return sendError(res, 403, "只能为自己班级确认分层干预方案");
     const groups = Array.isArray(body.groups) ? body.groups : [];
     const classStudentIds = new Set((klass.studentIds || []).map(String));
+    const errorTag = String(body.errorTag || body.topic || "").trim();
+    const analytics = classLearningAnalytics(db, actor.role === "admin" ? klass.teacherId : actor.id, klass.id);
+    const errorEvidence = analytics.errors.find((item) => item.tag === errorTag);
+    if (!errorEvidence) return sendError(res, 400, "当前班级没有该错因的真实学习记录，不能发布干预任务");
+    const evidenceStudentIds = new Set(errorEvidence.studentIds);
     const assignedIds = new Set();
     const normalizedGroups = [];
     for (const group of groups) {
@@ -12136,6 +12349,7 @@ async function handleApi(req, res, pathname, searchParams) {
       const studentIds = Array.from(new Set((Array.isArray(group?.studentIds) ? group.studentIds : []).map(String).filter(Boolean)));
       for (const studentId of studentIds) {
         if (!classStudentIds.has(studentId)) return sendError(res, 400, "分层名单包含不属于当前班级的学生");
+        if (!evidenceStudentIds.has(studentId)) return sendError(res, 400, "分层名单包含没有该错因记录的学生");
         if (assignedIds.has(studentId)) return sendError(res, 400, "每名学生只能分配到一个层级");
         assignedIds.add(studentId);
       }
@@ -12220,6 +12434,16 @@ async function handleApi(req, res, pathname, searchParams) {
     const student = analytics.students.find((item) => item.id === params.studentId);
     if (!student) return sendError(res, 404, "该学生不在当前班级");
     return send(res, 200, { ok: true, class: analytics.class, graph: analytics.graph, student });
+  }
+
+  params = routePattern(pathname, "/api/classes/:id/students/:studentId/guidance");
+  if (method === "POST" && params) {
+    requireRole(actor, ["teacher", "admin"]);
+    if (!String(params.studentId || "").trim() || params.studentId === "undefined") return sendError(res, 400, "学生标识无效，请刷新班级学情后重试");
+    const klass = (db.classes || []).find((item) => item.id === params.id);
+    if (!klass) return notFound(res);
+    const result = await classStudentGuidance(db, actor.role === "admin" ? klass.teacherId : actor.id, params.id, params.studentId);
+    return send(res, 200, { ok: true, ...result });
   }
 
   if (method === "GET" && pathname === "/api/classes") {

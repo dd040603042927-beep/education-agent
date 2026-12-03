@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="MiSans, sans-serif"><image href="../images/image13.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="none" />
+<g id="shape-2" data-pptx-object="picture" data-pptx-frame="819.93 178.93 274 136" data-pptx-source-ref="slide:2">
+<image data-pptx-object="picture" data-pptx-frame="819.93 178.93 274 136" href="../images/image14.png" x="819.93" y="178.93" width="274" height="136" preserveAspectRatio="none" />
+</g>
+<g id="shape-3" data-pptx-object="shape" data-pptx-frame="753.19 341.84 393.55 109.31" data-pptx-prst="rect" data-pptx-source-ref="slide:3" data-pptx-semantic-object="shape">
+<path d="M 753.19 341.84 L 1146.74 341.84 L 1146.74 451.14 L 753.19 451.14 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="1137.14" y="430.63874016" text-anchor="end" xml:space="preserve" font-family="&quot;楷体&quot;, MiSans, sans-serif" font-size="88" fill="#001A3A" data-pptx-text-baseline="metrics-v1">项目缘起</text>
+</g>
+<g id="shape-4" data-pptx-object="shape" data-pptx-frame="864.67 183.19 170.6 131.74" data-pptx-prst="rect" data-pptx-source-ref="slide:4" data-pptx-semantic-object="shape">
+<path d="M 864.67 183.19 L 1035.27 183.19 L 1035.27 314.93 L 864.67 314.93 Z" fill="#000000" fill-opacity="0" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-5" data-pptx-object="shape" data-pptx-frame="871.63 192.39 170.6 136" data-pptx-prst="rect" data-pptx-source-ref="slide:5" data-pptx-semantic-object="shape">
+<path d="M 871.63 192.39 L 1042.23 192.39 L 1042.23 328.39 L 871.63 328.39 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="871.63" y="297.45270341" text-anchor="start" xml:space="preserve" font-size="128" fill="#FFFFFF" data-pptx-text-baseline="metrics-v1">01</text>
+</g>
+<g id="shape-6" data-pptx-object="picture" data-pptx-frame="1093.93 26.93 138 27" data-pptx-source-ref="slide:6">
+<image data-pptx-object="picture" data-pptx-frame="1093.93 26.93 138 27" href="../images/image12.png" x="1093.93" y="26.93" width="138" height="27" preserveAspectRatio="none" />
+</g></svg>

@@ -9,7 +9,12 @@ class RecoverableQueue {
 
   start() {
     if (this.timer || typeof this.storage.claimNextJob !== "function") return;
-    this.storage.recoverJobs?.();
+    try {
+      this.storage.recoverJobs?.();
+    } catch (error) {
+      console.error("[queue] recovery disabled:", error?.message || error);
+      return;
+    }
     this.timer = setInterval(() => this.drain().catch((error) => console.error("[queue]", error)), this.pollMs);
     this.timer.unref?.();
     this.drain().catch((error) => console.error("[queue]", error));

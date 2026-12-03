@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;宋体&quot;, sans-serif"><image href="../images/image5.jpeg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none" />
+<g id="shape-2" data-pptx-object="shape" data-pptx-frame="110.83 -0.76 342.26 81.79" data-pptx-prst="rect" data-pptx-source-ref="slide:2" data-pptx-semantic-object="shape">
+<path d="M 110.83 -0.76 L 453.09 -0.76 L 453.09 81.03 L 110.83 81.03 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="110.83" y="71.24094488" text-anchor="start" xml:space="preserve" font-family="&quot;楷体&quot;, MiSans, sans-serif" font-size="53.33" fill="#0D0D0D" data-pptx-text-baseline="metrics-v1">系统整体架构</text>
+</g>
+<g id="shape-3" data-pptx-object="shape" data-pptx-frame="8.77 106.81 15.9 97.95" data-pptx-prst="rect" data-pptx-source-ref="slide:3" data-pptx-semantic-object="shape">
+<path d="M 8.77 106.81 L 24.67 106.81 L 24.67 204.76 L 8.77 204.76 Z" fill="#4874CB" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-4" data-pptx-object="shape" data-pptx-frame="28.63 106.81 881.78 97.95" data-pptx-prst="rect" data-pptx-source-ref="slide:4" data-pptx-semantic-object="shape">
+<path d="M 28.63 106.81 L 910.41 106.81 L 910.41 204.76 L 28.63 204.76 Z" fill="#FFFFFF" stroke-width="2" stroke="#4874CB" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-5" data-pptx-object="shape" data-pptx-frame="884.97 106.84 25.44 24" data-pptx-prst="rtTriangle" transform="translate(897.69 118.84) scale(-1 -1) translate(-897.69 -118.84)" data-pptx-source-ref="slide:5" data-pptx-semantic-object="shape">
+<path d="M 884.97 130.84 L 884.97 106.84 L 910.41 130.84 Z" fill="#4874CB" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-12" data-pptx-object="shape" data-pptx-frame="38.31 106.81 218.22 48.47" data-pptx-prst="rect" data-pptx-source-ref="slide:12" data-pptx-semantic-object="shape">
+<path d="M 38.31 106.81 L 256.52 106.81 L 256.52 155.27 L 38.31 155.27 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="47.91" y="142.27244094" text-anchor="start" xml:space="preserve" font-size="32" fill="#000000" data-pptx-text-baseline="metrics-v1">前端交互层</text>
+</g>
+<g id="shape-13" data-pptx-object="shape" data-pptx-frame="38.31 162.7 855.2 38.78" data-pptx-prst="rect" data-pptx-source-ref="slide:13" data-pptx-semantic-object="shape">
+<path d="M 38.31 162.7 L 893.5 162.7 L 893.5 201.48 L 38.31 201.48 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="47.91" y="190.16986877" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" data-pptx-text-baseline="metrics-v1">静态 SPA 页面，按角色构建教师端、学生端和管理员界面，统一调用后端 API。</text>
+</g>
+<g id="shape-18" data-pptx-object="shape" data-pptx-frame="8.77 218.33 15.9 97.95" data-pptx-prst="rect" data-pptx-source-ref="slide:18" data-pptx-semantic-object="shape">
+<path d="M 8.77 218.33 L 24.67 218.33 L 24.67 316.28 L 8.77 316.28 Z" fill="#4874CB" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-19" data-pptx-object="shape" data-pptx-frame="28.63 218.33 1119.93 97.9" data-pptx-prst="rect" data-pptx-source-ref="slide:19" data-pptx-semantic-object="shape">
+<path d="M 28.63 218.33 L 1148.56 218.33 L 1148.56 316.23 L 28.63 316.23 Z" fill="#FFFFFF" stroke-width="2" stroke="#4874CB" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-20" data-pptx-object="shape" data-pptx-frame="1124.81 218.33 25.44 24" data-pptx-prst="rtTriangle" transform="translate(1137.53 230.33) scale(-1 -1) translate(-1137.53 -230.33)" data-pptx-source-ref="slide:20" data-pptx-semantic-object="shape">
+<path d="M 1124.81 242.33 L 1124.81 218.33 L 1150.25 242.33 Z" fill="#4874CB" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-21" data-pptx-object="shape" data-pptx-frame="38.31 218.33 218.22 48.47" data-pptx-prst="rect" data-pptx-source-ref="slide:21" data-pptx-semantic-object="shape">
+<path d="M 38.31 218.33 L 256.52 218.33 L 256.52 266.79 L 38.31 266.79 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="47.91" y="253.79233596" text-anchor="start" xml:space="preserve" font-size="32" fill="#000000" data-pptx-text-baseline="metrics-v1">后端服务层</text>
+</g>
+<g id="shape-22" data-pptx-object="shape" data-pptx-frame="38.31 274.22 1110.25 38.78" data-pptx-prst="rect" data-pptx-source-ref="slide:22" data-pptx-semantic-object="shape">
+<path d="M 38.31 274.22 L 1148.56 274.22 L 1148.56 313 L 38.31 313 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="47.91" y="301.68976378" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" data-pptx-text-baseline="metrics-v1">基于原生 Node.js 提供 REST API，负责认证、权限、资料解析、图谱任务、班级、作业、消息等业务。</text>
+</g>
+<g id="shape-23" data-pptx-object="shape" data-pptx-frame="8.77 335.64 15.9 97.95" data-pptx-prst="rect" data-pptx-source-ref="slide:23" data-pptx-semantic-object="shape">
+<path d="M 8.77 335.64 L 24.67 335.64 L 24.67 433.59 L 8.77 433.59 Z" fill="#4874CB" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-24" data-pptx-object="shape" data-pptx-frame="28.63 335.64 941.9 97.95" data-pptx-prst="rect" data-pptx-source-ref="slide:24" data-pptx-semantic-object="shape">
+<path d="M 28.63 335.64 L 970.53 335.64 L 970.53 433.59 L 28.63 433.59 Z" fill="#FFFFFF" stroke-width="2" stroke="#4874CB" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-25" data-pptx-object="shape" data-pptx-frame="945.09 336.13 25.44 24" data-pptx-prst="rtTriangle" transform="translate(957.81 348.13) scale(-1 -1) translate(-957.81 -348.13)" data-pptx-source-ref="slide:25" data-pptx-semantic-object="shape">
+<path d="M 945.09 360.13 L 945.09 336.13 L 970.53 360.13 Z" fill="#4874CB" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-26" data-pptx-object="shape" data-pptx-frame="38.31 335.64 218.22 48.47" data-pptx-prst="rect" data-pptx-source-ref="slide:26" data-pptx-semantic-object="shape">
+<path d="M 38.31 335.64 L 256.52 335.64 L 256.52 384.1 L 38.31 384.1 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="47.91" y="371.10257218" text-anchor="start" xml:space="preserve" font-size="32" fill="#000000" data-pptx-text-baseline="metrics-v1">AI 能力层</text>
+</g>
+<g id="shape-27" data-pptx-object="shape" data-pptx-frame="38.31 391.53 932.22 38.78" data-pptx-prst="rect" data-pptx-source-ref="slide:27" data-pptx-semantic-object="shape">
+<path d="M 38.31 391.53 L 970.53 391.53 L 970.53 430.31 L 38.31 430.31 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="47.91" y="419" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" data-pptx-text-baseline="metrics-v1">统一入口 /api/ai/chat，根据教师端和学生端任务组织上下文，并对接 Dify 工作流。</text>
+</g>
+<g id="shape-28" data-pptx-object="shape" data-pptx-frame="8.77 447.16 15.9 97.95" data-pptx-prst="rect" data-pptx-source-ref="slide:28" data-pptx-semantic-object="shape">
+<path d="M 8.77 447.16 L 24.67 447.16 L 24.67 545.11 L 8.77 545.11 Z" fill="#4874CB" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-29" data-pptx-object="shape" data-pptx-frame="28.63 447.16 1206.99 97.9" data-pptx-prst="rect" data-pptx-source-ref="slide:29" data-pptx-semantic-object="shape">
+<path d="M 28.63 447.16 L 1235.61 447.16 L 1235.61 545.06 L 28.63 545.06 Z" fill="#FFFFFF" stroke-width="2" stroke="#4874CB" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-30" data-pptx-object="shape" data-pptx-frame="1210.17 447.39 25.44 24" data-pptx-prst="rtTriangle" transform="translate(1222.89 459.39) scale(-1 -1) translate(-1222.89 -459.39)" data-pptx-source-ref="slide:30" data-pptx-semantic-object="shape">
+<path d="M 1210.17 471.39 L 1210.17 447.39 L 1235.61 471.39 Z" fill="#4874CB" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-31" data-pptx-object="shape" data-pptx-frame="38.31 447.16 218.22 48.47" data-pptx-prst="rect" data-pptx-source-ref="slide:31" data-pptx-semantic-object="shape">
+<path d="M 38.31 447.16 L 256.52 447.16 L 256.52 495.62 L 38.31 495.62 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="47.91" y="482.62246719" text-anchor="start" xml:space="preserve" font-size="32" fill="#000000" data-pptx-text-baseline="metrics-v1">数据持久层</text>
+</g>
+<g id="shape-32" data-pptx-object="shape" data-pptx-frame="38.31 503.05 1213.06 38.78" data-pptx-prst="rect" data-pptx-source-ref="slide:32" data-pptx-semantic-object="shape">
+<path d="M 38.31 503.05 L 1251.37 503.05 L 1251.37 541.83 L 38.31 541.83 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="47.91" y="530.51989501" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" data-pptx-text-baseline="metrics-v1">原型阶段采用本地 JSON 保存用户、资料、图谱、作业、会话和学习画像，上传与图谱任务写入 data/runtime。</text>
+</g>
+<g id="shape-33" data-pptx-object="shape" data-pptx-frame="8.77 563.14 15.9 97.95" data-pptx-prst="rect" data-pptx-source-ref="slide:33" data-pptx-semantic-object="shape">
+<path d="M 8.77 563.14 L 24.67 563.14 L 24.67 661.09 L 8.77 661.09 Z" fill="#4874CB" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-34" data-pptx-object="shape" data-pptx-frame="28.63 563.14 1127.71 97.9" data-pptx-prst="rect" data-pptx-source-ref="slide:34" data-pptx-semantic-object="shape">
+<path d="M 28.63 563.14 L 1156.34 563.14 L 1156.34 661.04 L 28.63 661.04 Z" fill="#FFFFFF" stroke-width="2" stroke="#4874CB" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-35" data-pptx-object="shape" data-pptx-frame="1130.9 563.37 25.44 24" data-pptx-prst="rtTriangle" transform="translate(1143.62 575.37) scale(-1 -1) translate(-1143.62 -575.37)" data-pptx-source-ref="slide:35" data-pptx-semantic-object="shape">
+<path d="M 1130.9 587.37 L 1130.9 563.37 L 1156.34 587.37 Z" fill="#4874CB" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-36" data-pptx-object="shape" data-pptx-frame="38.31 563.14 218.22 48.47" data-pptx-prst="rect" data-pptx-source-ref="slide:36" data-pptx-semantic-object="shape">
+<path d="M 38.31 563.14 L 256.52 563.14 L 256.52 611.6 L 38.31 611.6 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="47.91" y="598.60167979" text-anchor="start" xml:space="preserve" font-size="32" fill="#000000" data-pptx-text-baseline="metrics-v1">安全运维层</text>
+</g>
+<g id="shape-37" data-pptx-object="shape" data-pptx-frame="38.31 619.03 1213.06 38.78" data-pptx-prst="rect" data-pptx-source-ref="slide:37" data-pptx-semantic-object="shape">
+<path d="M 38.31 619.03 L 1251.37 619.03 L 1251.37 657.81 L 38.31 657.81 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="47.91" y="646.49910761" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" data-pptx-text-baseline="metrics-v1">支持 HttpOnly 会话 Cookie、scrypt 密码哈希、审计日志、健康检查接口、备份脚本与 Docker 部署。</text>
+</g></svg>

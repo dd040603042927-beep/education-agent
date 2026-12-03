@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "ppt_to_md.py",
+  "conversion_type": "pptx",
+  "source": {
+    "path": "D:/education-agent/ppt-projects/zhixueban_20261124/sources/source.pptx",
+    "name": "source.pptx",
+    "suffix": ".pptx",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 8053923
+  },
+  "outputs": {
+    "markdown": "source_readback.md",
+    "asset_dir": "source_readback_files",
+    "image_manifest": "source_readback_files/image_manifest.json",
+    "image_count": 24
+  },
+  "markdown": {
+    "line_count": 1059,
+    "char_count": 25252,
+    "heading_count": 33,
+    "table_count": 0,
+    "image_ref_count": 49,
+    "link_count": 0
+  },
+  "warnings": []
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "ppt_to_md.py",
+  "conversion_type": "pptx",
+  "source": {
+    "path": "D:/education-agent/ppt-projects/zhixueban_20261124/exports/zhixueban_20261124_20261124_231924.pptx",
+    "name": "zhixueban_20261124_20261124_231924.pptx",
+    "suffix": ".pptx",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 7858210
+  },
+  "outputs": {
+    "markdown": "final_readback.md",
+    "asset_dir": "final_readback_files",
+    "image_manifest": "final_readback_files/image_manifest.json",
+    "image_count": 24
+  },
+  "markdown": {
+    "line_count": 401,
+    "char_count": 4283,
+    "heading_count": 17,
+    "table_count": 0,
+    "image_ref_count": 51,
+    "link_count": 0
+  },
+  "warnings": []
+}

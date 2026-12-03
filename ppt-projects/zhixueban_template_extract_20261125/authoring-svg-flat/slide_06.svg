@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="960" height="540" viewBox="0 0 960 540" font-family="&quot;微软雅黑&quot;, sans-serif"><defs><pattern id="bgpatt1" patternUnits="userSpaceOnUse" width="8" height="8" data-pptx-pattern="ltUpDiag" data-pptx-fg="#F2F2F2" data-pptx-bg="#FFFFFF"><rect width="8" height="8" fill="#FFFFFF" /><path d="M -2 8 L 8 -2 M 0 10 L 10 0" stroke="#F2F2F2" stroke-width="1" fill="none" /></pattern></defs><rect x="0" y="0" width="960" height="540" fill="url(#bgpatt1)" />
+<g id="shape-31" data-pptx-object="shape" data-pptx-frame="26.41 20.52 232.69 38.13" data-pptx-prst="rect" data-pptx-source-ref="slide:31" data-pptx-semantic-object="shape">
+<path d="M 26.41 20.52 L 259.09 20.52 L 259.09 58.66 L 26.41 58.66 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="36.01" y="47.99013123" text-anchor="start" xml:space="preserve" font-size="23.53" fill="#112F70" font-weight="bold" data-pptx-text-baseline="metrics-v1">单击添加标题</text>
+</g>
+<g id="shape-32" data-pptx-object="shape" data-pptx-frame="11.29 20.52 9.21 36.5" data-pptx-prst="rect" data-pptx-source-ref="slide:32" data-pptx-semantic-object="shape">
+<path d="M 11.29 20.52 L 20.5 20.52 L 20.5 57.03 L 11.29 57.03 Z" fill="#112F70" stroke="none" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-33" data-pptx-object="shape" data-pptx-frame="22.16 20.52 7.55 36.5" data-pptx-prst="rect" data-pptx-source-ref="slide:33" data-pptx-semantic-object="shape">
+<path d="M 22.16 20.52 L 29.71 20.52 L 29.71 57.03 L 22.16 57.03 Z" fill="#112F70" stroke="none" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-5" data-pptx-object="group" data-pptx-frame="85.63 169.89 148.46 212.4" data-pptx-source-ref="slide:5">
+<g id="shape-6" data-pptx-object="shape" data-pptx-frame="119.44 169.89 81.21 29.64" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:6" data-pptx-semantic-object="shape">
+<path d="M 130.22 199.53 L 189.87 199.53 L 200.65 169.89 L 119.44 169.89 L 130.22 199.53 Z" data-pptx-part="geometry" fill="#112F70" stroke="none" stroke-width="1" />
+
+</g>
+<g id="shape-7" data-pptx-object="shape" data-pptx-frame="85.63 169.89 67.86 117.72" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:7" data-pptx-semantic-object="shape">
+<path d="M 85.63 199.53 C 123.78 287.6 123.78 287.6 123.78 287.6 C 131.94 280.63 142.13 275.98 153.49 274.52 C 126.11 199.53 126.11 199.53 126.11 199.53 C 115.34 169.89 115.34 169.89 115.34 169.89 L 85.63 199.53 Z" data-pptx-part="geometry" fill="#112F70" stroke="none" stroke-width="1" />
+
+</g>
+<g id="shape-8" data-pptx-object="shape" data-pptx-frame="166.35 169.89 67.74 117.35" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:8" data-pptx-semantic-object="shape">
+<path d="M 204.44 169.89 C 193.68 199.51 193.68 199.51 193.68 199.51 C 166.35 274.45 166.35 274.45 166.35 274.45 C 177.69 275.62 187.86 280.26 196.3 287.23 C 234.09 199.51 234.09 199.51 234.09 199.51 L 204.44 169.89 Z" data-pptx-part="geometry" fill="#112F70" stroke="none" stroke-width="1" />
+
+</g>
+<g id="shape-9" data-pptx-object="shape" data-pptx-frame="107.8 277.68 104.85 104.61" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:9" data-pptx-semantic-object="shape">
+<path d="M 156.99 285.76 C 156.69 285.76 156.11 285.76 155.53 286.06 C 145.92 286.93 137.48 291 130.78 296.82 C 130.2 297.4 129.91 297.69 129.62 297.98 C 129.03 298.27 128.74 298.86 128.45 299.15 C 120.59 307 115.64 318.06 115.64 329.98 C 115.64 354.42 135.73 374.2 160.19 374.2 C 184.65 374.2 204.45 354.42 204.45 329.98 C 204.45 317.77 199.5 307 191.63 298.86 C 191.34 298.56 191.05 298.27 190.47 297.69 C 190.18 297.4 189.6 297.11 189.31 296.82 C 182.61 290.71 173.87 286.93 164.26 285.76 C 163.97 285.76 163.39 285.76 162.81 285.76 C 162.23 285.76 161.64 285.76 161.06 285.76 C 160.77 285.76 160.48 285.76 160.19 285.76 C 159.61 285.76 159.32 285.76 158.73 285.76 C 158.15 285.76 157.57 285.76 156.99 285.76 Z M 158.48 277.68 C 159.06 277.68 159.64 277.68 160.23 277.68 C 160.52 277.68 161.1 277.68 161.39 277.68 C 161.97 277.68 162.56 277.68 163.43 277.68 C 164.01 277.97 164.6 277.97 165.18 277.97 C 176.54 278.84 186.73 283.49 194.6 290.76 C 195.18 291.05 195.76 291.63 196.05 291.92 C 196.63 292.5 196.93 292.79 197.51 293.37 C 206.83 302.67 212.65 315.75 212.65 329.98 C 212.65 359.04 189.06 382.29 160.23 382.29 C 131.1 382.29 107.8 359.04 107.8 329.98 C 107.8 315.75 113.33 302.96 122.65 293.66 C 122.95 293.08 123.53 292.79 123.82 292.21 C 124.4 291.63 124.98 291.34 125.28 291.05 C 133.43 283.78 143.62 279.13 154.69 277.97 C 155.28 277.97 155.86 277.97 156.73 277.97 C 157.31 277.68 157.9 277.68 158.48 277.68 Z" data-pptx-part="geometry" fill="#112F70" stroke="none" stroke-width="1" />
+
+</g>
+<g id="shape-10" data-pptx-object="shape" data-pptx-frame="129.02 303.1 57.45 52.44" data-pptx-prst="rect" data-pptx-source-ref="slide:10" data-pptx-semantic-object="shape">
+<path d="M 129.02 303.1 L 186.47 303.1 L 186.47 355.54 L 129.02 355.54 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="157.75" y="341.23460725" text-anchor="middle" xml:space="preserve" font-family="&quot;方正姚体&quot;, sans-serif" font-size="35.27" fill="#112F70" font-weight="bold" data-pptx-text-baseline="metrics-v1">01</text>
+</g>
+</g>
+<g id="shape-11" data-pptx-object="group" data-pptx-frame="293.77 169.89 148.46 212.4" data-pptx-source-ref="slide:11">
+<g id="shape-12" data-pptx-object="shape" data-pptx-frame="327.58 169.89 81.21 29.64" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:12" data-pptx-semantic-object="shape">
+<path d="M 338.36 199.53 L 398.01 199.53 L 408.79 169.89 L 327.58 169.89 L 338.36 199.53 Z" data-pptx-part="geometry" fill="#112F70" stroke="none" stroke-width="1" />
+
+</g>
+<g id="shape-13" data-pptx-object="shape" data-pptx-frame="293.77 169.89 67.86 117.72" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:13" data-pptx-semantic-object="shape">
+<path d="M 293.77 199.53 C 331.92 287.6 331.92 287.6 331.92 287.6 C 340.08 280.63 350.27 275.98 361.63 274.52 C 334.25 199.53 334.25 199.53 334.25 199.53 C 323.48 169.89 323.48 169.89 323.48 169.89 L 293.77 199.53 Z" data-pptx-part="geometry" fill="#112F70" stroke="none" stroke-width="1" />
+
+</g>
+<g id="shape-14" data-pptx-object="shape" data-pptx-frame="374.49 169.89 67.74 117.35" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:14" data-pptx-semantic-object="shape">
+<path d="M 412.58 169.89 C 401.82 199.51 401.82 199.51 401.82 199.51 C 374.49 274.45 374.49 274.45 374.49 274.45 C 385.83 275.62 396.01 280.26 404.44 287.23 C 442.23 199.51 442.23 199.51 442.23 199.51 L 412.58 169.89 Z" data-pptx-part="geometry" fill="#112F70" stroke="none" stroke-width="1" />
+
+</g>
+<g id="shape-15" data-pptx-object="shape" data-pptx-frame="315.94 277.68 104.85 104.61" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:15" data-pptx-semantic-object="shape">
+<path d="M 365.13 285.76 C 364.84 285.76 364.25 285.76 363.67 286.06 C 354.06 286.93 345.62 291 338.92 296.82 C 338.34 297.4 338.05 297.69 337.76 297.98 C 337.17 298.27 336.88 298.86 336.59 299.15 C 328.73 307 323.78 318.06 323.78 329.98 C 323.78 354.42 343.87 374.2 368.33 374.2 C 392.79 374.2 412.59 354.42 412.59 329.98 C 412.59 317.77 407.64 307 399.78 298.86 C 399.49 298.56 399.19 298.27 398.61 297.69 C 398.32 297.4 397.74 297.11 397.45 296.82 C 390.75 290.71 382.02 286.93 372.41 285.76 C 372.12 285.76 371.53 285.76 370.95 285.76 C 370.37 285.76 369.79 285.76 369.2 285.76 C 368.91 285.76 368.62 285.76 368.33 285.76 C 367.75 285.76 367.46 285.76 366.87 285.76 C 366.29 285.76 365.71 285.76 365.13 285.76 Z M 366.62 277.68 C 367.2 277.68 367.79 277.68 368.37 277.68 C 368.66 277.68 369.24 277.68 369.53 277.68 C 370.12 277.68 370.7 277.68 371.57 277.68 C 372.15 277.97 372.74 277.97 373.32 277.97 C 384.68 278.84 394.87 283.49 402.74 290.76 C 403.32 291.05 403.9 291.63 404.19 291.92 C 404.78 292.5 405.07 292.79 405.65 293.37 C 414.97 302.67 420.79 315.75 420.79 329.98 C 420.79 359.04 397.2 382.29 368.37 382.29 C 339.24 382.29 315.94 359.04 315.94 329.98 C 315.94 315.75 321.48 302.96 330.8 293.66 C 331.09 293.08 331.67 292.79 331.96 292.21 C 332.54 291.63 333.13 291.34 333.42 291.05 C 341.57 283.78 351.77 279.13 362.83 277.97 C 363.42 277.97 364 277.97 364.87 277.97 C 365.46 277.68 366.04 277.68 366.62 277.68 Z" data-pptx-part="geometry" fill="#112F70" stroke="none" stroke-width="1" />
+
+</g>
+<g id="shape-16" data-pptx-object="shape" data-pptx-frame="327.58 303.34 80.2 52.44" data-pptx-prst="rect" data-pptx-source-ref="slide:16" data-pptx-semantic-object="shape">
+<path d="M 327.58 303.34 L 407.78 303.34 L 407.78 355.78 L 327.58 355.78 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="367.68" y="341.47025535" text-anchor="middle" xml:space="preserve" font-family="&quot;方正姚体&quot;, sans-serif" font-size="35.27" fill="#112F70" font-weight="bold" data-pptx-text-baseline="metrics-v1">02</text>
+</g>
+</g>
+<g id="shape-17" data-pptx-object="group" data-pptx-frame="502.65 169.89 148.46 212.4" data-pptx-source-ref="slide:17">
+<g id="shape-18" data-pptx-object="shape" data-pptx-frame="536.45 169.89 81.21 29.64" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:18" data-pptx-semantic-object="shape">
+<path d="M 547.23 199.53 L 606.89 199.53 L 617.67 169.89 L 536.45 169.89 L 547.23 199.53 Z" data-pptx-part="geometry" fill="#112F70" stroke="none" stroke-width="1" />
+
+</g>
+<g id="shape-19" data-pptx-object="shape" data-pptx-frame="502.65 169.89 67.86 117.72" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:19" data-pptx-semantic-object="shape">
+<path d="M 502.65 199.53 C 540.8 287.6 540.8 287.6 540.8 287.6 C 548.96 280.63 559.15 275.98 570.51 274.52 C 543.13 199.53 543.13 199.53 543.13 199.53 C 532.35 169.89 532.35 169.89 532.35 169.89 L 502.65 199.53 Z" data-pptx-part="geometry" fill="#112F70" stroke="none" stroke-width="1" />
+
+</g>
+<g id="shape-20" data-pptx-object="shape" data-pptx-frame="583.37 169.89 67.74 117.35" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:20" data-pptx-semantic-object="shape">
+<path d="M 621.45 169.89 C 610.7 199.51 610.7 199.51 610.7 199.51 C 583.37 274.45 583.37 274.45 583.37 274.45 C 594.71 275.62 604.88 280.26 613.31 287.23 C 651.11 199.51 651.11 199.51 651.11 199.51 L 621.45 169.89 Z" data-pptx-part="geometry" fill="#112F70" stroke="none" stroke-width="1" />
+
+</g>
+<g id="shape-21" data-pptx-object="shape" data-pptx-frame="524.82 277.68 104.85 104.61" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:21" data-pptx-semantic-object="shape">
+<path d="M 574 285.76 C 573.71 285.76 573.13 285.76 572.55 286.06 C 562.94 286.93 554.5 291 547.8 296.82 C 547.22 297.4 546.93 297.69 546.63 297.98 C 546.05 298.27 545.76 298.86 545.47 299.15 C 537.61 307 532.66 318.06 532.66 329.98 C 532.66 354.42 552.75 374.2 577.21 374.2 C 601.67 374.2 621.46 354.42 621.46 329.98 C 621.46 317.77 616.51 307 608.65 298.86 C 608.36 298.56 608.07 298.27 607.49 297.69 C 607.2 297.4 606.61 297.11 606.32 296.82 C 599.63 290.71 590.89 286.93 581.28 285.76 C 580.99 285.76 580.41 285.76 579.83 285.76 C 579.24 285.76 578.66 285.76 578.08 285.76 C 577.79 285.76 577.5 285.76 577.21 285.76 C 576.62 285.76 576.33 285.76 575.75 285.76 C 575.17 285.76 574.59 285.76 574 285.76 Z M 575.5 277.68 C 576.08 277.68 576.66 277.68 577.24 277.68 C 577.54 277.68 578.12 277.68 578.41 277.68 C 578.99 277.68 579.57 277.68 580.45 277.68 C 581.03 277.97 581.61 277.97 582.2 277.97 C 593.56 278.84 603.75 283.49 611.61 290.76 C 612.2 291.05 612.78 291.63 613.07 291.92 C 613.65 292.5 613.94 292.79 614.53 293.37 C 623.85 302.67 629.67 315.75 629.67 329.98 C 629.67 359.04 606.08 382.29 577.24 382.29 C 548.12 382.29 524.82 359.04 524.82 329.98 C 524.82 315.75 530.35 302.96 539.67 293.66 C 539.96 293.08 540.55 292.79 540.84 292.21 C 541.42 291.63 542 291.34 542.29 291.05 C 550.45 283.78 560.64 279.13 571.71 277.97 C 572.29 277.97 572.88 277.97 573.75 277.97 C 574.33 277.68 574.91 277.68 575.5 277.68 Z" data-pptx-part="geometry" fill="#112F70" stroke="none" stroke-width="1" />
+
+</g>
+<g id="shape-22" data-pptx-object="shape" data-pptx-frame="535.2 302.98 80.2 52.44" data-pptx-prst="rect" data-pptx-source-ref="slide:22" data-pptx-semantic-object="shape">
+<path d="M 535.2 302.98 L 615.4 302.98 L 615.4 355.42 L 535.2 355.42 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="575.3" y="341.11184493" text-anchor="middle" xml:space="preserve" font-family="&quot;方正姚体&quot;, sans-serif" font-size="35.27" fill="#112F70" font-weight="bold" data-pptx-text-baseline="metrics-v1">03</text>
+</g>
+</g>
+<g id="shape-23" data-pptx-object="group" data-pptx-frame="710.79 169.89 148.46 212.4" data-pptx-source-ref="slide:23">
+<g id="shape-24" data-pptx-object="shape" data-pptx-frame="744.6 169.89 81.21 29.64" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:24" data-pptx-semantic-object="shape">
+<path d="M 755.38 199.53 L 815.03 199.53 L 825.81 169.89 L 744.6 169.89 L 755.38 199.53 Z" data-pptx-part="geometry" fill="#112F70" stroke="none" stroke-width="1" />
+
+</g>
+<g id="shape-25" data-pptx-object="shape" data-pptx-frame="710.79 169.89 67.86 117.72" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:25" data-pptx-semantic-object="shape">
+<path d="M 710.79 199.53 C 748.94 287.6 748.94 287.6 748.94 287.6 C 757.1 280.63 767.29 275.98 778.65 274.52 C 751.27 199.53 751.27 199.53 751.27 199.53 C 740.5 169.89 740.5 169.89 740.5 169.89 L 710.79 199.53 Z" data-pptx-part="geometry" fill="#112F70" stroke="none" stroke-width="1" />
+
+</g>
+<g id="shape-26" data-pptx-object="shape" data-pptx-frame="791.51 169.89 67.74 117.35" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:26" data-pptx-semantic-object="shape">
+<path d="M 829.6 169.89 C 818.84 199.51 818.84 199.51 818.84 199.51 C 791.51 274.45 791.51 274.45 791.51 274.45 C 802.85 275.62 813.02 280.26 821.46 287.23 C 859.25 199.51 859.25 199.51 859.25 199.51 L 829.6 169.89 Z" data-pptx-part="geometry" fill="#112F70" stroke="none" stroke-width="1" />
+
+</g>
+<g id="shape-27" data-pptx-object="shape" data-pptx-frame="732.96 277.68 104.85 104.61" data-pptx-geometry-kind="custom" data-pptx-source-ref="slide:27" data-pptx-semantic-object="shape">
+<path d="M 782.15 285.76 C 781.85 285.76 781.27 285.76 780.69 286.06 C 771.08 286.93 762.64 291 755.94 296.82 C 755.36 297.4 755.07 297.69 754.78 297.98 C 754.19 298.27 753.9 298.86 753.61 299.15 C 745.75 307 740.8 318.06 740.8 329.98 C 740.8 354.42 760.89 374.2 785.35 374.2 C 809.81 374.2 829.61 354.42 829.61 329.98 C 829.61 317.77 824.66 307 816.79 298.86 C 816.5 298.56 816.21 298.27 815.63 297.69 C 815.34 297.4 814.76 297.11 814.47 296.82 C 807.77 290.71 799.03 286.93 789.42 285.76 C 789.13 285.76 788.55 285.76 787.97 285.76 C 787.39 285.76 786.8 285.76 786.22 285.76 C 785.93 285.76 785.64 285.76 785.35 285.76 C 784.77 285.76 784.47 285.76 783.89 285.76 C 783.31 285.76 782.73 285.76 782.15 285.76 Z M 783.64 277.68 C 784.22 277.68 784.8 277.68 785.39 277.68 C 785.68 277.68 786.26 277.68 786.55 277.68 C 787.13 277.68 787.72 277.68 788.59 277.68 C 789.17 277.97 789.76 277.97 790.34 277.97 C 801.7 278.84 811.89 283.49 819.75 290.76 C 820.34 291.05 820.92 291.63 821.21 291.92 C 821.79 292.5 822.09 292.79 822.67 293.37 C 831.99 302.67 837.81 315.75 837.81 329.98 C 837.81 359.04 814.22 382.29 785.39 382.29 C 756.26 382.29 732.96 359.04 732.96 329.98 C 732.96 315.75 738.49 302.96 747.81 293.66 C 748.11 293.08 748.69 292.79 748.98 292.21 C 749.56 291.63 750.14 291.34 750.44 291.05 C 758.59 283.78 768.78 279.13 779.85 277.97 C 780.43 277.97 781.02 277.97 781.89 277.97 C 782.47 277.68 783.06 277.68 783.64 277.68 Z" data-pptx-part="geometry" fill="#112F70" stroke="none" stroke-width="1" />
+
+</g>
+<g id="shape-28" data-pptx-object="shape" data-pptx-frame="745.75 302.98 80.2 52.44" data-pptx-prst="rect" data-pptx-source-ref="slide:28" data-pptx-semantic-object="shape">
+<path d="M 745.75 302.98 L 825.95 302.98 L 825.95 355.42 L 745.75 355.42 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="785.85" y="341.11184493" text-anchor="middle" xml:space="preserve" font-family="&quot;方正姚体&quot;, sans-serif" font-size="35.27" fill="#112F70" font-weight="bold" data-pptx-text-baseline="metrics-v1">04</text>
+</g>
+</g>
+<g id="shape-29" data-pptx-object="shape" data-pptx-frame="76.73 407.71 170.4 84.73" data-pptx-prst="rect" data-pptx-source-ref="slide:29" data-pptx-semantic-object="shape">
+<path d="M 76.73 407.71 L 247.13 407.71 L 247.13 492.44 L 76.73 492.44 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="86.33" y="424.50971129" text-anchor="start" xml:space="preserve" font-size="13" fill="#112F70" data-pptx-text-baseline="metrics-v1" data-pptx-text-model="paragraphs" data-paragraph-line-height="12.96"><tspan><tspan> 单击此处输入标题</tspan></tspan><tspan fill="#404040" font-size="10.8" data-paragraph-space-before="1.306667"><tspan>请在这里输入您的主要叙述内容</tspan></tspan><tspan fill="#404040" font-size="10.8"><tspan>请在这里输入您的主要叙述内容</tspan></tspan></text>
+</g>
+<g id="shape-30" data-pptx-object="shape" data-pptx-frame="284.36 407.71 170.4 84.73" data-pptx-prst="rect" data-pptx-source-ref="slide:30" data-pptx-semantic-object="shape">
+<path d="M 284.36 407.71 L 454.76 407.71 L 454.76 492.44 L 284.36 492.44 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="293.96" y="424.50971129" text-anchor="start" xml:space="preserve" font-size="13" fill="#112F70" data-pptx-text-baseline="metrics-v1" data-pptx-text-model="paragraphs" data-paragraph-line-height="12.96"><tspan><tspan> 单击此处输入标题</tspan></tspan><tspan fill="#404040" font-size="10.8" data-paragraph-space-before="1.306667"><tspan>请在这里输入您的主要叙述内容</tspan></tspan><tspan fill="#404040" font-size="10.8"><tspan>请在这里输入您的主要叙述内容</tspan></tspan></text>
+</g>
+<g id="shape-34" data-pptx-object="shape" data-pptx-frame="492.02 408.25 170.4 84.73" data-pptx-prst="rect" data-pptx-source-ref="slide:34" data-pptx-semantic-object="shape">
+<path d="M 492.02 408.25 L 662.42 408.25 L 662.42 492.99 L 492.02 492.99 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="501.62" y="425.05249344" text-anchor="start" xml:space="preserve" font-size="13" fill="#112F70" data-pptx-text-baseline="metrics-v1" data-pptx-text-model="paragraphs" data-paragraph-line-height="12.96"><tspan><tspan> 单击此处输入标题</tspan></tspan><tspan fill="#404040" font-size="10.8" data-paragraph-space-before="1.306667"><tspan>请在这里输入您的主要叙述内容</tspan></tspan><tspan fill="#404040" font-size="10.8"><tspan>请在这里输入您的主要叙述内容</tspan></tspan></text>
+</g>
+<g id="shape-35" data-pptx-object="shape" data-pptx-frame="699.66 408.25 170.4 84.73" data-pptx-prst="rect" data-pptx-source-ref="slide:35" data-pptx-semantic-object="shape">
+<path d="M 699.66 408.25 L 870.06 408.25 L 870.06 492.99 L 699.66 492.99 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="709.26" y="425.05249344" text-anchor="start" xml:space="preserve" font-size="13" fill="#112F70" data-pptx-text-baseline="metrics-v1" data-pptx-text-model="paragraphs" data-paragraph-line-height="12.96"><tspan><tspan> 单击此处输入标题</tspan></tspan><tspan fill="#404040" font-size="10.8" data-paragraph-space-before="1.306667"><tspan>请在这里输入您的主要叙述内容</tspan></tspan><tspan fill="#404040" font-size="10.8"><tspan>请在这里输入您的主要叙述内容</tspan></tspan></text>
+</g>
+<g id="shape-3" data-pptx-object="picture" data-pptx-frame="-1.27 494.13 138.93 47.8" data-pptx-source-ref="slide:3">
+<image data-pptx-object="picture" data-pptx-frame="-1.27 494.13 138.93 47.8" href="../images/image1.png" x="-1.27" y="494.13" width="138.93" height="47.8" preserveAspectRatio="none" />
+</g>
+<g id="shape-4" data-pptx-object="picture" data-pptx-frame="886.2 0 73.47 73.93" data-pptx-source-ref="slide:4">
+<image data-pptx-object="picture" data-pptx-frame="886.2 0 73.47 73.93" href="../images/image2.png" x="886.2" y="0" width="73.47" height="73.93" preserveAspectRatio="none" />
+</g></svg>

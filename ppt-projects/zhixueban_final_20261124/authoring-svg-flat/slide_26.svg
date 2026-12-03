@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="960" height="540" viewBox="0 0 960 540" font-family="&quot;微软雅黑&quot;, sans-serif"><defs><pattern id="bgpatt1" patternUnits="userSpaceOnUse" width="8" height="8" data-pptx-pattern="ltUpDiag" data-pptx-fg="#F2F2F2" data-pptx-bg="#FFFFFF"><rect width="8" height="8" fill="#FFFFFF" /><path d="M -2 8 L 8 -2 M 0 10 L 10 0" stroke="#F2F2F2" stroke-width="1" fill="none" /></pattern></defs><rect x="0" y="0" width="960" height="540" fill="url(#bgpatt1)" />
+<g id="shape-751" data-pptx-object="group" data-pptx-frame="0.5 88.86 959 79.84" data-pptx-source-ref="slide:751">
+<g id="shape-749" data-pptx-object="shape" data-pptx-frame="0.5 88.86 959 79.84" data-pptx-prst="rect" data-pptx-source-ref="slide:749" data-pptx-semantic-object="shape">
+<path d="M 0.5 88.86 L 959.5 88.86 L 959.5 168.7 L 0.5 168.7 Z" fill="#00B0F0" stroke="none" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-750" data-pptx-object="shape" data-pptx-frame="0.5 113.05 959 31.47" data-pptx-prst="rect" data-pptx-source-ref="slide:750" data-pptx-semantic-object="shape">
+<path d="M 0.5 113.05 L 959.5 113.05 L 959.5 144.52 L 0.5 144.52 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="480" y="138.51711286" text-anchor="middle" xml:space="preserve" font-size="26" fill="#FFFFFF" letter-spacing="2.45" data-pptx-text-baseline="metrics-v1"><tspan>更多资源请关注微信公众号</tspan></text>
+</g>
+</g>
+<g id="shape-3" data-pptx-object="picture" data-pptx-frame="207.65 230.25 544.75 231.85" data-pptx-source-ref="slide:3">
+<image data-pptx-object="picture" data-pptx-frame="207.65 230.25 544.75 231.85" href="../images/image18.jpeg" x="207.65" y="230.25" width="544.75" height="231.85" preserveAspectRatio="none" />
+</g></svg>

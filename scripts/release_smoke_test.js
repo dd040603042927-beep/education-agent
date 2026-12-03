@@ -68,6 +68,7 @@ async function requestFirstSseEvent(path, options = {}) {
 function startMockDify() {
   const requests = [];
   let missingStudentModel = false;
+  let invalidLearningPathResponses = 0;
   const server = http.createServer((req, res) => {
     const chunks = [];
     req.on("data", (chunk) => chunks.push(chunk));
@@ -88,6 +89,12 @@ function startMockDify() {
           return;
         }
         if (body.messages?.some((message) => String(message.content || "").includes("课程学习路径设计助手"))) {
+          if (invalidLearningPathResponses > 0) {
+            invalidLearningPathResponses -= 1;
+            res.writeHead(200, { "content-type": "application/json" });
+            res.end(JSON.stringify({ choices: [{ message: { content: JSON.stringify({ title: "无效路径", nodes: [], links: [] }) } }] }));
+            return;
+          }
           const learningPath = {
             subject: "机器学习",
             title: "模型生成学习路径 smoke",
@@ -118,6 +125,20 @@ function startMockDify() {
           res.end(JSON.stringify({ choices: [{ message: { content: JSON.stringify({ answer: questions, topic_label: "KNN", next_questions: [] }) } }] }));
           return;
         }
+        if (body.messages?.some((message) => String(message.content || "").includes("引导模式 smoke"))) {
+          const guidedAnswer = [
+            "## 分步引导",
+            "第一步：先说出 KNN 在预测时依赖的两类信息。",
+            "第二步：再判断特征量纲不同会怎样影响距离。",
+            "请先写出你的推理，我再根据你的答案继续提示。"
+          ].join("\n");
+          res.writeHead(200, { "content-type": "application/json" });
+          res.end(JSON.stringify({ choices: [{ message: { content: JSON.stringify({ answer: guidedAnswer, topic_label: "KNN", next_questions: ["KNN 的邻居如何决定类别？"] }) } }] }));
+          return;
+        }
+        const hasInterventionDiagnosis = body.messages?.some((message) => String(message.content || "").includes("分层干预 smoke diagnosis"));
+        const errorTags = hasInterventionDiagnosis ? ["受力分析遗漏"] : [];
+        const missingPoints = hasInterventionDiagnosis ? ["需先完整画出受力图，再列合力方程。"] : [];
         const answer = [
           "## 直接回答",
           "KNN 的核心思想是根据距离选择 K 个最近邻，分类时用投票、回归时用平均或加权平均完成预测。",
@@ -140,8 +161,8 @@ function startMockDify() {
                 topic_label: "KNN",
                 mastery_score: null,
                 mastery_level: "未诊断",
-                error_tags: [],
-                missing_points: [],
+                error_tags: errorTags,
+                missing_points: missingPoints,
                 next_questions: ["为什么 KNN 通常需要标准化？"]
               })
             }
@@ -246,7 +267,13 @@ function startMockDify() {
   });
   return new Promise((resolve) => {
     server.listen(0, "127.0.0.1", () => {
-      resolve({ server, requests, baseUrl: `http://127.0.0.1:${server.address().port}/v1`, setMissingStudentModel: (value) => { missingStudentModel = value; } });
+      resolve({
+        server,
+        requests,
+        baseUrl: `http://127.0.0.1:${server.address().port}/v1`,
+        setMissingStudentModel: (value) => { missingStudentModel = value; },
+        setInvalidLearningPathResponses: (count) => { invalidLearningPathResponses = Math.max(0, Number(count) || 0); }
+      });
     });
   });
 }
@@ -430,7 +457,7 @@ async function main() {
       method: "POST",
       body: { name: "烟测新增教师", password: "123456", role: "teacher", subject: "机器学习" }
     });
-    assert(duplicateRegistrationAttempt.response.status === 400, "a second registration with the same username should be rejected");
+    assert(duplicateRegistrationAttempt.response.status === 409, "a second registration with the same username should return a conflict");
     const duplicateUserId = duplicateRegister.payload.user.id;
     const registerSetCookie = String(duplicateRegister.response.headers.get("set-cookie") || "");
     const duplicateTeacherCookie = registerSetCookie.split(";")[0];
@@ -514,6 +541,22 @@ async function main() {
     assert(knowledgeQuiz.response.ok, "student knowledge test generation should use visible teacher materials");
     assert((knowledgeQuiz.payload.quiz?.questions || []).length >= 3, "knowledge test should generate multiple material-grounded questions");
     assert((knowledgeQuiz.payload.quiz?.citations || []).some((item) => item.type === "material" && item.global), "knowledge test should expose teacher material citations");
+    const civicQuestion = (knowledgeQuiz.payload.quiz?.questions || []).find((item) => item.responsibilityTask && item.civicIntegration);
+    assert(civicQuestion?.civicIntegration?.element, "machine learning quizzes should include one mapped civic integration task");
+    assert(Array.isArray(civicQuestion.civicIntegration.evidenceFocus) && civicQuestion.civicIntegration.evidenceFocus.length === 3, "civic integration task should define observable learning evidence");
+    const civicEvaluation = await request("/api/knowledge-tests/evaluate", {
+      method: "POST",
+      cookie: newStudentCookie,
+      body: {
+        quizId: knowledgeQuiz.payload.quiz.id,
+        subject: "机器学习",
+        question: civicQuestion,
+        answer: "模型结论有明确适用边界，不能只看单一分数；要识别漏诊、偏差或隐私风险，并补充合适指标、交叉验证与人工复核等改进方案。",
+        attempts: [],
+        questionCount: knowledgeQuiz.payload.quiz.questions.length
+      }
+    });
+    assert(civicEvaluation.payload.result?.civicEvidence?.complete, "responsibility task should record boundary, risk, and improvement evidence");
     const quizQuestion = knowledgeQuiz.payload.quiz.questions[0];
     const quizAnswer = [
       `首先，${quizQuestion.topic}需要结合资料中的关键点说明。`,
@@ -580,6 +623,13 @@ async function main() {
       const repeatedAnswer = repeatedQa.payload.messages?.find((message) => message.role === "assistant");
       assert(repeatedQa.response.ok && repeatedAnswer?.content.includes("## 下一步自检问题") && repeatedAnswer?.workflowResult?.source === "admin-configured-model", `QA response ${index} should be complete and preserve model trace data`);
     }
+    const guidedChat = await request("/api/ai/chat", {
+      method: "POST",
+      cookie: newStudentCookie,
+      body: { userId: newStudentId, subject: "机器学习", mode: "guided", prompt: "引导模式 smoke：不要直接给出 KNN 的最终答案。" }
+    });
+    const guidedAnswer = guidedChat.payload.messages?.find((message) => message.role === "assistant")?.content || "";
+    assert(guidedChat.response.ok && guidedAnswer.includes("第一步") && guidedAnswer.includes("请先写出你的推理") && !guidedAnswer.includes("答案是"), "guided mode should provide staged prompts without a final answer");
     const streamedChat = await requestFirstSseEvent("/api/ai/chat", {
       cookie: newStudentCookie,
       body: { userId: newStudentId, subject: "机器学习", mode: "qa", prompt: "流式首事件验收：KNN 是什么？", stream: true }
@@ -728,7 +778,36 @@ async function main() {
       });
       assert(repeatedPath.response.status === 201 && repeatedPath.payload.graph?.nodes?.length >= 6, `learning path generation ${index} should succeed with more than five nodes`);
     }
+    mockDify.setInvalidLearningPathResponses(1);
+    const retriedLearningPath = await request("/api/graphs/generate", {
+      method: "POST",
+      cookie,
+      body: { userId: "20260001", subject: "机器学习", title: "学习路径结构重试 smoke", sourceName: "KNN 学习资料", sourceText: "KNN 根据距离选择最近邻，通过多数投票分类。", extractor: "configured-model-learning-path" }
+    });
+    assert(retriedLearningPath.response.status === 201 && retriedLearningPath.payload.graph?.nodes?.length >= 6, "learning-path generation should retry one malformed model response");
+    mockDify.setInvalidLearningPathResponses(2);
+    const rejectedLearningPath = await request("/api/graphs/generate", {
+      method: "POST",
+      cookie,
+      body: { userId: "20260001", subject: "机器学习", title: "学习路径结构拒绝 smoke", sourceName: "KNN 学习资料", sourceText: "KNN 根据距离选择最近邻，通过多数投票分类。", extractor: "configured-model-learning-path" }
+    });
+    assert(rejectedLearningPath.response.status === 502, "learning-path generation should reject repeated malformed model output");
+    mockDify.setInvalidLearningPathResponses(0);
     assert(generatedLearningPath.publishStatus === "draft" && generatedLearningPath.sourceMaterialId, "generated learning path should be saved as a draft with its source material");
+    const importedLearningPath = await request("/api/graphs/import", {
+      method: "POST",
+      cookie,
+      body: {
+        userId: "20260001",
+        subject: "机器学习",
+        title: "导入学习路径 smoke",
+        resourceType: "learning-path",
+        sourceName: "learning-path-smoke.json",
+        graph: generatedLearningPath
+      }
+    });
+    assert(importedLearningPath.response.status === 201 && importedLearningPath.payload.graph?.resourceType === "learning-path", "learning-path import should preserve its resource type");
+    assert(importedLearningPath.payload.graph?.nodes?.length >= 6 && importedLearningPath.payload.graph?.links?.length >= 5 && importedLearningPath.payload.graph?.publishStatus === "draft", "imported learning path should preserve its node and link contract as a draft");
     const learningPathModelRun = mockDify.requests.find((item) => item.method === "POST" && item.url === "/v1/chat/completions" && item.body.messages?.some((message) => String(message.content || "").includes("课程学习路径设计助手")));
     assert(learningPathModelRun?.headers.authorization === "Bearer admin-smoke-key" && learningPathModelRun.body.model === "smoke-chat-model", "learning-path generation should use the administrator-configured model");
     assert(learningPathModelRun.body.messages.some((message) => String(message.content || "").includes("KNN 根据距离")), "teacher-provided learning material should be sent to the configured model");
@@ -913,6 +992,12 @@ async function main() {
     });
     assert(studentLogin.response.ok && studentLogin.payload.ok, "student login should succeed");
     const studentCookie = String(studentLogin.response.headers.get("set-cookie") || "").split(";")[0];
+    const invalidInvite = await request("/api/classes/NOT-A-REAL-INVITE/apply", {
+      method: "POST",
+      cookie: studentCookie,
+      body: { studentId: "20260002" }
+    });
+    assert(invalidInvite.response.status === 404 && invalidInvite.payload.error?.includes("资源不存在"), "invalid invite codes should return 404");
     const studentOverview = await request("/api/admin/overview", { cookie: studentCookie });
     assert(studentOverview.response.status === 403, "students must not access the administrator overview");
 
@@ -929,6 +1014,25 @@ async function main() {
       body: { teacherId: "20260001", action: "accept" }
     });
     assert(approveClassApply.response.ok && approveClassApply.payload.application?.status === "approved", "teacher should approve the class join request before homework submission");
+
+    const invalidInterventionTier = await request(`/api/classes/${createdClass.payload.class.id}/interventions`, {
+      method: "POST",
+      cookie,
+      body: { groups: [{ tier: "未知层级", studentIds: ["20260002"] }] }
+    });
+    assert(invalidInterventionTier.response.status === 400, "intervention should reject an invalid tier");
+    const duplicatedInterventionStudent = await request(`/api/classes/${createdClass.payload.class.id}/interventions`, {
+      method: "POST",
+      cookie,
+      body: { groups: [{ tier: "补基础", studentIds: ["20260002"] }, { tier: "巩固", studentIds: ["20260002"] }] }
+    });
+    assert(duplicatedInterventionStudent.response.status === 400, "intervention should reject assigning one student to multiple tiers");
+    const outsiderInterventionStudent = await request(`/api/classes/${createdClass.payload.class.id}/interventions`, {
+      method: "POST",
+      cookie,
+      body: { groups: [{ tier: "补基础", studentIds: [newStudentId] }] }
+    });
+    assert(outsiderInterventionStudent.response.status === 400, "intervention should reject students outside the class");
 
     const secondClass = await request("/api/classes", {
       method: "POST",
@@ -956,6 +1060,12 @@ async function main() {
       body: { userId: "20260001", classIds: [createdClass.payload.class.id] }
     });
     assert(learningPathSync.response.ok && learningPathSync.payload.graph?.publishStatus === "published" && learningPathSync.payload.graph.syncedClassIds?.includes(createdClass.payload.class.id), "teacher should publish and sync a generated learning path to a managed class");
+    const importedLearningPathSync = await request(`/api/learning-paths/${importedLearningPath.payload.graph.id}/sync-classes`, {
+      method: "POST",
+      cookie,
+      body: { classIds: [createdClass.payload.class.id] }
+    });
+    assert(importedLearningPathSync.response.ok && importedLearningPathSync.payload.graph?.publishStatus === "published" && importedLearningPathSync.payload.graph.syncedClassIds?.includes(createdClass.payload.class.id), "teacher should publish and sync an imported learning path");
 
     const secondClassApply = await request(`/api/classes/${secondClass.payload.class.inviteCode}/apply`, {
       method: "POST",
@@ -1008,6 +1118,7 @@ async function main() {
     assert(selectLearningClass.payload.state.homework.some((item) => item.id === homeworkId), "selected learning class should expose its homework");
     assert(selectLearningClass.payload.state.knowledgeGraphs.some((item) => item.id === multiFileGraph.id), "selected learning class should expose its synced graph");
     assert(selectLearningClass.payload.state.knowledgeGraphs.some((item) => item.id === generatedLearningPath.id), "students learning in the selected class should see the teacher-generated learning path");
+    assert(selectLearningClass.payload.state.knowledgeGraphs.some((item) => item.id === importedLearningPath.payload.graph.id), "students learning in the selected class should see the imported learning path");
     const classPartnerPaths = await request("/api/learning-partner/graphs", { cookie: studentCookie });
     assert(classPartnerPaths.response.ok && classPartnerPaths.payload.graphs?.some((path) => path.id === generatedLearningPath.id), "learning partner should list only the selected class's published learning paths");
     assert(!classPartnerPaths.payload.graphs?.some((path) => path.id === multiFileGraph.id), "learning partner should not treat a knowledge graph as a learning path");
@@ -1065,6 +1176,20 @@ async function main() {
     assert(confirmed.payload.submission.status === "graded", "confirmed grade should become official");
     assert(confirmed.payload.submission.confirmedBy === "20260001", "confirmed grade should record teacher");
 
+    const interventionDiagnosis = await request("/api/ai/chat", {
+      method: "POST",
+      cookie: studentCookie,
+      body: {
+        userId: "20260002",
+        subject: "物理",
+        mode: "grade",
+        prompt: "分层干预 smoke diagnosis：请诊断我对牛顿第二定律的理解。",
+        studentAnswer: "我直接写 F=ma，没有先分析所有受力。"
+      }
+    });
+    const diagnosisAnswer = interventionDiagnosis.payload.messages?.find((message) => message.role === "assistant");
+    assert(interventionDiagnosis.response.ok && diagnosisAnswer?.workflowResult?.error_tags?.includes("受力分析遗漏"), "student diagnosis should record the intervention error tag");
+
     const intervention = await request(`/api/classes/${createdClass.payload.class.id}/interventions`, {
       method: "POST",
       cookie,
@@ -1077,7 +1202,7 @@ async function main() {
         groups: [{ tier: "补基础", studentIds: ["20260002"] }, { tier: "巩固", studentIds: [] }, { tier: "进阶", studentIds: [] }]
       }
     });
-    assert(intervention.response.status === 201 && intervention.payload.plan?.id, "teacher should confirm and publish a tiered intervention");
+    assert(intervention.response.status === 201 && intervention.payload.plan?.id, `teacher should confirm and publish a tiered intervention: ${intervention.response.status} ${intervention.payload.error || ""}`);
     assert(intervention.payload.homework.length === 1 && intervention.payload.homework[0].targetStudentIds.includes("20260002"), "tiered intervention should create a targeted task");
     const interventionHomeworkId = intervention.payload.homework[0].id;
 
@@ -1101,8 +1226,69 @@ async function main() {
     const classLearningAnalytics = await request(`/api/classes/${createdClass.payload.class.id}/learning-analytics`, { cookie });
     assert(classLearningAnalytics.response.ok, "teacher should load class learning analytics");
     assert(classLearningAnalytics.payload.analytics?.students?.some((student) => student.id === "20260002"), "class learning analytics should include enrolled students");
+    assert(classLearningAnalytics.payload.analytics?.errors?.some((item) => item.tag === "受力分析遗漏" && item.studentIds.includes("20260002")), "class learning analytics should aggregate the student's recorded error evidence");
     const classStudentProfile = await request(`/api/classes/${createdClass.payload.class.id}/students/20260002/learning-profile`, { cookie });
     assert(classStudentProfile.response.ok && classStudentProfile.payload.student?.id === "20260002", "teacher should drill into an enrolled student's learning profile");
+    const classStudentGuidance = await request(`/api/classes/${createdClass.payload.class.id}/students/20260002/guidance`, { method: "POST", cookie });
+    assert(classStudentGuidance.response.ok && classStudentGuidance.payload.student?.id === "20260002" && classStudentGuidance.payload.guidance?.content, "teacher should receive model guidance grounded in the student's learning profile");
+
+    const ethicsSettings = {
+      aiUseDisclosure: false,
+      citationRequired: true,
+      uncertaintyNotice: false,
+      dataConsent: true,
+      anonymousExportDefault: false,
+      requireOriginalAnswerFirst: true,
+      allowTeacherPrivateConversationAccess: true,
+      aiFinalAnswerBlocked: true
+    };
+    const savedEthicsSettings = await request("/api/student/ethics-settings", {
+      method: "POST",
+      cookie: studentCookie,
+      body: ethicsSettings
+    });
+    assert(savedEthicsSettings.response.ok && Object.entries(ethicsSettings).every(([key, value]) => savedEthicsSettings.payload.settings?.[key] === value), "ethics settings should save and return all eight values");
+    const savedReflection = await request("/api/student/reflections", {
+      method: "POST",
+      cookie: studentCookie,
+      body: {
+        subject: "物理",
+        knowledgePoint: "牛顿第二定律",
+        originalUnderstanding: "我曾忽略多个力的合力。",
+        aiDiscovery: "AI 提醒我先画受力图。",
+        aiAgreement: "我核对了教材例题后认可这一建议。",
+        strategyChange: "之后先列出所有受力再建方程。",
+        uncertainty: "斜面分解仍需练习。",
+        aiLimitation: "AI 的建议需要用教材和计算复核。",
+        nextPlan: "完成两道变式题并记录错因。",
+        antiOverreliance: "先独立作答，再使用 AI 检查。"
+      }
+    });
+    assert(savedReflection.response.status === 201 && savedReflection.payload.reflection?.id && savedReflection.payload.portfolio?.reflections?.some((item) => item.id === savedReflection.payload.reflection.id), "structured reflection should be saved into the student portfolio");
+    const savedCorrection = await request("/api/student/knowledge-corrections", {
+      method: "POST",
+      cookie: studentCookie,
+      body: { subject: "物理", fromTopic: "受力分析遗漏", correctedTopic: "牛顿第二定律受力分析", reason: "订正后确认应先画受力图并列合力方程。" }
+    });
+    assert(savedCorrection.response.status === 201 && savedCorrection.payload.correction?.id && savedCorrection.payload.correction?.correctedTopic === "牛顿第二定律受力分析", "knowledge correction should be archived with its corrected topic");
+    const savedAiReview = await request("/api/student/ai-answer-reviews", {
+      method: "POST",
+      cookie: studentCookie,
+      body: { topic: "牛顿第二定律", reviewType: "partial_accept", trustScore: 0.8, comment: "建议合理，但仍需对照教材。", studentAction: "已完成教材复核。", citationIssue: "需要补充例题出处。", verificationNeed: "核验受力方向。" }
+    });
+    assert(savedAiReview.response.status === 201 && savedAiReview.payload.review?.id && savedAiReview.payload.portfolio?.aiReviews?.some((item) => item.id === savedAiReview.payload.review.id), "AI answer review should be saved into the student portfolio");
+    const deletionRequest = await request("/api/student/data-deletion-requests", {
+      method: "POST",
+      cookie: studentCookie,
+      body: { scopes: ["studentReflections", "aiAnswerReviews"], reason: "验收数据删除申请" }
+    });
+    assert(deletionRequest.response.status === 201 && deletionRequest.payload.request?.status === "requested" && deletionRequest.payload.requests?.some((item) => item.id === deletionRequest.payload.request.id), "data deletion requests should be recorded as requested");
+    const ethicsState = await request("/api/state", { cookie: studentCookie });
+    assert(ethicsState.payload.state.studentEthicsSettings?.aiUseDisclosure === false, "saved ethics settings should be returned by state");
+    assert(ethicsState.payload.state.studentReflections?.some((item) => item.id === savedReflection.payload.reflection.id), "state should return saved reflections");
+    assert(ethicsState.payload.state.knowledgeCorrections?.some((item) => item.id === savedCorrection.payload.correction.id), "state should return saved knowledge corrections");
+    assert(ethicsState.payload.state.aiAnswerReviews?.some((item) => item.id === savedAiReview.payload.review.id), "state should return saved AI reviews");
+    assert(ethicsState.payload.state.studentDataDeletionRequests?.some((item) => item.id === deletionRequest.payload.request.id), "state should return saved data deletion requests");
 
     const removeClassStudent = await request(`/api/classes/${createdClass.payload.class.id}/students/20260002`, {
       method: "DELETE",

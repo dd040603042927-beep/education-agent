@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" data-icon-style="preserve-color" data-pptx-asset-role="decoration" viewBox="0 0 960 540" width="960" height="540"><defs><clipPath id="flat_slide_15_ill02_clip4" clipPathUnits="userSpaceOnUse"><path d="M 405.45 446.91 L 434.11 389.58 L 509.83 389.58 L 538.5 446.91 L 509.83 504.23 L 434.11 504.23 Z" /></clipPath><clipPath id="flat_slide_15_ill02_clip5" clipPathUnits="userSpaceOnUse"><path d="M 405.45 200.49 L 434.11 143.17 L 509.83 143.17 L 538.5 200.49 L 509.83 257.82 L 434.11 257.82 Z" /></clipPath></defs><g><g id="flat_slide_15_ill02_shape-25" data-pptx-object="shape" data-pptx-frame="405.45 389.58 133.05 114.66" data-pptx-prst="hexagon" data-pptx-source-ref="slide:25">
+<image clip-path="url(#flat_slide_15_ill02_clip4)" href="../../images/image8.jpeg" x="405.45" y="389.58" width="133.05" height="114.66" preserveAspectRatio="none" />
+
+<path d="M 405.45 446.91 L 434.11 389.58 L 509.83 389.58 L 538.5 446.91 L 509.83 504.23 L 434.11 504.23 Z" fill="none" stroke-width="2.66667" stroke="none" />
+
+
+</g>
+<g id="flat_slide_15_ill02_shape-26" data-pptx-object="shape" data-pptx-frame="405.45 143.17 133.05 114.66" data-pptx-prst="hexagon" data-pptx-source-ref="slide:26">
+<image clip-path="url(#flat_slide_15_ill02_clip5)" href="../../images/image9.jpeg" x="405.45" y="143.17" width="133.05" height="114.66" preserveAspectRatio="none" />
+
+<path d="M 405.45 200.49 L 434.11 143.17 L 509.83 143.17 L 538.5 200.49 L 509.83 257.82 L 434.11 257.82 Z" fill="none" stroke-width="2.66667" stroke="none" />
+
+
+</g>
+</g></svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;宋体&quot;, sans-serif"><image href="../images/image5.jpeg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none" />
+<g id="shape-2" data-pptx-object="picture" data-pptx-frame="114.42 15.07 636.4 92.8" data-pptx-source-ref="slide:2">
+<image data-pptx-object="picture" data-pptx-frame="114.42 15.07 636.4 92.8" href="../images/image15.png" x="114.42" y="15.07" width="636.4" height="92.8" preserveAspectRatio="none" />
+</g>
+<g id="shape-3" data-pptx-object="picture" data-pptx-frame="100.22 109.92 1096.58 478.73" data-pptx-source-ref="slide:3">
+<image data-pptx-object="picture" data-pptx-frame="100.22 109.92 1096.58 478.73" href="../images/image3.png" x="100.22" y="109.92" width="1096.58" height="478.73" preserveAspectRatio="none" />
+</g>
+<g id="shape-4" data-pptx-object="shape" data-pptx-frame="169.95 8.07 503.18 77.62" data-pptx-prst="rect" data-pptx-source-ref="slide:4" data-pptx-semantic-object="shape">
+<path d="M 169.95 8.07 L 673.13 8.07 L 673.13 85.69 L 169.95 85.69 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="421.54" y="70.87616798" text-anchor="middle" xml:space="preserve" font-family="&quot;楷体&quot;, MiSans, sans-serif" font-size="53.33" fill="#0D0D0D" font-weight="bold" data-pptx-text-baseline="metrics-v1">对象与闭环</text>
+</g>
+<g id="shape-5" data-pptx-object="picture" data-pptx-frame="1070.93 26.67 138 27" data-pptx-source-ref="slide:5">
+<image data-pptx-object="picture" data-pptx-frame="1070.93 26.67 138 27" href="../images/image12.png" x="1070.93" y="26.67" width="138" height="27" preserveAspectRatio="none" />
+</g>
+<g id="shape-6" data-pptx-object="shape" data-pptx-frame="169.95 122.38 772.24 56.54" data-pptx-prst="rect" data-pptx-source-ref="slide:6" data-pptx-semantic-object="shape">
+<path d="M 169.95 122.38 L 942.19 122.38 L 942.19 178.93 L 169.95 178.93 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="556.07" y="167.72199475" text-anchor="middle" xml:space="preserve" font-family="&quot;宋体&quot;, MiSans, sans-serif" font-size="37.33" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1">学生</text>
+</g>
+<g id="shape-11" data-pptx-object="picture" data-pptx-frame="-0.91 421.74 655.67 365.57" data-pptx-source-ref="slide:11">
+<image data-pptx-object="picture" data-pptx-frame="-0.91 421.74 655.67 365.57" href="../images/image16.png" x="-0.91" y="421.74" width="655.67" height="365.57" preserveAspectRatio="none" />
+</g>
+<g id="shape-13" data-pptx-object="picture" data-pptx-frame="708.33 421.74 571.67 398.25" data-pptx-source-ref="slide:13">
+<image data-pptx-object="picture" data-pptx-frame="708.33 421.74 571.67 398.25" href="../images/image17.png" x="708.33" y="421.74" width="571.67" height="398.25" preserveAspectRatio="none" />
+</g>
+<g id="shape-14" data-pptx-object="shape" data-pptx-frame="144.19 185.78 480.94 268.19" data-pptx-prst="rect" data-pptx-source-ref="slide:14">
+
+<path d="M 144.19 185.78 L 625.13 185.78 L 625.13 453.97 L 144.19 453.97 Z" fill="none" />
+
+
+<text x="384.66" y="215.91317585" text-anchor="middle" xml:space="preserve" font-size="26.67" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1">教师</text>
+<text x="153.79" y="247.91317585" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1">课前</text>
+<text x="153.79" y="311.91317585" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1">前测与预习</text>
+<text x="153.79" y="375.91317585" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1">课中</text>
+
+</g>
+<g id="shape-15" data-pptx-object="shape" data-pptx-frame="687.29 185.78 493.26 268.19" data-pptx-prst="rect" data-pptx-source-ref="slide:15">
+
+<path d="M 687.29 185.78 L 1180.55 185.78 L 1180.55 453.97 L 687.29 453.97 Z" fill="none" />
+
+
+<text x="933.92" y="215.91307087" text-anchor="middle" xml:space="preserve" font-size="26.67" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1">问答与练习</text>
+<text x="696.89" y="247.91307087" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1">课后</text>
+<text x="696.89" y="279.91307087" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1">作业与诊断</text>
+<text x="696.89" y="343.91307087" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1">诊断</text>
+<text x="696.89" y="375.91307087" text-anchor="start" xml:space="preserve" font-size="26.67" fill="#000000" data-pptx-text-baseline="metrics-v1">学习 · 练习 · 反馈 · 追踪</text>
+
+</g></svg>

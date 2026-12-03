@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "ppt_to_md.py",
+  "conversion_type": "pptx",
+  "source": {
+    "path": "D:/education-agent/交付/知学伴_机器学习课程学习诊断与个性化干预智能体_参赛答辩_终版.pptx",
+    "name": "知学伴_机器学习课程学习诊断与个性化干预智能体_参赛答辩_终版.pptx",
+    "suffix": ".pptx",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 58453
+  },
+  "outputs": {
+    "markdown": "final_readback_terminal.md",
+    "asset_dir": "",
+    "image_manifest": "",
+    "image_count": 0
+  },
+  "markdown": {
+    "line_count": 642,
+    "char_count": 3454,
+    "heading_count": 17,
+    "table_count": 0,
+    "image_ref_count": 0,
+    "link_count": 0
+  },
+  "warnings": []
+}

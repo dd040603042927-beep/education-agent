@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="MiSans, sans-serif"><image href="../images/image30.jpeg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none" />
+<g id="shape-2" data-pptx-object="shape" data-pptx-frame="57.93 211.91 779.1 123.92" data-pptx-prst="rect" data-pptx-source-ref="slide:2" data-pptx-semantic-object="shape">
+<path d="M 57.93 211.91 L 837.04 211.91 L 837.04 335.83 L 57.93 335.83 Z" fill="#000000" fill-opacity="0" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-3" data-pptx-object="shape" data-pptx-frame="48.8 233.85 779.1 123.92" data-pptx-prst="rect" data-pptx-source-ref="slide:3" data-pptx-semantic-object="shape">
+<path d="M 48.8 233.85 L 827.9 233.85 L 827.9 357.77 L 48.8 357.77 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="48.8" y="325.14414698" text-anchor="start" xml:space="preserve" font-family="&quot;楷体&quot;, MiSans, sans-serif" font-size="80" fill="#000000" data-pptx-text-baseline="metrics-v1">感谢观看</text>
+</g>
+<g id="shape-4" data-pptx-object="shape" data-pptx-frame="67.07 335.89 779.1 65.05" data-pptx-prst="rect" data-pptx-source-ref="slide:4" data-pptx-semantic-object="shape">
+<path d="M 67.07 335.89 L 846.17 335.89 L 846.17 400.94 L 67.07 400.94 Z" fill="#000000" fill-opacity="0" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-5" data-pptx-object="shape" data-pptx-frame="57.93 384.17 779.1 65.05" data-pptx-prst="rect" data-pptx-source-ref="slide:5" data-pptx-semantic-object="shape">
+<path d="M 57.93 384.17 L 837.04 384.17 L 837.04 449.22 L 57.93 449.22 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="57.93" y="428.15821522" text-anchor="start" xml:space="preserve" font-size="32" fill="#000000" data-pptx-text-baseline="metrics-v1">知学伴 | 机器学习课程学习诊断与个性化干预智能体</text>
+</g>
+<g id="shape-6" data-pptx-object="shape" data-pptx-frame="57.91 25.11 302.36 52.91" data-pptx-prst="rect" data-pptx-source-ref="slide:6" data-pptx-semantic-object="shape">
+<path d="M 57.91 25.11 L 360.27 25.11 L 360.27 78.03 L 57.91 78.03 Z" fill="#000000" fill-opacity="0" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-7" data-pptx-object="shape" data-pptx-frame="971.42 639.15 302.36 52.91" data-pptx-prst="rect" data-pptx-source-ref="slide:7" data-pptx-semantic-object="shape">
+<path d="M 971.42 639.15 L 1273.78 639.15 L 1273.78 692.06 L 971.42 692.06 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="971.42" y="673.8744357" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" fill-opacity="0.5" data-pptx-text-baseline="metrics-v1">提交清单见附件</text>
+</g></svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="960" height="540" viewBox="0 0 960 540" font-family="&quot;微软雅黑&quot;, sans-serif"><defs><pattern id="bgpatt1" patternUnits="userSpaceOnUse" width="8" height="8" data-pptx-pattern="ltUpDiag" data-pptx-fg="#F2F2F2" data-pptx-bg="#FFFFFF"><rect width="8" height="8" fill="#FFFFFF" /><path d="M -2 8 L 8 -2 M 0 10 L 10 0" stroke="#F2F2F2" stroke-width="1" fill="none" /></pattern></defs><rect x="0" y="0" width="960" height="540" fill="url(#bgpatt1)" />
+<g id="shape-2" data-pptx-object="shape" data-pptx-frame="0 194.4 338.95 124.72" data-pptx-prst="rect" data-pptx-source-ref="slide:2" data-pptx-semantic-object="shape">
+<path d="M 0 194.4 L 338.95 194.4 L 338.95 319.13 L 0 319.13 Z" fill="#112F70" stroke="none" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-3" data-pptx-object="shape" data-pptx-frame="142.02 227.28 174.4 55.67" data-pptx-prst="rect" data-pptx-source-ref="slide:3" data-pptx-semantic-object="shape">
+<path d="M 142.02 227.28 L 316.42 227.28 L 316.42 282.94 L 142.02 282.94 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="149.22" y="269.54194226" text-anchor="start" xml:space="preserve" font-size="40" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">第三部分</text>
+</g>
+<g id="shape-11" data-pptx-object="shape" data-pptx-frame="346.71 194.4 32.12 124.72" data-pptx-prst="rect" data-pptx-source-ref="slide:11" data-pptx-semantic-object="shape">
+<path d="M 346.71 194.4 L 378.83 194.4 L 378.83 319.13 L 346.71 319.13 Z" fill="#112F70" stroke="none" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-13" data-pptx-object="shape" data-pptx-frame="434.64 217.08 334.4 71.8" data-pptx-prst="rect" data-pptx-source-ref="slide:13" data-pptx-semantic-object="shape">
+<path d="M 434.64 217.08 L 769.04 217.08 L 769.04 288.88 L 434.64 288.88 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="441.84" y="271.34740157" text-anchor="start" xml:space="preserve" font-size="53.33" fill="#112F70" font-weight="bold" data-pptx-text-baseline="metrics-v1">单击添加标题</text>
+</g></svg>

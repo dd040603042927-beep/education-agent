@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;宋体&quot;, sans-serif"><image href="../images/image5.jpeg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none" />
+<g id="shape-5" data-pptx-object="shape" data-pptx-frame="107.95 64.96 126.88 81.79" data-pptx-prst="rect" data-pptx-source-ref="slide:5" data-pptx-semantic-object="shape">
+<path d="M 107.95 64.96 L 234.83 64.96 L 234.83 146.75 L 107.95 146.75 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="107.95" y="136.96031496" text-anchor="start" xml:space="preserve" font-family="&quot;楷体&quot;, MiSans, sans-serif" font-size="53.33" fill="#0D0D0D" font-weight="bold" data-pptx-text-baseline="metrics-v1">分工</text>
+</g>
+<g id="shape-6" data-pptx-object="picture" data-pptx-frame="17.6 520 204.93 177.47" data-pptx-source-ref="slide:6">
+<image data-pptx-object="picture" data-pptx-frame="17.6 520 204.93 177.47" href="../images/image6.png" x="17.6" y="520" width="204.93" height="177.47" preserveAspectRatio="none" />
+</g>
+<g id="shape-7" data-pptx-object="picture" data-pptx-frame="897.07 23.8 361.73 310.67" data-pptx-source-ref="slide:7">
+<image data-pptx-object="picture" data-pptx-frame="897.07 23.8 361.73 310.67" href="../images/image7.png" x="897.07" y="23.8" width="361.73" height="310.67" preserveAspectRatio="none" />
+</g>
+<g id="shape-20" data-pptx-object="shape" data-pptx-frame="68.68 214.29 581.66 145.41" data-pptx-prst="rect" data-pptx-source-ref="slide:20" data-pptx-semantic-object="shape">
+<path d="M 68.68 214.29 L 650.34 214.29 L 650.34 359.69 L 68.68 359.69 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="78.28" y="255.08598425" text-anchor="start" xml:space="preserve" font-size="37.33" fill="#000000" data-pptx-text-baseline="metrics-v1" data-pptx-text-model="paragraphs" data-paragraph-line-height="55.995"><tspan><tspan>陈恒淼：</tspan><tspan>后端服务与智能体</tspan><tspan>功能</tspan></tspan><tspan data-paragraph-space-before="33.605"><tspan>吴永昶</tspan><tspan>：前端页面与业务交互</tspan></tspan></text>
+
+</g></svg>

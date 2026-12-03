@@ -47,6 +47,8 @@ const state = {
   classAnalyticsErrorFor: "",
   classAnalyticsStudentId: "",
   classStudentAnalytics: null,
+  classStudentGuidance: null,
+  classStudentGuidanceLoading: false,
   aiMaterialId: "",
   aiGraphId: "",
   aiGraphNodeId: "",
@@ -253,9 +255,9 @@ function iconSvg(name, label = "") {
   return `<svg class="app-icon" viewBox="0 0 24 24" aria-hidden="${label ? "false" : "true"}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${title}${path}</svg>`;
 }
 
-const CASE_NAME = "知学伴";
+const CASE_NAME = "循迹";
 const CASE_TAGLINE = "面向机器学习课程的 AI 学习诊断与个性化干预智能体";
-const PROJECT_TITLE = "知学伴 - 智能学习诊断、知识图谱与个性化成长平台";
+const PROJECT_TITLE = "循迹 - 智能学习诊断、知识图谱与个性化成长平台";
 
 const teacherMenus = [
   { key: "ai", icon: "bot", label: "教学助手" },
@@ -705,6 +707,8 @@ function resetSessionSelectionState() {
   state.classAnalyticsErrorFor = "";
   state.classAnalyticsStudentId = "";
   state.classStudentAnalytics = null;
+  state.classStudentGuidance = null;
+  state.classStudentGuidanceLoading = false;
   state.activeConversationId = null;
   state.activeThreadId = null;
   state.homeworkModal = null;
@@ -1744,6 +1748,7 @@ function renderEvidenceMiniStats(counts = {}) {
     ["错题", counts.wrongNotes || 0],
     ["反思", counts.reflections || 0],
     ["AI 审辩", counts.aiReviews || 0],
+    ["责任性迁移", counts.civicEvidence || 0],
     ["作业成果", Number(counts.homeworkOutputs || 0)]
   ];
   return `
@@ -2612,6 +2617,28 @@ function renderMisconceptionEvidenceCards(items = []) {
   `).join("") || emptyBlock("暂无错因轨迹。完成前测、诊断或订正后会生成单个错因追踪卡。")}</div>`;
 }
 
+function renderCivicEvidenceCards(civicEvidence = {}) {
+  const records = Array.isArray(civicEvidence.records) ? civicEvidence.records : [];
+  return `
+    <section class="panel portfolio-section portfolio-wide">
+      <div class="split-head">
+        <div><h3>${escapeHtml(civicEvidence.title || "课程思政学习证据")}</h3><p class="hint">${escapeHtml(civicEvidence.description || "将真实问题中的边界、风险与改进方案作为可追溯学习产出。")}</p></div>
+        <span>${Number(civicEvidence.completeCount || 0)}/${records.length} 条完整</span>
+      </div>
+      <div class="portfolio-card-list">
+        ${records.slice(0, 8).map((item) => `
+          <article>
+            <strong>${escapeHtml(item.topic || "课程知识点")} · ${escapeHtml(item.element || "课程思政融入")}</strong>
+            <span>${escapeHtml(item.caseTitle || "真实案例")} · ${escapeHtml(fmtTime(item.time))}</span>
+            <p>已观察：${escapeHtml((item.observed || []).join("、") || "待补充")}</p>
+            <p>待补充：${escapeHtml((item.missing || []).join("、") || "已覆盖边界、风险与改进方案")}</p>
+          </article>
+        `).join("") || emptyBlock("完成带有“责任性迁移”标记的机器学习任务后，会在这里保留具体案例与学生作答证据。")}
+      </div>
+    </section>
+  `;
+}
+
 function renderStudentPortfolioPage() {
   if (state.user.role !== "student") return emptyBlock("学习档案仅面向学生账号。");
   const portfolio = currentStudentPortfolio();
@@ -2624,6 +2651,7 @@ function renderStudentPortfolioPage() {
         <div class="split-head"><div><h3>单个错因追踪</h3><p class="hint">从首次发现到复测消除，保留每一次干预如何改变理解的证据。</p></div><span>${(portfolio.misconceptionTrajectory || []).length} 条</span></div>
         ${renderMisconceptionEvidenceCards(portfolio.misconceptionTrajectory || [])}
       </section>
+      ${renderCivicEvidenceCards(portfolio.civicEvidence || {})}
       <section class="panel portfolio-cycle-panel">
         <div class="split-head">
           <div>
@@ -3483,7 +3511,7 @@ function renderGraphTaskCenter() {
 function renderTeacherGraphPage() {
   const graphs = graphListForCurrentRole();
   const selected = graphs.find((graph) => graph.id === state.selectedGraphId) || null;
-  if (selected) return renderGraphDetailShell(graphs, selected, "teacher");
+  if (selected) return renderGraphDetailShell(graphs, selected, "student");
   const draft = state.graphDraft || {};
   const tab = state.graphTab || "library";
   return `
@@ -4029,6 +4057,8 @@ function renderStudentKnowledgeTestTab() {
               ${question.sourceChapter ? `<span>${escapeHtml(question.sourceChapter)}</span>` : ""}
               <span>${escapeHtml(question.rubric || "按资料依据、关键点和表达完整度评分")}</span>
             </div>
+            ${question.civicIntegration ? `<div class="knowledge-question-meta"><span>课程思政：${escapeHtml(question.civicIntegration.element)}</span><span>案例：${escapeHtml(question.civicIntegration.caseTitle)}</span>${question.responsibilityTask ? `<span>本题包含责任性迁移</span>` : ""}</div>` : ""}
+            ${question.responsibilityTask && question.civicIntegration ? `<details class="secondary-content" open><summary>责任性迁移评价证据</summary><p>${escapeHtml(question.civicIntegration.caseContext)}</p><p>${escapeHtml((question.civicIntegration.evidenceFocus || []).join("；"))}</p></details>` : ""}
             ${question.sourceQuote ? `<blockquote>${escapeHtml(question.sourceQuote)}</blockquote>` : ""}
             <form id="knowledgeTestAnswerForm" class="stack">
               <textarea name="answer" rows="7" placeholder="输入你的回答，可以多次修改后重新提交">${escapeHtml(test.answer || "")}</textarea>
@@ -4041,6 +4071,7 @@ function renderStudentKnowledgeTestTab() {
                 <div class="mastery-meter"><span style="width:${clamp(Number(test.result.accuracy || 0), 0, 100)}%"></span></div>
                 ${(test.result.matched || []).length ? `<p class="knowledge-test-detail">已覆盖：${escapeHtml((test.result.matched || []).slice(0, 8).join("、"))}</p>` : ""}
                 ${(test.result.missing || []).length ? `<p class="knowledge-test-detail">待补充：${escapeHtml((test.result.missing || []).slice(0, 8).join("、"))}</p>` : ""}
+                ${test.result.civicEvidence ? `<p class="knowledge-test-detail"><strong>责任性迁移：</strong>${escapeHtml(test.result.civicFeedback || "已记录本题学习证据。")}</p>` : ""}
                 <p class="knowledge-test-detail"><strong>理解判定：</strong>${Number(test.result.accuracy || 0) >= 70 && (test.result.missing || []).length <= 2 ? "能解释关键依据，倾向于真正理解" : "暂不能仅凭分数确认理解，需完成不同题面变式验证"}</p>
                 <p class="practice-improvement-status">${phase === "verify" ? (test.result.errorEliminated ? "错因已消除：可以进入下一知识点。" : "错因尚未消除：建议更换干预方式，先看微课或询问 AI。") : "答题结果已写入学习画像，可查看错因并生成补救题。"}</p>
                 <div class="practice-answer-actions">
@@ -7512,7 +7543,160 @@ function compactAnswerContent(content) {
 
 function aiMessageDisplayContent(message) {
   if (message.role !== "assistant") return String(message.content || "");
-  return String(message.workflowResult?.final_answer || message.content || "");
+  return unwrapAiAnswerContent(message.workflowResult?.final_answer || message.content || "");
+}
+
+function decodeAiEscapes(text) {
+  return String(text)
+    .replace(/\\\\n/g, "\n")
+    .replace(/\\n/g, "\n")
+    .replace(/\\\\"/g, '"')
+    .replace(/\\"/g, '"')
+    .replace(/\\\\/g, "\\");
+}
+
+function unwrapEmbeddedAiAnswer(text) {
+  const match = String(text).match(/^\s*\[\s*\{\s*"answer"\s*:\s*"([\s\S]*)$/);
+  if (!match) return "";
+  return decodeAiEscapes(match[1]).replace(/"\s*}\s*]\s*$/, "").trim();
+}
+
+function unwrapFragmentedAiArray(text) {
+  const separator = /\}\s*,\s*\{\s*"role"\s*:\s*"assistant"\s*,\s*"content"\s*:\s*"/;
+  const fragments = text.split(separator);
+  if (fragments.length < 2) return "";
+  fragments[0] = fragments[0].replace(/^\s*\[\s*\{\s*"role"\s*:\s*"assistant"\s*,\s*"content"\s*:\s*"/, "");
+  const joined = fragments
+    .map((fragment) => fragment.replace(/"\s*(?:\]\s*)?$/, ""))
+    .join("");
+  return decodeAiEscapes(joined).replace(/^\s*\{\s*"answer"\s*:\s*"/, "").replace(/"\s*}\s*$/, "").trim();
+}
+
+function unwrapAiAnswerContent(value, depth = 0) {
+  if (depth > 4 || value === null || value === undefined) return "";
+  if (Array.isArray(value)) {
+    return value.map((item) => unwrapAiAnswerContent(item, depth + 1)).filter(Boolean).join("\n\n");
+  }
+  if (typeof value === "object") {
+    for (const key of ["answer", "final_answer", "content", "output", "text", "data"]) {
+      if (value[key] !== undefined && value[key] !== null) {
+        const answer = unwrapAiAnswerContent(value[key], depth + 1);
+        if (answer) return answer;
+      }
+    }
+    return "";
+  }
+  const text = String(value).trim();
+  const json = text.replace(/^```(?:json)?\s*|\s*```$/gi, "");
+  if (/^[[{]/.test(json)) {
+    try {
+      return unwrapAiAnswerContent(JSON.parse(json), depth + 1) || text;
+    } catch {
+      // Upstream model output is not always valid JSON; show the original text safely below.
+      return unwrapFragmentedAiArray(text) || unwrapEmbeddedAiAnswer(text) || text;
+    }
+  }
+  return text;
+}
+
+function renderAiInlineMarkdown(text) {
+  const codeTokens = [];
+  let html = escapeHtml(text).replace(/`([^`]+)`/g, (_, code) => {
+    codeTokens.push(`<code>${code}</code>`);
+    return `\u0000${codeTokens.length - 1}\u0000`;
+  });
+  html = html
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/(?<!\*)\*([^*]+)\*(?!\*)/g, "<em>$1</em>")
+    .replace(/\$\$([^$]+)\$\$/g, '<span class="ai-formula">$1</span>')
+    .replace(/\$([^$\n]+)\$/g, '<span class="ai-formula">$1</span>');
+  return html.replace(/\u0000(\d+)\u0000/g, (_, index) => codeTokens[Number(index)] || "");
+}
+
+function markdownTableCells(line) {
+  return line.trim().replace(/^\||\|$/g, "").split("|").map((cell) => cell.trim());
+}
+
+function isMarkdownTableSeparator(line) {
+  return /^:?-{3,}:?(?:\s*\|\s*:?-{3,}:?)+$/.test(line.trim().replace(/^\||\|$/g, ""));
+}
+
+function renderAiMarkdown(content) {
+  const lines = String(content || "").replace(/\r\n?/g, "\n").split("\n");
+  const output = [];
+  let listType = "";
+  let codeLines = null;
+  const closeList = () => {
+    if (listType) output.push(`</${listType}>`);
+    listType = "";
+  };
+  for (let index = 0; index < lines.length; index += 1) {
+    const line = lines[index];
+    const trimmed = line.trim();
+    if (/^```/.test(trimmed)) {
+      closeList();
+      if (codeLines) {
+        output.push(`<pre class="ai-code-block"><code>${escapeHtml(codeLines.join("\n"))}</code></pre>`);
+        codeLines = null;
+      } else {
+        codeLines = [];
+      }
+      continue;
+    }
+    if (codeLines) {
+      codeLines.push(line);
+      continue;
+    }
+    if (trimmed.includes("|") && isMarkdownTableSeparator(lines[index + 1] || "")) {
+      closeList();
+      const header = markdownTableCells(line);
+      const rows = [];
+      index += 2;
+      while (index < lines.length && lines[index].trim().includes("|")) {
+        rows.push(markdownTableCells(lines[index]));
+        index += 1;
+      }
+      index -= 1;
+      output.push(`<div class="ai-markdown-table"><table><thead><tr>${header.map((cell) => `<th>${renderAiInlineMarkdown(cell)}</th>`).join("")}</tr></thead><tbody>${rows.map((row) => `<tr>${header.map((_, cellIndex) => `<td>${renderAiInlineMarkdown(row[cellIndex] || "")}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`);
+      continue;
+    }
+    if (!trimmed) {
+      closeList();
+      continue;
+    }
+    const heading = trimmed.match(/^(#{1,4})\s+(.+)$/);
+    if (heading) {
+      closeList();
+      const level = Math.min(4, heading[1].length + 1);
+      output.push(`<h${level}>${renderAiInlineMarkdown(heading[2])}</h${level}>`);
+      continue;
+    }
+    if (/^(-{3,}|\*{3,})$/.test(trimmed)) {
+      closeList();
+      output.push("<hr>");
+      continue;
+    }
+    const list = trimmed.match(/^([-*+] |\d+\. )(.+)$/);
+    if (list) {
+      const nextType = /^\d+\./.test(list[1]) ? "ol" : "ul";
+      if (listType && listType !== nextType) closeList();
+      if (!listType) {
+        listType = nextType;
+        output.push(`<${listType}>`);
+      }
+      output.push(`<li>${renderAiInlineMarkdown(list[2])}</li>`);
+      continue;
+    }
+    closeList();
+    if (trimmed.startsWith(">")) {
+      output.push(`<blockquote>${renderAiInlineMarkdown(trimmed.replace(/^>\s?/, ""))}</blockquote>`);
+    } else {
+      output.push(`<p>${renderAiInlineMarkdown(trimmed)}</p>`);
+    }
+  }
+  closeList();
+  if (codeLines) output.push(`<pre class="ai-code-block"><code>${escapeHtml(codeLines.join("\n"))}</code></pre>`);
+  return output.join("") || `<p>${escapeHtml(String(content || ""))}</p>`;
 }
 
 function aiAnswerSummary(message, content) {
@@ -7543,7 +7727,7 @@ function renderAiMessage(message) {
       </div>
       <details class="ai-answer-detail" ${String(content || "").length < 520 ? "open" : ""}>
         <summary>查看详细解释</summary>
-        <pre class="ai-answer-text">${escapeHtml(content)}</pre>
+        <div class="ai-answer-text ai-markdown">${renderAiMarkdown(content)}</div>
       </details>
     `
     : `<p>${escapeMultiline(content)}</p>`;
@@ -8975,7 +9159,7 @@ function bindAiPage() {
               userId: state.user.id,
               topic,
               question: active?.messages?.filter((item) => item.role === "user").slice(-1)[0]?.content || "",
-              answer: message?.content || "",
+              answer: aiMessageDisplayContent(message),
               source: "对话回答",
               analysis: `用户将「${topic}」加入错题本，需要后续复盘。`,
               recommendation: "建议生成同类题，并回看前置知识。"
@@ -9650,8 +9834,7 @@ function renderClassLearningPage() {
   state.classLearningOpen = true;
   return `
     <div class="class-page-shell class-learning-shell">
-      ${renderTeacherLearningDiagnosis(active.id, classes, state.data.submissions || [])}
-      ${renderTieredInterventionPanel(active.id, classes)}
+      ${renderClassLearningAnalytics(active)}
     </div>
   `;
 }
@@ -9716,13 +9899,10 @@ function renderClassLearningAnalytics(active) {
     const message = state.classAnalyticsError || "正在读取图谱节点、测验、诊断与掌握度证据...";
     return `<section class="panel class-learning-panel"><div class="split-head"><div><h3>班级学情</h3><p class="hint">${escapeHtml(message)}</p></div><div class="row-actions"><button class="mini" type="button" data-refresh-class-learning>刷新</button>${closeButton}</div></div></section>`;
   }
-  const selected = state.classStudentAnalytics?.id === state.classAnalyticsStudentId
-    ? state.classStudentAnalytics
-    : analytics.students.find((student) => student.id === state.classAnalyticsStudentId);
   return `
     <section class="panel class-learning-panel">
       <div class="split-head">
-        <div><h3>班级学情</h3><p class="hint">${escapeHtml(analytics.graph ? `${analytics.graph.title} · v${analytics.graph.version}` : "尚未找到本班对应知识图谱")}</p></div>
+        <div><h3>班级学情诊断看板</h3><p class="hint">${escapeHtml(analytics.graph ? `${analytics.graph.title} · v${analytics.graph.version}` : "基于本班可追溯学习记录")}</p></div>
         <div class="row-actions"><button class="mini" type="button" data-refresh-class-learning>刷新</button>${closeButton}</div>
       </div>
       <div class="dashboard-stats compact class-learning-stats">
@@ -9731,13 +9911,21 @@ function renderClassLearningAnalytics(active) {
         <article class="dashboard-stat"><strong>${classLearningPercent(analytics.summary.averageScore)}</strong><span>平均掌握度</span></article>
         <article class="dashboard-stat"><strong>${analytics.summary.atRiskStudents}</strong><span>需关注学生</span></article>
       </div>
-      ${analytics.graph ? `<div class="class-learning-grid">
-        <section class="class-learning-section"><h4>节点风险</h4><div class="class-learning-node-list">${analytics.nodes.map((node) => `<div><strong>${escapeHtml(node.label)}</strong><span>${classLearningPercent(node.averageScore)} · ${node.assessedCount} 人有证据 · ${node.weakCount} 人待巩固</span></div>`).join("") || `<p class="hint">暂无可评测节点。</p>`}</div></section>
-        <section class="class-learning-section"><h4>学生概览</h4><div class="class-learning-student-list">${analytics.students.map((student) => `<button type="button" class="${selected?.id === student.id ? "active" : ""}" data-class-learning-student="${escapeHtml(student.id)}"><strong>${escapeHtml(student.name)}</strong><span>${classLearningPercent(student.averageScore)} · ${student.assessedCount}/${student.totalNodes} 节点 · ${student.weakNodes.length} 个待巩固</span></button>`).join("") || `<p class="hint">班级暂无学生。</p>`}</div></section>
-      </div>` : `<div class="dashboard-empty"><p>请先上传教材并发布包含可评测节点的知识图谱。</p></div>`}
-      ${selected ? `<section class="class-student-profile"><div class="split-head"><div><h4>${escapeHtml(selected.name)}的学习证据</h4><p class="hint">平均掌握度 ${classLearningPercent(selected.averageScore)} · 最近学习 ${escapeHtml(selected.lastLearningAt ? fmtTime(selected.lastLearningAt) : "暂无")}</p></div></div><div class="class-student-node-grid">${selected.nodeMastery.map((node) => `<div><strong>${escapeHtml(node.nodeLabel)}</strong><span>${classLearningPercent(node.score)} · ${escapeHtml(node.status || "未测评")} · ${node.evidenceCount} 条证据</span></div>`).join("") || `<p class="hint">暂无节点证据。</p>`}</div><div class="class-student-evidence"><div><h5>近期学习活动</h5>${selected.recentEvents.map((event) => `<p>${escapeHtml(fmtTime(event.occurredAt))} · ${escapeHtml(event.knowledgePoint || event.eventType)} · ${classLearningPercent(event.score, "未评分")}</p>`).join("") || `<p>暂无活动。</p>`}</div><div><h5>最新诊断</h5>${selected.diagnoses.map((item) => `<p>${escapeHtml(item.topic)} · ${classLearningPercent(item.masteryScore)} · ${escapeHtml((item.errorTags || []).join("、") || "暂无错因标签")}</p>`).join("") || `<p>暂无诊断。</p>`}</div></div></section>` : ""}
+      <div class="class-learning-grid">
+        <section class="class-learning-section"><h4>知识点掌握度</h4><div class="class-learning-node-list">${analytics.nodes.map((node) => `<div><strong>${escapeHtml(node.label)}</strong><span>${classLearningPercent(node.averageScore)} · ${node.assessedCount} 人有证据 · ${node.weakCount} 人待巩固</span></div>`).join("") || `<p class="hint">暂无可追溯的掌握度记录。</p>`}</div></section>
+        <section class="class-learning-section"><h4>学生概览</h4><div class="class-learning-student-list">${analytics.students.map((student) => `<button type="button" title="双击查看学生学习分析" data-class-learning-student="${escapeHtml(student.id)}"><strong>${escapeHtml(student.name)}</strong><span>${classLearningPercent(student.averageScore)} · ${student.assessedCount}/${student.totalNodes} 知识点 · ${student.weakNodes.length} 个待巩固</span></button>`).join("") || `<p class="hint">班级暂无学生。</p>`}</div></section>
+      </div>
+      <section class="class-learning-section class-learning-errors"><h4>高频错因</h4><div class="class-learning-node-list">${(analytics.errors || []).map((item) => `<div><strong>${escapeHtml(item.tag)}</strong><span>${item.count} 人 · ${escapeHtml(item.evidence[0] || "学生诊断记录")}</span></div>`).join("") || `<p class="hint">暂无错因记录。</p>`}</div></section>
+      ${renderClassStudentGuidanceModal()}
     </section>
   `;
+}
+
+function renderClassStudentGuidanceModal() {
+  const student = state.classStudentAnalytics;
+  if (!student) return "";
+  const guidance = state.classStudentGuidance;
+  return `<div class="modal-backdrop"><section class="modal class-student-guidance-modal"><button class="modal-close" type="button" data-close-class-student-guidance aria-label="关闭">×</button><div class="split-head"><div><h2>${escapeHtml(student.name)}的学习分析</h2><p class="hint">平均掌握度 ${classLearningPercent(student.averageScore)} · 最近学习 ${escapeHtml(student.lastLearningAt ? fmtTime(student.lastLearningAt) : "暂无")}</p></div></div><div class="class-student-guidance-scroll"><section class="class-student-profile"><h4>真实学习记录</h4><div class="class-student-node-grid">${student.nodeMastery.map((node) => `<div><strong>${escapeHtml(node.nodeLabel)}</strong><span>${classLearningPercent(node.score)} · ${escapeHtml(node.status || "未测评")} · ${node.evidenceCount} 条证据</span></div>`).join("") || `<p class="hint">暂无节点证据。</p>`}</div><div class="class-student-evidence"><div><h5>近期学习活动</h5>${student.recentEvents.map((event) => `<p>${escapeHtml(fmtTime(event.occurredAt))} · ${escapeHtml(event.knowledgePoint || event.eventType)} · ${classLearningPercent(event.score, "未评分")}</p>`).join("") || `<p>暂无活动。</p>`}</div><div><h5>最新诊断</h5>${student.diagnoses.map((item) => `<p>${escapeHtml(item.topic)} · ${classLearningPercent(item.masteryScore)} · ${escapeHtml((item.errorTags || []).join("、") || "暂无错因标签")}</p>`).join("") || `<p>暂无诊断。</p>`}</div></div></section><section class="class-student-guidance"><h4>个别化教师指导</h4>${state.classStudentGuidanceLoading ? `<p class="hint">正在依据真实学习记录生成指导...</p>` : guidance ? `<div class="ai-markdown">${renderAiMarkdown(guidance.content)}</div><p class="hint">模型：${escapeHtml(guidance.model || "未调用")} · ${escapeHtml(fmtTime(guidance.generatedAt))}</p>` : `<p class="hint">暂无可分析的学习记录。</p>`}</section></div></section></div>`;
 }
 
 function classApplicationStatusText(status) {
@@ -9843,6 +10031,8 @@ function bindClassPage() {
       state.classLearningOpen = false;
       state.classAnalyticsStudentId = "";
       state.classStudentAnalytics = null;
+      state.classStudentGuidance = null;
+      state.classStudentGuidanceLoading = false;
       renderContent();
     });
   });
@@ -9856,6 +10046,7 @@ function bindClassPage() {
       state.classAnalytics = payload.analytics;
       state.classAnalyticsLoadingFor = "";
       state.classStudentAnalytics = null;
+      state.classStudentGuidance = null;
       renderContent();
     } catch (error) {
       state.classAnalyticsLoadingFor = "";
@@ -9866,16 +10057,37 @@ function bindClassPage() {
     }
   });
   document.querySelectorAll("[data-class-learning-student]").forEach((button) => {
-    button.addEventListener("click", async () => {
+    button.addEventListener("dblclick", async () => {
+      const classId = state.classAnalytics?.class?.id || state.selectedClassId;
+      const studentId = String(button.dataset.classLearningStudent || "");
+      if (!classId || !studentId) {
+        showToast("当前学生或班级信息无效，请刷新班级学情后重试。", "error");
+        return;
+      }
+      state.classAnalyticsStudentId = studentId;
+      state.classStudentAnalytics = state.classAnalytics?.students?.find((student) => student.id === studentId) || null;
+      state.classStudentGuidance = null;
+      state.classStudentGuidanceLoading = true;
+      renderContent();
       try {
-        const payload = await api(`/api/classes/${encodeURIComponent(state.selectedClassId)}/students/${encodeURIComponent(button.dataset.classLearningStudent)}/learning-profile`);
-        state.classAnalyticsStudentId = button.dataset.classLearningStudent;
+        const payload = await api(`/api/classes/${encodeURIComponent(classId)}/students/${encodeURIComponent(studentId)}/guidance`, { method: "POST" });
         state.classStudentAnalytics = payload.student;
+        state.classStudentGuidance = payload.guidance;
+        state.classStudentGuidanceLoading = false;
         renderContent();
-      } catch (error) { showToast(error.message, "error"); }
+      } catch (error) {
+        state.classStudentGuidanceLoading = false;
+        showToast(error.message, "error");
+      }
     });
   });
-  bindClassLearningDiagnosisPanel();
+  document.querySelector("[data-close-class-student-guidance]")?.addEventListener("click", () => {
+    state.classAnalyticsStudentId = "";
+    state.classStudentAnalytics = null;
+    state.classStudentGuidance = null;
+    state.classStudentGuidanceLoading = false;
+    renderContent();
+  });
   document.getElementById("closeClassTool")?.addEventListener("click", () => {
     state.classTool = null;
     renderContent();
@@ -9993,6 +10205,7 @@ function bindClassLearningDiagnosisPanel() {
     try {
       const payload = await api(`/api/classes/${encodeURIComponent(classId)}/interventions`, { method: "POST", body: { teacherId: state.user.id, topic: errorTag, errorTag, description: form.get("description"), dueAt: form.get("dueAt"), resources: String(form.get("resources") || "").split(/；|;/).map((item) => item.trim()).filter(Boolean), groups } });
       state.interventionTierOverrides = {};
+      state.classAnalytics = null;
       await loadState();
       renderShell();
       showToast(`已确认分层并发布 ${payload.homework.length} 份定向任务`);
@@ -10029,40 +10242,36 @@ function classInterventionEvidence(classId, students) {
   return [...errors.values()].sort((a, b) => b.students.size - a.students.size || b.evidence.length - a.evidence.length);
 }
 
-function renderTieredInterventionPanel(classId, classes) {
-  const active = classes.find((item) => item.id === classId);
-  const studentIds = new Set(active?.studentIds || []);
-  const students = (state.data.users || []).filter((user) => studentIds.has(user.id) && user.role === "student");
-  const mastery = state.data.studentMastery || [];
-  const errors = classInterventionEvidence(classId, students);
-  const errorTags = errors.length ? errors : [{ tag: "待诊断学生", students: new Set(), evidence: [] }];
-  if (!errorTags.some((item) => item.tag === state.interventionErrorTag)) state.interventionErrorTag = errorTags[0].tag;
+function renderTieredInterventionPanel(active, analytics) {
+  if (!analytics) return "";
+  const errors = analytics.errors || [];
+  if (!errors.length) return `<section class="panel tiered-intervention-panel"><div class="split-head"><div><span class="cycle-eyebrow">TEACHER-CONFIRMED INTERVENTION</span><h3>确认分层并发布干预任务</h3><p class="hint">暂无可追溯的错因记录。学生完成诊断或测验后，系统才会生成可确认的干预名单。</p></div></div></section>`;
+  if (!errors.some((item) => item.tag === state.interventionErrorTag)) state.interventionErrorTag = errors[0].tag;
   const selectedError = state.interventionErrorTag;
   const targetEvidence = errors.find((item) => item.tag === selectedError);
+  const participants = (analytics.students || []).filter((student) => targetEvidence.studentIds.includes(student.id));
   const groups = { "补基础": [], "巩固": [], "进阶": [] };
-  const participants = students.map((student) => {
-    const scores = mastery.filter((item) => item.studentId === student.id).map((item) => Number(item.score ?? item.mastery)).filter(Number.isFinite);
-    const baseline = scores.length ? scores.reduce((sum, score) => sum + score, 0) / scores.length : null;
-    const hasError = targetEvidence?.students.has(student.id);
+  const groupMembers = participants.map((student) => {
+    const baseline = student.averageScore;
     const suggested = baseline === null ? "巩固" : baseline < .58 ? "补基础" : baseline < .78 ? "巩固" : "进阶";
-    const tier = state.interventionTierOverrides[student.id] || (hasError && suggested === "进阶" ? "巩固" : suggested);
-    const reason = hasError ? `错因证据：${selectedError}` : baseline === null ? "暂无测评，安排验证任务" : `当前掌握度 ${Math.round(baseline * 100)}%`;
+    const tier = state.interventionTierOverrides[student.id] || (suggested === "进阶" ? "巩固" : suggested);
+    const reason = `错因证据：${selectedError}`;
     const item = { student, baseline, tier, reason };
     groups[tier].push(item);
     return item;
   });
-  const plans = (state.data.interventionPlans || []).filter((item) => item.classId === classId).slice(0, 3);
+  const plans = analytics.interventions || [];
   return `<section class="panel tiered-intervention-panel">
-    <div class="split-head"><div><span class="cycle-eyebrow">TEACHER-CONFIRMED INTERVENTION</span><h3>确认分层并发布干预任务</h3><p class="hint">系统仅提出建议。教师调整名单后，才会按三层创建定向任务并记录再测结果。</p></div><span class="class-diagnosis-kpi">${participants.length} 名学生待确认</span></div>
+    <div class="split-head"><div><span class="cycle-eyebrow">TEACHER-CONFIRMED INTERVENTION</span><h3>确认分层并发布干预任务</h3><p class="hint">名单和分层仅基于当前班级可追溯的错因与测评记录。</p></div><span class="class-diagnosis-kpi">${groupMembers.length} 名学生待确认</span></div>
     <form id="createTieredInterventionForm" class="tiered-intervention-form">
-      <input type="hidden" name="classId" value="${escapeHtml(classId)}" />
-      <div class="form-grid"><label>优先错因<select name="errorTag" id="interventionErrorTag">${errorTags.map((item) => `<option value="${escapeHtml(item.tag)}" ${item.tag === selectedError ? "selected" : ""}>${escapeHtml(item.tag)} · ${item.students.size} 人</option>`).join("")}</select></label><label>截止时间<input name="dueAt" type="datetime-local" /></label></div>
-      <p class="intervention-evidence"><strong>诊断证据：</strong>${escapeHtml(targetEvidence?.evidence?.[0] || "当前无足够的错因文本证据，任务将以验证性练习确认学情。")}</p>
+      <input type="hidden" name="classId" value="${escapeHtml(active.id)}" />
+      <div class="form-grid"><label>优先错因<select name="errorTag" id="interventionErrorTag">${errors.map((item) => `<option value="${escapeHtml(item.tag)}" ${item.tag === selectedError ? "selected" : ""}>${escapeHtml(item.tag)} · ${item.count} 人</option>`).join("")}</select></label><label>截止时间<input name="dueAt" type="datetime-local" /></label></div>
+      <p class="intervention-evidence"><strong>诊断证据：</strong>${escapeHtml(targetEvidence.evidence[0] || "该错因来自学生诊断记录。")}</p>
       <label>任务说明<textarea name="description" rows="2">围绕该错因完成概念辨析、过程练习和一条反思；教师确认评分后作为复测证据。</textarea></label>
       <label>学习资源<input name="resources" value="概念辨析微课；针对性例题；变式复测题" /></label>
-      <div class="tiered-student-list">${participants.map((item) => `<div class="tiered-student-row"><div><strong>${escapeHtml(item.student.name)}</strong><small>${escapeHtml(item.reason)}</small></div><span>${item.baseline === null ? "未测评" : `干预前 ${Math.round(item.baseline * 100)}%`}</span><label>分层<select name="tier:${escapeHtml(item.student.id)}" data-tier-student="${escapeHtml(item.student.id)}"><option value="补基础" ${item.tier === "补基础" ? "selected" : ""}>补基础</option><option value="巩固" ${item.tier === "巩固" ? "selected" : ""}>巩固</option><option value="进阶" ${item.tier === "进阶" ? "selected" : ""}>进阶</option></select></label></div>`).join("") || `<p class="hint">当前班级暂无学生，无法发布分层任务。</p>`}</div>
+      <div class="tiered-student-list">${groupMembers.map((item) => `<div class="tiered-student-row"><div><strong>${escapeHtml(item.student.name)}</strong><small>${escapeHtml(item.reason)}</small></div><span>${item.baseline === null ? "未测评" : `干预前 ${Math.round(item.baseline * 100)}%`}</span><label>分层<select name="tier:${escapeHtml(item.student.id)}" data-tier-student="${escapeHtml(item.student.id)}"><option value="补基础" ${item.tier === "补基础" ? "selected" : ""}>补基础</option><option value="巩固" ${item.tier === "巩固" ? "selected" : ""}>巩固</option><option value="进阶" ${item.tier === "进阶" ? "selected" : ""}>进阶</option></select></label></div>`).join("")}</div>
       <div class="tier-summary">${Object.entries(groups).map(([tier, items]) => `<span>${tier} ${items.length} 人</span>`).join("")}</div>
-      <button class="primary" type="submit" ${participants.length ? "" : "disabled"}>确认名单并发布三层任务</button>
+      <button class="primary" type="submit" ${groupMembers.length ? "" : "disabled"}>确认名单并发布三层任务</button>
     </form>
     ${plans.length ? `<div class="intervention-history"><h4>已发布干预</h4>${plans.map((plan) => `<div><strong>${escapeHtml(plan.topic)}</strong><span>目标 ${plan.metrics?.targetCount || 0} 人</span><span>已复测 ${plan.metrics?.retestedCount || 0} 人</span><span>改善率 ${plan.metrics?.retestedCount ? `${plan.metrics.improvementRate}%` : "待复测"}</span></div>`).join("")}</div>` : ""}
   </section>`;

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;宋体&quot;, MiSans, sans-serif"><image href="../images/image25.jpeg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none" />
+<g id="shape-2" data-pptx-object="shape" data-pptx-frame="365.3 47.28 512.67 64.62" data-pptx-prst="rect" data-pptx-source-ref="slide:2" data-pptx-semantic-object="shape">
+<path d="M 365.3 47.28 L 877.97 47.28 L 877.97 111.9 L 365.3 111.9 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="365.3" y="97.94383202" text-anchor="start" xml:space="preserve" font-family="&quot;楷体&quot;, sans-serif" font-size="53.33" fill="#000000" data-pptx-text-baseline="metrics-v1">可信控制与工程保障</text>
+</g>
+<g id="shape-3" data-pptx-object="picture" data-pptx-frame="43.27 -481.97 1156.73 720" data-pptx-source-ref="slide:3">
+<image data-pptx-object="picture" data-pptx-frame="43.27 -481.97 1156.73 720" href="../images/image27.png" x="43.27" y="-481.97" width="1156.73" height="720" preserveAspectRatio="none" />
+</g>
+<g id="shape-4" data-pptx-object="picture" data-pptx-frame="223.53 117.75 79 79" data-pptx-source-ref="slide:4">
+<image data-pptx-object="picture" data-pptx-frame="223.53 117.75 79 79" href="../images/image23.png" x="223.53" y="117.75" width="79" height="79" preserveAspectRatio="none" />
+</g>
+<g id="shape-5" data-pptx-object="picture" data-pptx-frame="582.13 196.75 79 79" data-pptx-source-ref="slide:5">
+<image data-pptx-object="picture" data-pptx-frame="582.13 196.75 79 79" href="../images/image24.png" x="582.13" y="196.75" width="79" height="79" preserveAspectRatio="none" />
+</g>
+<g id="shape-6" data-pptx-object="picture" data-pptx-frame="979.27 118.65 77.2 77.2" data-pptx-source-ref="slide:6">
+<image data-pptx-object="picture" data-pptx-frame="979.27 118.65 77.2 77.2" href="../images/image28.png" x="979.27" y="118.65" width="77.2" height="77.2" preserveAspectRatio="none" />
+</g>
+<g id="shape-8" data-pptx-object="shape" data-pptx-frame="32.45 323.52 332.85 372.63" data-pptx-prst="rect" data-pptx-source-ref="slide:8">
+
+<path d="M 32.45 323.52 L 365.3 323.52 L 365.3 696.15 L 32.45 696.15 Z" fill="none" />
+
+
+<text x="32.45" y="351.51874016" text-anchor="start" xml:space="preserve" font-size="24" fill="#262626" font-weight="bold" data-pptx-text-baseline="metrics-v1">身份与权限</text>
+<text x="32.45" y="463.51874016" text-anchor="start" xml:space="preserve" font-size="24" fill="#262626" font-weight="bold" data-pptx-text-baseline="metrics-v1">AI 可控与可解释</text>
+<text x="32.45" y="650.18540682" text-anchor="start" xml:space="preserve" font-size="24" fill="#262626" font-weight="bold" data-pptx-text-baseline="metrics-v1">资料与任务可靠</text>
+</g>
+<g id="shape-9" data-pptx-object="shape" data-pptx-frame="480.69 257.33 299.6 87.27" data-pptx-prst="rect" data-pptx-source-ref="slide:9" data-pptx-semantic-object="shape">
+<path d="M 480.69 257.33 L 780.29 257.33 L 780.29 344.6 L 480.69 344.6 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="630.49" y="312.43354331" text-anchor="middle" xml:space="preserve" font-size="32" fill="#577FD2" data-pptx-text-baseline="metrics-v1">RBAC 权限</text>
+</g>
+<g id="shape-10" data-pptx-object="shape" data-pptx-frame="433.98 322.88 412.03 365.39" data-pptx-prst="rect" data-pptx-source-ref="slide:10">
+
+<path d="M 433.98 322.88 L 846.02 322.88 L 846.02 688.27 L 433.98 688.27 Z" fill="none" />
+
+
+<text x="433.98" y="354.88346457" text-anchor="start" xml:space="preserve" font-size="24" fill="#262626" font-weight="bold" data-pptx-text-baseline="metrics-v1">引用校验 + 结构化输出</text>
+<text x="433.98" y="441.28346457" text-anchor="start" xml:space="preserve" font-size="24" fill="#262626" font-weight="bold" data-pptx-text-baseline="metrics-v1">6MB 分块 + 后台任务</text>
+<text x="433.98" y="614.08346457" text-anchor="start" xml:space="preserve" font-size="24" fill="#262626" font-weight="bold" data-pptx-text-baseline="metrics-v1">admin / teacher / student</text>
+</g>
+<g id="shape-11" data-pptx-object="shape" data-pptx-frame="913.76 181.3 299.6 87.27" data-pptx-prst="rect" data-pptx-source-ref="slide:11" data-pptx-semantic-object="shape">
+<path d="M 913.76 181.3 L 1213.36 181.3 L 1213.36 268.56 L 913.76 268.56 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="1063.56" y="236.39721785" text-anchor="middle" xml:space="preserve" font-size="32" fill="#577FD2" data-pptx-text-baseline="metrics-v1">教师确认</text>
+</g>
+<g id="shape-12" data-pptx-object="shape" data-pptx-frame="904.74 257.33 366.62 438.82" data-pptx-prst="rect" data-pptx-source-ref="slide:12">
+
+<path d="M 904.74 257.33 L 1271.37 257.33 L 1271.37 696.15 L 904.74 696.15 Z" fill="none" />
+
+
+<text x="904.74" y="289.33354331" text-anchor="start" xml:space="preserve" font-size="24" fill="#262626" font-weight="bold" data-pptx-text-baseline="metrics-v1">可恢复进度与格式校验</text>
+<text x="904.74" y="418.93354331" text-anchor="start" xml:space="preserve" font-size="24" fill="#262626" font-weight="bold" data-pptx-text-baseline="metrics-v1">审计日志</text>
+<text x="904.74" y="634.93354331" text-anchor="start" xml:space="preserve" font-size="24" fill="#262626" font-weight="bold" data-pptx-text-baseline="metrics-v1">学习证据链</text>
+</g>
+<g id="shape-13" data-pptx-object="shape" data-pptx-frame="56.63 211.83 299.6 87.27" data-pptx-prst="rect" data-pptx-source-ref="slide:13" data-pptx-semantic-object="shape">
+<path d="M 56.63 211.83 L 356.23 211.83 L 356.23 299.09 L 56.63 299.09 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="206.43" y="266.92771654" text-anchor="middle" xml:space="preserve" font-size="32" fill="#577FD2" data-pptx-text-baseline="metrics-v1">健康检查与备份</text>
+</g></svg>

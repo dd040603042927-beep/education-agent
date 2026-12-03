@@ -1,0 +1,209 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="960" height="540" viewBox="0 0 960 540" font-family="&quot;微软雅黑&quot;, sans-serif"><defs><pattern id="bgpatt1" patternUnits="userSpaceOnUse" width="8" height="8" data-pptx-pattern="ltUpDiag" data-pptx-fg="#F2F2F2" data-pptx-bg="#FFFFFF"><rect width="8" height="8" fill="#FFFFFF" /><path d="M -2 8 L 8 -2 M 0 10 L 10 0" stroke="#F2F2F2" stroke-width="1" fill="none" /></pattern><marker id="marrow1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="2.5" markerHeight="2.5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#112F70" /></marker><filter id="fx1" x="-25%" y="-25%" width="150%" height="150%"><feDropShadow dx="0.94280904" dy="0.94280904" stdDeviation="2.66666667" flood-color="#000000" flood-opacity="0.4" /></filter><filter id="fx2" x="-25%" y="-25%" width="150%" height="150%"><feDropShadow dx="2.82842712" dy="2.82842712" stdDeviation="2.66666667" flood-color="#000000" flood-opacity="0.4" /></filter></defs><rect x="0" y="0" width="960" height="540" fill="url(#bgpatt1)" />
+<g id="shape-31" data-pptx-object="shape" data-pptx-frame="26.41 20.52 232.69 38.13" data-pptx-prst="rect" data-pptx-source-ref="slide:31" data-pptx-semantic-object="shape">
+<path d="M 26.41 20.52 L 259.09 20.52 L 259.09 58.66 L 26.41 58.66 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="36.01" y="47.99013123" text-anchor="start" xml:space="preserve" font-size="23.53" fill="#112F70" font-weight="bold" data-pptx-text-baseline="metrics-v1">单击添加标题</text>
+</g>
+<g id="shape-32" data-pptx-object="shape" data-pptx-frame="11.29 20.52 9.21 36.5" data-pptx-prst="rect" data-pptx-source-ref="slide:32" data-pptx-semantic-object="shape">
+<path d="M 11.29 20.52 L 20.5 20.52 L 20.5 57.03 L 11.29 57.03 Z" fill="#112F70" stroke="none" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-33" data-pptx-object="shape" data-pptx-frame="22.16 20.52 7.55 36.5" data-pptx-prst="rect" data-pptx-source-ref="slide:33" data-pptx-semantic-object="shape">
+<path d="M 22.16 20.52 L 29.71 20.52 L 29.71 57.03 L 22.16 57.03 Z" fill="#112F70" stroke="none" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-8" data-pptx-object="group" data-pptx-frame="351.48 129.47 589.67 344.65" data-pptx-source-ref="slide:8">
+<g id="shape-9" data-pptx-object="connector" data-pptx-frame="539.1 293.36 246.97 0.76" data-pptx-prst="line" data-pptx-source-ref="slide:9" data-pptx-semantic-object="shape">
+<path d="M 539.1 293.36 L 786.07 294.11" stroke-width="8" stroke-linecap="square" stroke="#112F70" marker-end="url(#marrow1)" filter="url(#fx1)" fill="none" data-pptx-part="geometry" />
+
+</g>
+<use data-icon="imported/flat_slide_20_ill01" data-pptx-asset-role="decoration" /><g id="shape-14" data-pptx-object="shape" data-pptx-frame="351.48 195.35 141.61 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:14" data-pptx-semantic-object="shape">
+<path d="M 351.48 195.35 L 493.09 195.35 L 493.09 224.43 L 351.48 224.43 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="361.08" y="216.14677165" text-anchor="start" xml:space="preserve" font-family="&quot;微软雅黑&quot;, &quot;Malgun Gothic&quot;, sans-serif" font-size="16" fill="#112F70" data-pptx-text-baseline="metrics-v1"><tspan>     </tspan><tspan font-family="&quot;微软雅黑&quot;, sans-serif">分支因素</tspan><tspan font-family="&quot;微软雅黑&quot;, sans-serif">1</tspan></text>
+</g>
+<g id="shape-15" data-pptx-object="shape" data-pptx-frame="379.8 230.55 141.61 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:15" data-pptx-semantic-object="shape">
+<path d="M 379.8 230.55 L 521.41 230.55 L 521.41 259.63 L 379.8 259.63 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="389.4" y="251.34782152" text-anchor="start" xml:space="preserve" font-size="16" fill="#112F70" data-pptx-text-baseline="metrics-v1"><tspan>    分支因素</tspan><tspan>1</tspan></text>
+</g>
+<g id="shape-16" data-pptx-object="shape" data-pptx-frame="533.81 213.55 125.12 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:16" data-pptx-semantic-object="shape">
+<path d="M 533.81 213.55 L 658.93 213.55 L 658.93 242.64 L 533.81 242.64 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="543.41" y="234.35454068" text-anchor="start" xml:space="preserve" font-size="16" fill="#112F70" data-pptx-text-baseline="metrics-v1"><tspan>分支因素</tspan><tspan>1</tspan></text>
+</g>
+<g id="shape-17" data-pptx-object="shape" data-pptx-frame="351.48 374.63 104 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:17" data-pptx-semantic-object="shape">
+<path d="M 351.48 374.63 L 455.49 374.63 L 455.49 403.71 L 351.48 403.71 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="361.08" y="395.43160105" text-anchor="start" xml:space="preserve" font-size="16" fill="#112F70" data-pptx-text-baseline="metrics-v1"><tspan>分支因素</tspan><tspan>3</tspan></text>
+</g>
+<g id="shape-18" data-pptx-object="shape" data-pptx-frame="715.07 180.45 129.78 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:18" data-pptx-semantic-object="shape">
+<path d="M 715.07 180.45 L 844.85 180.45 L 844.85 209.53 L 715.07 209.53 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="724.67" y="201.24934383" text-anchor="start" xml:space="preserve" font-size="16" fill="#112F70" data-pptx-text-baseline="metrics-v1"><tspan>分支因素</tspan><tspan>2</tspan></text>
+</g>
+<g id="shape-19" data-pptx-object="shape" data-pptx-frame="596.12 249.05 101.46 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:19" data-pptx-semantic-object="shape">
+<path d="M 596.12 249.05 L 697.58 249.05 L 697.58 278.13 L 596.12 278.13 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="605.72" y="269.85154856" text-anchor="start" xml:space="preserve" font-size="16" fill="#112F70" data-pptx-text-baseline="metrics-v1"><tspan>分支因素</tspan><tspan>2</tspan></text>
+</g>
+<g id="shape-20" data-pptx-object="shape" data-pptx-frame="743.4 224.88 152.94 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:20" data-pptx-semantic-object="shape">
+<path d="M 743.4 224.88 L 896.33 224.88 L 896.33 253.96 L 743.4 253.96 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="753" y="245.68335958" text-anchor="start" xml:space="preserve" font-size="16" fill="#112F70" data-pptx-text-baseline="metrics-v1"><tspan>与分支因素</tspan><tspan>2</tspan></text>
+</g>
+<g id="shape-21" data-pptx-object="shape" data-pptx-frame="396.36 321.18 152.94 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:21" data-pptx-semantic-object="shape">
+<path d="M 396.36 321.18 L 549.3 321.18 L 549.3 350.26 L 396.36 350.26 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+<text x="405.96" y="341.97826772" text-anchor="start" xml:space="preserve" font-size="16" fill="#112F70" data-pptx-text-baseline="metrics-v1"><tspan>分支因素</tspan><tspan>3</tspan></text>
+</g>
+<g id="shape-22" data-pptx-object="shape" data-pptx-frame="600.96 315.51 101.96 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:22" data-pptx-semantic-object="shape">
+<path d="M 600.96 315.51 L 702.92 315.51 L 702.92 344.6 L 600.96 344.6 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="610.56" y="336.31391076" text-anchor="start" xml:space="preserve" font-size="16" fill="#112F70" data-pptx-text-baseline="metrics-v1"><tspan>分支因素</tspan><tspan>3</tspan></text>
+</g>
+<g id="shape-23" data-pptx-object="shape" data-pptx-frame="742.89 339.56 141.61 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:23" data-pptx-semantic-object="shape">
+<path d="M 742.89 339.56 L 884.5 339.56 L 884.5 368.64 L 742.89 368.64 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="752.49" y="360.35611549" text-anchor="start" xml:space="preserve" font-size="16" fill="#112F70" data-pptx-text-baseline="metrics-v1"><tspan>分支因素</tspan><tspan>3</tspan></text>
+</g>
+<g id="shape-24" data-pptx-object="shape" data-pptx-frame="726.91 380.82 92.96 29.08" data-pptx-prst="rect" data-pptx-source-ref="slide:24" data-pptx-semantic-object="shape">
+<path d="M 726.91 380.82 L 819.87 380.82 L 819.87 409.9 L 726.91 409.9 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="736.51" y="401.61910761" text-anchor="start" xml:space="preserve" font-size="16" fill="#112F70" data-pptx-text-baseline="metrics-v1"><tspan>分支因素</tspan><tspan>3</tspan></text>
+</g>
+<g id="shape-25" data-pptx-object="group" data-pptx-frame="448.78 191.78 295.11 201.93" data-pptx-source-ref="slide:25">
+<g id="shape-40" data-pptx-object="connector" data-pptx-frame="458.16 208.9 33.99 0.13" data-pptx-prst="line" data-pptx-source-ref="slide:40" data-pptx-semantic-object="shape">
+<path d="M 458.16 208.9 L 492.15 209.02" stroke-width="1.33333" stroke="#112F70" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-41" data-pptx-object="connector" data-pptx-frame="475.15 242.88 33.99 0.13" data-pptx-prst="line" data-pptx-source-ref="slide:41" data-pptx-semantic-object="shape">
+<path d="M 475.15 242.88 L 509.14 243.01" stroke-width="1.33333" stroke="#112F70" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-42" data-pptx-object="connector" data-pptx-frame="681.59 191.78 33.99 0.13" data-pptx-prst="line" data-pptx-source-ref="slide:42" data-pptx-semantic-object="shape">
+<path d="M 681.59 191.78 L 715.58 191.9" stroke-width="1.33333" stroke="#112F70" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-43" data-pptx-object="connector" data-pptx-frame="709.91 237.09 33.99 0.13" data-pptx-prst="line" data-pptx-source-ref="slide:43" data-pptx-semantic-object="shape">
+<path d="M 709.91 237.09 L 743.9 237.22" stroke-width="1.33333" stroke="#112F70" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-44" data-pptx-object="connector" data-pptx-frame="500.83 225.76 33.99 0.13" data-pptx-prst="line" data-pptx-source-ref="slide:44" data-pptx-semantic-object="shape">
+<path d="M 500.83 225.76 L 534.82 225.89" stroke-width="1.33333" stroke="#112F70" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-45" data-pptx-object="connector" data-pptx-frame="686.75 260.51 33.99 0.13" data-pptx-prst="line" data-pptx-source-ref="slide:45" data-pptx-semantic-object="shape">
+<path d="M 686.75 260.51 L 720.74 260.63" stroke-width="1.33333" stroke="#112F70" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-46" data-pptx-object="connector" data-pptx-frame="480.32 335.28 33.99 0.13" data-pptx-prst="line" data-pptx-source-ref="slide:46" data-pptx-semantic-object="shape">
+<path d="M 480.32 335.28 L 514.3 335.4" stroke-width="1.33333" stroke="#112F70" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-47" data-pptx-object="connector" data-pptx-frame="448.78 386.88 33.99 0.13" data-pptx-prst="line" data-pptx-source-ref="slide:47" data-pptx-semantic-object="shape">
+<path d="M 448.78 386.88 L 482.77 387.01" stroke-width="1.33333" stroke="#112F70" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-48" data-pptx-object="connector" data-pptx-frame="690.01 393.58 33.99 0.13" data-pptx-prst="line" data-pptx-source-ref="slide:48" data-pptx-semantic-object="shape">
+<path d="M 690.01 393.58 L 724 393.71" stroke-width="1.33333" stroke="#112F70" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-49" data-pptx-object="connector" data-pptx-frame="686.75 327.72 33.99 0.13" data-pptx-prst="line" data-pptx-source-ref="slide:49" data-pptx-semantic-object="shape">
+<path d="M 686.75 327.72 L 720.74 327.85" stroke-width="1.33333" stroke="#112F70" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-50" data-pptx-object="connector" data-pptx-frame="708.91 350.88 33.99 0.13" data-pptx-prst="line" data-pptx-source-ref="slide:50" data-pptx-semantic-object="shape">
+<path d="M 708.91 350.88 L 742.89 351.01" stroke-width="1.33333" stroke="#112F70" fill="none" data-pptx-part="geometry" />
+
+</g>
+</g>
+<g id="shape-26" data-pptx-object="shape" data-pptx-frame="787.03 272.16 154.12 47.84" data-pptx-prst="roundRect" data-pptx-source-ref="slide:26" data-pptx-semantic-object="shape">
+<path d="M 787.03 280.13 A 7.97 7.97 0 0 1 795.01 272.16 L 933.18 272.16 A 7.97 7.97 0 0 1 941.15 280.13 L 941.15 312.02 A 7.97 7.97 0 0 1 933.18 320 L 795.01 320 A 7.97 7.97 0 0 1 787.03 312.02 Z" fill="#112F70" stroke-width="1.33333" stroke="none" filter="url(#fx2)" data-pptx-part="geometry" />
+
+
+<text x="864.09" y="305.41175853" text-anchor="middle" xml:space="preserve" font-size="26.67" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1">结果文本</text>
+</g>
+<g id="shape-27" data-pptx-object="shape" data-pptx-frame="422.29 129.47 101.96 40.66" data-pptx-prst="roundRect" data-pptx-source-ref="slide:27" data-pptx-semantic-object="shape">
+<path d="M 422.29 136.25 A 6.78 6.78 0 0 1 429.06 129.47 L 517.47 129.47 A 6.78 6.78 0 0 1 524.25 136.25 L 524.25 163.35 A 6.78 6.78 0 0 1 517.47 170.13 L 429.06 170.13 A 6.78 6.78 0 0 1 422.29 163.35 Z" fill="#112F70" stroke-width="1.33333" stroke="none" filter="url(#fx2)" data-pptx-part="geometry" />
+
+
+<text x="473.27" y="156.99853018" text-anchor="middle" xml:space="preserve" font-size="21.33" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>因素</tspan><tspan>1</tspan></text>
+</g>
+<g id="shape-28" data-pptx-object="shape" data-pptx-frame="619.28 129.47 101.96 40.66" data-pptx-prst="roundRect" data-pptx-source-ref="slide:28" data-pptx-semantic-object="shape">
+<path d="M 619.28 136.25 A 6.78 6.78 0 0 1 626.06 129.47 L 714.47 129.47 A 6.78 6.78 0 0 1 721.24 136.25 L 721.24 163.35 A 6.78 6.78 0 0 1 714.47 170.13 L 626.06 170.13 A 6.78 6.78 0 0 1 619.28 163.35 Z" fill="#112F70" stroke-width="1.33333" stroke="none" filter="url(#fx2)" data-pptx-part="geometry" />
+
+
+<text x="670.26" y="156.99853018" text-anchor="middle" xml:space="preserve" font-size="21.33" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>因素</tspan><tspan>2</tspan></text>
+</g>
+<g id="shape-29" data-pptx-object="shape" data-pptx-frame="409.7 428.8 101.96 45.32" data-pptx-prst="roundRect" data-pptx-source-ref="slide:29" data-pptx-semantic-object="shape">
+<path d="M 409.7 436.35 A 7.55 7.55 0 0 1 417.25 428.8 L 504.11 428.8 A 7.55 7.55 0 0 1 511.66 436.35 L 511.66 466.56 A 7.55 7.55 0 0 1 504.11 474.12 L 417.25 474.12 A 7.55 7.55 0 0 1 409.7 466.56 Z" fill="#112F70" stroke-width="1.33333" stroke="none" filter="url(#fx2)" data-pptx-part="geometry" />
+
+
+<text x="460.68" y="458.65952756" text-anchor="middle" xml:space="preserve" font-size="21.33" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>因素</tspan><tspan>3</tspan></text>
+</g>
+<g id="shape-30" data-pptx-object="shape" data-pptx-frame="608.21 428.8 112.53 45.32" data-pptx-prst="roundRect" data-pptx-source-ref="slide:30" data-pptx-semantic-object="shape">
+<path d="M 608.21 436.35 A 7.55 7.55 0 0 1 615.76 428.8 L 713.19 428.8 A 7.55 7.55 0 0 1 720.74 436.35 L 720.74 466.56 A 7.55 7.55 0 0 1 713.19 474.12 L 615.76 474.12 A 7.55 7.55 0 0 1 608.21 466.56 Z" fill="#112F70" stroke-width="1.33333" stroke="none" filter="url(#fx2)" data-pptx-part="geometry" />
+
+
+<text x="664.47" y="458.65952756" text-anchor="middle" xml:space="preserve" font-size="21.33" fill="#FFFFFF" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>因素</tspan><tspan>4</tspan></text>
+</g>
+<g id="shape-34" data-pptx-object="shape" data-pptx-frame="534.48 287.7 11.33 11.33" data-pptx-prst="ellipse" data-pptx-source-ref="slide:34" data-pptx-semantic-object="shape">
+<path d="M 534.48 293.36 A 5.66 5.66 0 0 1 540.14 287.7 A 5.66 5.66 0 0 1 545.81 293.36 A 5.66 5.66 0 0 1 540.14 299.02 A 5.66 5.66 0 0 1 534.48 293.36 Z" fill="#FFFFFF" stroke="#414455" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-35" data-pptx-object="shape" data-pptx-frame="732.57 287.7 11.33 11.33" data-pptx-prst="ellipse" data-pptx-source-ref="slide:35" data-pptx-semantic-object="shape">
+<path d="M 732.57 293.36 A 5.66 5.66 0 0 1 738.23 287.7 A 5.66 5.66 0 0 1 743.9 293.36 A 5.66 5.66 0 0 1 738.23 299.02 A 5.66 5.66 0 0 1 732.57 293.36 Z" fill="#FFFFFF" stroke="#414455" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-36" data-pptx-object="shape" data-pptx-frame="467.6 164.46 11.33 11.33" data-pptx-prst="ellipse" data-pptx-source-ref="slide:36" data-pptx-semantic-object="shape">
+<path d="M 467.6 170.13 A 5.66 5.66 0 0 1 473.27 164.46 A 5.66 5.66 0 0 1 478.93 170.13 A 5.66 5.66 0 0 1 473.27 175.79 A 5.66 5.66 0 0 1 467.6 170.13 Z" fill="#FFFFFF" stroke="#414455" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-37" data-pptx-object="shape" data-pptx-frame="454.45 423.14 11.33 11.33" data-pptx-prst="ellipse" data-pptx-source-ref="slide:37" data-pptx-semantic-object="shape">
+<path d="M 454.45 428.8 A 5.66 5.66 0 0 1 460.11 423.14 A 5.66 5.66 0 0 1 465.78 428.8 A 5.66 5.66 0 0 1 460.11 434.47 A 5.66 5.66 0 0 1 454.45 428.8 Z" fill="#FFFFFF" stroke="#414455" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-38" data-pptx-object="shape" data-pptx-frame="658.93 422.35 11.33 11.33" data-pptx-prst="ellipse" data-pptx-source-ref="slide:38" data-pptx-semantic-object="shape">
+<path d="M 658.93 428.02 A 5.66 5.66 0 0 1 664.6 422.35 A 5.66 5.66 0 0 1 670.26 428.02 A 5.66 5.66 0 0 1 664.6 433.68 A 5.66 5.66 0 0 1 658.93 428.02 Z" fill="#FFFFFF" stroke="#414455" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-39" data-pptx-object="shape" data-pptx-frame="664.6 165.33 11.33 11.33" data-pptx-prst="ellipse" data-pptx-source-ref="slide:39" data-pptx-semantic-object="shape">
+<path d="M 664.6 170.99 A 5.66 5.66 0 0 1 670.26 165.33 A 5.66 5.66 0 0 1 675.93 170.99 A 5.66 5.66 0 0 1 670.26 176.65 A 5.66 5.66 0 0 1 664.6 170.99 Z" fill="#FFFFFF" stroke="#414455" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+</g>
+<g id="shape-51" data-pptx-object="shape" data-pptx-frame="26.69 128.62 147.2 35.4" data-pptx-prst="rect" data-pptx-source-ref="slide:51" data-pptx-semantic-object="shape">
+<path d="M 26.69 128.62 L 173.89 128.62 L 173.89 164.02 L 26.69 164.02 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="36.29" y="153.41774278" text-anchor="start" xml:space="preserve" font-size="21.33" fill="#112F70" font-weight="bold" data-pptx-text-baseline="metrics-v1">单击添加标题</text>
+</g>
+<g id="shape-52" data-pptx-object="shape" data-pptx-frame="26.41 177.17 325.08 282.2" data-pptx-prst="rect" data-pptx-source-ref="slide:52" data-pptx-semantic-object="shape">
+<path d="M 26.41 177.17 L 351.48 177.17 L 351.48 459.37 L 26.41 459.37 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="36.01" y="201.96598425" text-anchor="start" xml:space="preserve" font-size="17.33" fill="#0D0D0D" data-pptx-text-baseline="metrics-v1" data-pptx-text-model="lines" data-paragraph-line-height="27.04"><tspan><tspan>您的内容打在这里，或者通过复制您的</tspan></tspan><tspan data-paragraph-line-break="1">文本后，在此框中选择粘贴，并选择只</tspan><tspan data-paragraph-line-break="1">保留文字。您的内容打在这里，或者通</tspan><tspan data-paragraph-line-break="1">过复制您的文本后，在此框中选择粘贴</tspan><tspan data-paragraph-line-break="1">，并选择只保留文字。您的内容打在这</tspan><tspan data-paragraph-line-break="1">里，或者通过复制您的文本后，在此框</tspan><tspan data-paragraph-line-break="1">中选择粘贴，并选择只保留文字。您的</tspan><tspan data-paragraph-line-break="1">内容打在这里，或者通过复制您的文本</tspan><tspan data-paragraph-line-break="1">后，在此框中选择粘贴，并选择只保留</tspan><tspan data-paragraph-line-break="1">文字。</tspan></text>
+
+</g></svg>

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "fontListOoxml": {
+    "encoding": "base64",
+    "sha256": "6c0c5552d8800ab2d2132dbfb90d883591cd2af4d729226dad5dc85f48d7fff2",
+    "payload": "PHA6ZW1iZWRkZWRGb250THN0IHhtbG5zOnA9Imh0dHA6Ly9zY2hlbWFzLm9wZW54bWxmb3JtYXRzLm9yZy9wcmVzZW50YXRpb25tbC8yMDA2L21haW4iIHhtbG5zOnI9Imh0dHA6Ly9zY2hlbWFzLm9wZW54bWxmb3JtYXRzLm9yZy9vZmZpY2VEb2N1bWVudC8yMDA2L3JlbGF0aW9uc2hpcHMiPjxwOmVtYmVkZGVkRm9udD48cDpmb250IHR5cGVmYWNlPSJNaVNhbnMiIHBhbm9zZT0iMDIwMTA2MDAwMzAxMDEwMTAxMDEiIGNoYXJzZXQ9Ii0xMjIiIC8+PHA6cmVndWxhciByOmlkPSJySWQxOSIgLz48L3A6ZW1iZWRkZWRGb250PjxwOmVtYmVkZGVkRm9udD48cDpmb250IHR5cGVmYWNlPSLmpbfkvZMiIHBhbm9zZT0iMDIwMTA2MDkwNjAxMDEwMTAxMDEiIHBpdGNoRmFtaWx5PSI0OSIgY2hhcnNldD0iLTEyMiIgLz48cDpyZWd1bGFyIHI6aWQ9InJJZDIwIiAvPjwvcDplbWJlZGRlZEZvbnQ+PC9wOmVtYmVkZGVkRm9udExzdD4="
+  },
+  "parts": [
+    {
+      "relationshipId": "rId19",
+      "path": "native-payloads/embedded-fonts/font1.fntdata",
+      "sha256": "d7cef943b6598797e20b1b440e241b1d0d17842bbd352a006fc064869990a446"
+    },
+    {
+      "relationshipId": "rId20",
+      "path": "native-payloads/embedded-fonts/font2.fntdata",
+      "sha256": "9c2b534e73c647e1e9f05b8fa23f833caeb5787fc64547738bb40fda7351b0a8"
+    }
+  ]
+}

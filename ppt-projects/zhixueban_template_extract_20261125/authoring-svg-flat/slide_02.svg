@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="960" height="540" viewBox="0 0 960 540" font-family="&quot;微软雅黑&quot;, sans-serif"><defs><pattern id="bgpatt1" patternUnits="userSpaceOnUse" width="8" height="8" data-pptx-pattern="ltUpDiag" data-pptx-fg="#F2F2F2" data-pptx-bg="#FFFFFF"><rect width="8" height="8" fill="#FFFFFF" /><path d="M -2 8 L 8 -2 M 0 10 L 10 0" stroke="#F2F2F2" stroke-width="1" fill="none" /></pattern></defs><rect x="0" y="0" width="960" height="540" fill="url(#bgpatt1)" />
+<g id="shape-14" data-pptx-object="shape" data-pptx-frame="49.09 247.32 327.92 61.27" data-pptx-prst="rect" data-pptx-source-ref="slide:14" data-pptx-semantic-object="shape">
+<path d="M 49.09 247.32 L 377 247.32 L 377 308.59 L 49.09 308.59 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="58.69" y="293.45364829" text-anchor="start" xml:space="preserve" font-size="42.67" fill="#112F70" font-weight="bold" data-pptx-text-baseline="metrics-v1">CONTENTS</text>
+</g>
+<g id="shape-15" data-pptx-object="shape" data-pptx-frame="207.84 207.51 93.87 54.8" data-pptx-prst="rect" data-pptx-source-ref="slide:15" data-pptx-semantic-object="shape">
+<path d="M 207.84 207.51 L 301.71 207.51 L 301.71 262.31 L 207.84 262.31 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="217.44" y="248.30887139" text-anchor="start" xml:space="preserve" font-size="37.33" fill="#112F70" font-weight="bold" data-pptx-text-baseline="metrics-v1">目录</text>
+</g>
+<g id="shape-17" data-pptx-object="shape" data-pptx-frame="510.24 148.94 115.2 38.67" data-pptx-prst="rect" data-pptx-source-ref="slide:17" data-pptx-semantic-object="shape">
+<path d="M 510.24 148.94 L 625.44 148.94 L 625.44 187.6 L 510.24 187.6 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="519.84" y="176.40367454" text-anchor="start" xml:space="preserve" font-size="24" fill="#112F70" data-pptx-text-baseline="metrics-v1">课题综述</text>
+</g>
+<g id="shape-35" data-pptx-object="group" data-pptx-frame="462.61 141.93 47.53 54.93" data-pptx-source-ref="slide:35">
+<g id="shape-16" data-pptx-object="shape" data-pptx-frame="462.61 141.93 38.57 54.93" data-pptx-prst="rect" data-pptx-source-ref="slide:16" data-pptx-semantic-object="shape">
+<path d="M 462.61 141.93 L 501.19 141.93 L 501.19 196.86 L 462.61 196.86 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="481.9" y="181.39832021" text-anchor="middle" xml:space="preserve" font-family="Calibri, &quot;微软雅黑&quot;, sans-serif" font-size="37.33" fill="#112F70" data-pptx-text-baseline="metrics-v1">1</text>
+</g>
+<g id="shape-18" data-pptx-object="connector" data-pptx-frame="484.26 160.79 25.87 25.87" data-pptx-prst="line" transform="translate(497.2 173.73) scale(-1 1) translate(-497.2 -173.73)" data-pptx-source-ref="slide:18" data-pptx-semantic-object="shape">
+<path d="M 484.26 160.79 L 510.14 186.67" stroke="#112F70" stroke-width="1" fill="none" data-pptx-part="geometry" />
+
+</g>
+</g>
+<g id="shape-20" data-pptx-object="shape" data-pptx-frame="517.8 330.48 104.53 35.4" data-pptx-prst="rect" data-pptx-source-ref="slide:20" data-pptx-semantic-object="shape">
+<path d="M 517.8 330.48 L 622.33 330.48 L 622.33 365.88 L 517.8 365.88 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="527.4" y="355.2791601" text-anchor="start" xml:space="preserve" font-size="21.33" fill="#112F70" data-pptx-text-baseline="metrics-v1">研究过程</text>
+</g>
+<g id="shape-36" data-pptx-object="group" data-pptx-frame="466.98 321.95 50.82 54.93" data-pptx-source-ref="slide:36">
+<g id="shape-19" data-pptx-object="shape" data-pptx-frame="466.98 321.95 38.57 54.93" data-pptx-prst="rect" data-pptx-source-ref="slide:19" data-pptx-semantic-object="shape">
+<path d="M 466.98 321.95 L 505.56 321.95 L 505.56 376.88 L 466.98 376.88 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="486.27" y="361.4119685" text-anchor="middle" xml:space="preserve" font-family="Calibri, &quot;微软雅黑&quot;, sans-serif" font-size="37.33" fill="#112F70" data-pptx-text-baseline="metrics-v1">4</text>
+</g>
+<g id="shape-21" data-pptx-object="connector" data-pptx-frame="491.92 339.73 25.87 25.87" data-pptx-prst="line" transform="translate(504.86 352.67) scale(-1 1) translate(-504.86 -352.67)" data-pptx-source-ref="slide:21" data-pptx-semantic-object="shape">
+<path d="M 491.92 339.73 L 517.8 365.61" stroke="#112F70" stroke-width="1" fill="none" data-pptx-part="geometry" />
+
+</g>
+</g>
+<g id="shape-23" data-pptx-object="shape" data-pptx-frame="510.24 209.76 115.2 38.67" data-pptx-prst="rect" data-pptx-source-ref="slide:23" data-pptx-semantic-object="shape">
+<path d="M 510.24 209.76 L 625.44 209.76 L 625.44 248.43 L 510.24 248.43 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="519.84" y="237.2311811" text-anchor="start" xml:space="preserve" font-size="24" fill="#112F70" data-pptx-text-baseline="metrics-v1">目前现状</text>
+</g>
+<g id="shape-37" data-pptx-object="group" data-pptx-frame="462.61 202.76 47.53 54.93" data-pptx-source-ref="slide:37">
+<g id="shape-22" data-pptx-object="shape" data-pptx-frame="462.61 202.76 38.57 54.93" data-pptx-prst="rect" data-pptx-source-ref="slide:22" data-pptx-semantic-object="shape">
+<path d="M 462.61 202.76 L 501.19 202.76 L 501.19 257.69 L 462.61 257.69 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="481.9" y="242.22582677" text-anchor="middle" xml:space="preserve" font-family="Calibri, &quot;微软雅黑&quot;, sans-serif" font-size="37.33" fill="#112F70" data-pptx-text-baseline="metrics-v1">2</text>
+</g>
+<g id="shape-24" data-pptx-object="connector" data-pptx-frame="484.26 221.62 25.87 25.87" data-pptx-prst="line" transform="translate(497.2 234.56) scale(-1 1) translate(-497.2 -234.56)" data-pptx-source-ref="slide:24" data-pptx-semantic-object="shape">
+<path d="M 484.26 221.62 L 510.14 247.49" stroke="#112F70" stroke-width="1" fill="none" data-pptx-part="geometry" />
+
+</g>
+</g>
+<g id="shape-29" data-pptx-object="shape" data-pptx-frame="510.24 270 115.2 38.67" data-pptx-prst="rect" data-pptx-source-ref="slide:29" data-pptx-semantic-object="shape">
+<path d="M 510.24 270 L 625.44 270 L 625.44 308.67 L 510.24 308.67 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="519.84" y="297.46666667" text-anchor="start" xml:space="preserve" font-size="24" fill="#112F70" data-pptx-text-baseline="metrics-v1">研究目标</text>
+</g>
+<g id="shape-39" data-pptx-object="group" data-pptx-frame="462.61 262.99 47.53 54.93" data-pptx-source-ref="slide:39">
+<g id="shape-28" data-pptx-object="shape" data-pptx-frame="462.61 262.99 38.57 54.93" data-pptx-prst="rect" data-pptx-source-ref="slide:28" data-pptx-semantic-object="shape">
+<path d="M 462.61 262.99 L 501.19 262.99 L 501.19 317.93 L 462.61 317.93 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="481.9" y="302.46131234" text-anchor="middle" xml:space="preserve" font-family="Calibri, &quot;微软雅黑&quot;, sans-serif" font-size="37.33" fill="#112F70" data-pptx-text-baseline="metrics-v1">3</text>
+</g>
+<g id="shape-30" data-pptx-object="connector" data-pptx-frame="484.26 281.85 25.87 25.87" data-pptx-prst="line" transform="translate(497.2 294.79) scale(-1 1) translate(-497.2 -294.79)" data-pptx-source-ref="slide:30" data-pptx-semantic-object="shape">
+<path d="M 484.26 281.85 L 510.14 307.73" stroke="#112F70" stroke-width="1" fill="none" data-pptx-part="geometry" />
+
+</g>
+</g>
+<g id="shape-34" data-pptx-object="connector" data-pptx-frame="374.16 141.48 0 230.43" data-pptx-prst="line" data-pptx-source-ref="slide:34" data-pptx-semantic-object="shape">
+<path d="M 374.16 141.48 L 374.16 371.91" stroke="#112F70" stroke-width="1" fill="none" data-pptx-part="geometry" />
+
+</g></svg>

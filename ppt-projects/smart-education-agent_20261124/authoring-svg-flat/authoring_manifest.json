@@ -1,0 +1,1273 @@
+{
+  "schema": "ppt-master.svg-authoring-ir.v1",
+  "projection_kind": "flat",
+  "source_root": "../analysis/roundtrip-svg/flat",
+  "authoring_root": ".",
+  "source_ref_attribute": "data-pptx-source-ref",
+  "file_count": 16,
+  "source_ref_count": 162,
+  "documents": [
+    {
+      "source": "slide_01.svg",
+      "authoring": "slide_01.svg",
+      "source_sha256": "be7a5b2136898e75da07db24a15345e24ffead84e6efcf13a23f4286f5914492",
+      "initial_authoring_sha256": "2fe6a1b8cf9c00b05f11d54759f2767ea191a6440183b1973815b5afb5618d4e",
+      "source_refs": {
+        "slide:12": {
+          "source_path": [
+            9
+          ],
+          "initial_authoring_subtree_sha256": "d55ad7fe8fdc8fe58aa06fc43eda2fc12140a63a90502ef70f08c4c0bdca6d18",
+          "representation": "inline"
+        },
+        "slide:13": {
+          "source_path": [
+            10
+          ],
+          "initial_authoring_subtree_sha256": "91e313a133ff960f46eceb784617aa9d1377dc0385ccb3ce059012ea79bce67a",
+          "representation": "inline"
+        },
+        "slide:16": {
+          "source_path": [
+            11
+          ],
+          "initial_authoring_subtree_sha256": "a19f7899659c003de1df24005c6021d48c279edd178eb84febef4a9633d1661c",
+          "representation": "inline"
+        },
+        "slide:2": {
+          "source_path": [
+            2
+          ],
+          "initial_authoring_subtree_sha256": "1d165c274bb64f2d8c2df118ff239e621432c32427d1f63e32911af699c324a2",
+          "representation": "inline"
+        },
+        "slide:3": {
+          "source_path": [
+            3
+          ],
+          "initial_authoring_subtree_sha256": "c6657b09a3d561260cb5fde06334789a6068dbebae8b7564518d94064b274df7",
+          "representation": "inline"
+        },
+        "slide:4": {
+          "source_path": [
+            4
+          ],
+          "initial_authoring_subtree_sha256": "a0184b990338335be625ac15a96e26383db44683995571eafb43d8d7664b7382",
+          "representation": "inline"
+        },
+        "slide:5": {
+          "source_path": [
+            5
+          ],
+          "initial_authoring_subtree_sha256": "a3d00f4833efc1c02eab49dd839c60b839a3eedbc02182c054c4da1b144b99f2",
+          "representation": "inline"
+        },
+        "slide:6": {
+          "source_path": [
+            6
+          ],
+          "initial_authoring_subtree_sha256": "3bd6b49ff754a2ffc39b75f74f6dc93448d5981c11f3bb540c56e69cfc3949fd",
+          "representation": "inline"
+        },
+        "slide:7": {
+          "source_path": [
+            7
+          ],
+          "initial_authoring_subtree_sha256": "014972abf861f64a2379f11688f6a6a2aa0a18dce102fd87690a427fbb8376cc",
+          "representation": "inline"
+        },
+        "slide:8": {
+          "source_path": [
+            8
+          ],
+          "initial_authoring_subtree_sha256": "ee232145241d2d755eaf3ae50915fc81443313791ce8737e21cba106266d1b8e",
+          "representation": "inline"
+        }
+      }
+    },
+    {
+      "source": "slide_02.svg",
+      "authoring": "slide_02.svg",
+      "source_sha256": "d91e7b28b877226173eda59c267a791c691a6f4810ae302ba2011260a0ee65ab",
+      "initial_authoring_sha256": "11a57a51220464e58eb494c6eadb3bb8f1f8f39bb5b26c40eaa8b16eb81edeb4",
+      "source_refs": {
+        "slide:20": {
+          "source_path": [
+            4
+          ],
+          "initial_authoring_subtree_sha256": "872558bd904f703b0269e5139871a646c142943ae6414a89aa025af09438bad3",
+          "representation": "inline"
+        },
+        "slide:5": {
+          "source_path": [
+            1
+          ],
+          "initial_authoring_subtree_sha256": "f9895b85d276fecba853df969ca432c3819c70a9792751597976f17b762ed96d",
+          "representation": "inline"
+        },
+        "slide:6": {
+          "source_path": [
+            2
+          ],
+          "initial_authoring_subtree_sha256": "701d5e29ea410d660babe330630fc157ce706499cd7b825f56650b231bea327c",
+          "representation": "inline"
+        },
+        "slide:7": {
+          "source_path": [
+            3
+          ],
+          "initial_authoring_subtree_sha256": "db5e7501a6f0932b08a5c68423742bf844c046c5726c7b7e6c145ba5c6ca23a0",
+          "representation": "inline"
+        }
+      }
+    },
+    {
+      "source": "slide_03.svg",
+      "authoring": "slide_03.svg",
+      "source_sha256": "661c2ce3eb5aff71e2609e3ec45434586085eec598e4d2800669c22aa0f1f493",
+      "initial_authoring_sha256": "e7ec952c23f3b19467987c96e96fad79417a0a9ed99a06120bb3c4c0aad9ea0f",
+      "source_refs": {
+        "slide:10": {
+          "source_path": [
+            9
+          ],
+          "initial_authoring_subtree_sha256": "b3708455cb6b8a23130bec73cc4dba21cfc79895d33d0bcfab436e869165ff7d",
+          "representation": "inline"
+        },
+        "slide:11": {
+          "source_path": [
+            10
+          ],
+          "initial_authoring_subtree_sha256": "61df56312368d5e5cad41452677532271036eeb98f4a4bce915f29ac7804a10d",
+          "representation": "inline"
+        },
+        "slide:12": {
+          "source_path": [
+            11
+          ],
+          "initial_authoring_subtree_sha256": "01ec45631fce0e6fde44662afe3c7afde1d7645da256b3c863c3a54389e7dd37",
+          "representation": "inline"
+        },
+        "slide:2": {
+          "source_path": [
+            1
+          ],
+          "initial_authoring_subtree_sha256": "a3c6428f90ffd46ceae00d64b62c71a2b9801b6e163a46ad4b00a4b4209527a9",
+          "representation": "inline"
+        },
+        "slide:3": {
+          "source_path": [
+            2
+          ],
+          "initial_authoring_subtree_sha256": "7e2b7fea320a9f2935059bc98c4bc1ee621b52659c49f1a6306ad4d265f3851b",
+          "representation": "inline"
+        },
+        "slide:4": {
+          "source_path": [
+            3
+          ],
+          "initial_authoring_subtree_sha256": "cd36ea620f1e1c9820d3635f9d88071d144f837386599d4214cf4832fe31f411",
+          "representation": "inline"
+        },
+        "slide:5": {
+          "source_path": [
+            4
+          ],
+          "initial_authoring_subtree_sha256": "a3618932c16ff3e6594566b0784c506b492253aee6963101203a45b83b63a174",
+          "representation": "inline"
+        },
+        "slide:6": {
+          "source_path": [
+            5
+          ],
+          "initial_authoring_subtree_sha256": "89d3d0eb4b1acb8262f32a01cbe16b4a8b23a3d425c3f553bf2b6ba0b85fac2c",
+          "representation": "inline"
+        },
+        "slide:7": {
+          "source_path": [
+            6
+          ],
+          "initial_authoring_subtree_sha256": "9082bd439d5cee1e1cf0011d8b95ffc8292102a5fb56d95c06aecbeca75f56ad",
+          "representation": "inline"
+        },
+        "slide:8": {
+          "source_path": [
+            7
+          ],
+          "initial_authoring_subtree_sha256": "3f5971ab87451310a1c23ec3967b06e6b3cc1830bafc2fd704000f5eb20734ef",
+          "representation": "inline"
+        },
+        "slide:9": {
+          "source_path": [
+            8
+          ],
+          "initial_authoring_subtree_sha256": "644349e10d8833d07a940b27329cf46196710b6c63eadb0be86bd2f33065ff43",
+          "representation": "inline"
+        }
+      }
+    },
+    {
+      "source": "slide_04.svg",
+      "authoring": "slide_04.svg",
+      "source_sha256": "3bcba179d0b982f13a3ed25ad75e9b9416df9361a99447bde904a85a1206250e",
+      "initial_authoring_sha256": "b1a2620ac697867b41c564d51f960003dd43dd34ac624bfef7f77bdd2fe046ee",
+      "source_refs": {
+        "slide:2": {
+          "source_path": [
+            1
+          ],
+          "initial_authoring_subtree_sha256": "e573034d7766d01066cbae72ab6c647e6bc0345a6eacd38c92f380b7800ca5b3",
+          "representation": "inline"
+        },
+        "slide:3": {
+          "source_path": [
+            2
+          ],
+          "initial_authoring_subtree_sha256": "795c6587c6112e846977a324aa4ed3456a0a8800c02cd87145f518ba8ec6a501",
+          "representation": "inline"
+        },
+        "slide:4": {
+          "source_path": [
+            3
+          ],
+          "initial_authoring_subtree_sha256": "ae7c9f4962dba6b613e16b9d5708f375f6d739e287a1e1b5d22f169e4da6fc07",
+          "representation": "inline"
+        },
+        "slide:5": {
+          "source_path": [
+            4
+          ],
+          "initial_authoring_subtree_sha256": "9f9d33d881bfa7c1f50cc4d9796b66ff0032f698b6daaad7bf079dda7f19d884",
+          "representation": "inline"
+        },
+        "slide:6": {
+          "source_path": [
+            5
+          ],
+          "initial_authoring_subtree_sha256": "89d3d0eb4b1acb8262f32a01cbe16b4a8b23a3d425c3f553bf2b6ba0b85fac2c",
+          "representation": "inline"
+        }
+      }
+    },
+    {
+      "source": "slide_05.svg",
+      "authoring": "slide_05.svg",
+      "source_sha256": "d645d9e3c9f9aee680ce17e365c1bd56cee50222bcb11368452df6b3fd42af29",
+      "initial_authoring_sha256": "05e93e3398e71e71c04a1f95d36f03552a91950841d64dc219fc2dedd169395b",
+      "source_refs": {
+        "slide:10": {
+          "source_path": [
+            9
+          ],
+          "initial_authoring_subtree_sha256": "ca01b025d4a6f7d9b3ae6faa9404cadff763f1b0bd890ef43f02e002ef073cd6",
+          "representation": "inline"
+        },
+        "slide:11": {
+          "source_path": [
+            10
+          ],
+          "initial_authoring_subtree_sha256": "d912e65c401aedcbbf99335d9a9df0f68faa417e9e14a11229d812871c048835",
+          "representation": "inline"
+        },
+        "slide:12": {
+          "source_path": [
+            11
+          ],
+          "initial_authoring_subtree_sha256": "dd56f73b377f061e2cf2892f12fea14bfc52e46daf0144db1aa28f6475c230ef",
+          "representation": "inline"
+        },
+        "slide:13": {
+          "source_path": [
+            12
+          ],
+          "initial_authoring_subtree_sha256": "0ec85d4a022124241e5e549154fc7aca7b0a70687f6b856cbdac237f2d884b7c",
+          "representation": "inline"
+        },
+        "slide:14": {
+          "source_path": [
+            13
+          ],
+          "initial_authoring_subtree_sha256": "fc5b8a0abab3caec801cf73a2ca2eeb6cf2a5dc7859a69da6cdf3bed66c316a5",
+          "representation": "inline"
+        },
+        "slide:15": {
+          "source_path": [
+            14
+          ],
+          "initial_authoring_subtree_sha256": "11cca0d43e7f024904856da15d5ad1b1f6c7780c289db1d23590d5b9b2d8205c",
+          "representation": "inline"
+        },
+        "slide:16": {
+          "source_path": [
+            15
+          ],
+          "initial_authoring_subtree_sha256": "83e4e4e9d8bb9c76bb503145c268473a7b292194f01f7c942fd0fb27c370dc20",
+          "representation": "inline"
+        },
+        "slide:17": {
+          "source_path": [
+            16
+          ],
+          "initial_authoring_subtree_sha256": "d7f1f649b67713db876897c64e604e39de35373058da06abb703a37763a96e93",
+          "representation": "inline"
+        },
+        "slide:18": {
+          "source_path": [
+            17
+          ],
+          "initial_authoring_subtree_sha256": "5e7921430701854b1c2fca119a15be03f2480dced1da6a6090a07c6de4d2cf50",
+          "representation": "inline"
+        },
+        "slide:19": {
+          "source_path": [
+            18
+          ],
+          "initial_authoring_subtree_sha256": "d436b4afc9901b8b93b6f54c3e85c6f1c276589e9a390ca615217540ba87fd15",
+          "representation": "inline"
+        },
+        "slide:2": {
+          "source_path": [
+            1
+          ],
+          "initial_authoring_subtree_sha256": "3a18f1f3231cbd2f6ca845a72252072230320a49181d4e64aab5fd80b379ec63",
+          "representation": "inline"
+        },
+        "slide:3": {
+          "source_path": [
+            2
+          ],
+          "initial_authoring_subtree_sha256": "e386b362e6dd6349a0dca495949978d2fd26dc2c62858992f823b46d29ae55c1",
+          "representation": "inline"
+        },
+        "slide:4": {
+          "source_path": [
+            3
+          ],
+          "initial_authoring_subtree_sha256": "0fefa459937d3381b8f9d76a17310e2e2dd65f5a92178d740acc4255a129be18",
+          "representation": "inline"
+        },
+        "slide:5": {
+          "source_path": [
+            4
+          ],
+          "initial_authoring_subtree_sha256": "410fe0ac1c664bd75035e59293c82a94a7a4461b3d529dd99c1012ff8c32e383",
+          "representation": "inline"
+        },
+        "slide:6": {
+          "source_path": [
+            5
+          ],
+          "initial_authoring_subtree_sha256": "701d5e29ea410d660babe330630fc157ce706499cd7b825f56650b231bea327c",
+          "representation": "inline"
+        },
+        "slide:7": {
+          "source_path": [
+            6
+          ],
+          "initial_authoring_subtree_sha256": "db5e7501a6f0932b08a5c68423742bf844c046c5726c7b7e6c145ba5c6ca23a0",
+          "representation": "inline"
+        },
+        "slide:8": {
+          "source_path": [
+            7
+          ],
+          "initial_authoring_subtree_sha256": "2c9f03c5ac563023eb706d33f582107279d7b3d1e96fa8459f5a5e2e4c3a76fe",
+          "representation": "inline"
+        },
+        "slide:9": {
+          "source_path": [
+            8
+          ],
+          "initial_authoring_subtree_sha256": "b4d7b27b954fa51f1c23d81c368d6c8823f160ce76084fafcf05e51525208c0e",
+          "representation": "inline"
+        }
+      }
+    },
+    {
+      "source": "slide_06.svg",
+      "authoring": "slide_06.svg",
+      "source_sha256": "ca53e2488572354643f76bd90c0d3130a0d7f943f06dc05c6d9a37b3e7da9db9",
+      "initial_authoring_sha256": "42ebd4d524eb08d3975a919e368011f136f32ccc67e7043a6cc7c54f9146bd6b",
+      "source_refs": {
+        "slide:11": {
+          "source_path": [
+            6
+          ],
+          "initial_authoring_subtree_sha256": "31f164affb6af7b33c1e6d5cca38d8cdbb5c2393206aa4f1628f6eabe2a64f2e",
+          "representation": "inline"
+        },
+        "slide:13": {
+          "source_path": [
+            7
+          ],
+          "initial_authoring_subtree_sha256": "8690f1dde390bad3ecfd0f3d7a4ae455184c36151a19a3992d4d3ea0e2555b04",
+          "representation": "inline"
+        },
+        "slide:14": {
+          "source_path": [
+            8
+          ],
+          "initial_authoring_subtree_sha256": "6fbe9b94df4a59c01bfbfb276055e4f04b860a97e3a214bac1bc88560f826bab",
+          "representation": "inline"
+        },
+        "slide:15": {
+          "source_path": [
+            9
+          ],
+          "initial_authoring_subtree_sha256": "7104467a9c14fa641a1cd51dd847caceb71e6631329bf743be77f96dcb2d2e5d",
+          "representation": "inline"
+        },
+        "slide:2": {
+          "source_path": [
+            1
+          ],
+          "initial_authoring_subtree_sha256": "f5e052d59f83d9253744834ddbb5689ee354196f820c53bf61669b4d2b158001",
+          "representation": "inline"
+        },
+        "slide:3": {
+          "source_path": [
+            2
+          ],
+          "initial_authoring_subtree_sha256": "c3724ee144a1e0bab97ef11a2914a0ac7acaafdf3473f302da3d675036a8e600",
+          "representation": "inline"
+        },
+        "slide:4": {
+          "source_path": [
+            3
+          ],
+          "initial_authoring_subtree_sha256": "63392211379f469fce0d269b8cbd3251e18c7f7667f1fa4cc656e78b6b2a3d7a",
+          "representation": "inline"
+        },
+        "slide:5": {
+          "source_path": [
+            4
+          ],
+          "initial_authoring_subtree_sha256": "9b73e658bdb1634e3dcd3d21c641070fe878d0a2c35fcdef33a8ed27b23b73e7",
+          "representation": "inline"
+        },
+        "slide:6": {
+          "source_path": [
+            5
+          ],
+          "initial_authoring_subtree_sha256": "5deec10be38ef683ee0438d468ce744b76b75b05125fbd423cfec9ed3c3a345b",
+          "representation": "inline"
+        }
+      }
+    },
+    {
+      "source": "slide_07.svg",
+      "authoring": "slide_07.svg",
+      "source_sha256": "4c0559ca0e9d209fd6148c0077a92938e37745f3fdbee71bf0775a52ec59a968",
+      "initial_authoring_sha256": "774abeccfe27bc9983bb9296fbbf456f6849a37bb7964d647ff3c43a4feef14f",
+      "source_refs": {
+        "slide:2": {
+          "source_path": [
+            1
+          ],
+          "initial_authoring_subtree_sha256": "525031a72d130a99d1111a3f54ab8e792f5ac636d6629cc3e2c683821d3add0e",
+          "representation": "inline"
+        },
+        "slide:3": {
+          "source_path": [
+            2
+          ],
+          "initial_authoring_subtree_sha256": "3e80723e833f4a8ad5396594f059a6e3069d007a5cafe4cdd5c953a69d2c66d9",
+          "representation": "inline"
+        },
+        "slide:4": {
+          "source_path": [
+            3
+          ],
+          "initial_authoring_subtree_sha256": "bb5bf391939b704c2365f9ede7525c36671110e44f18d873fdc0e1f9a02dda4a",
+          "representation": "inline"
+        },
+        "slide:5": {
+          "source_path": [
+            4
+          ],
+          "initial_authoring_subtree_sha256": "4a820020becfc8d36f6216c7129dd0566ddadee8202af6742f0d993801a80466",
+          "representation": "inline"
+        },
+        "slide:6": {
+          "source_path": [
+            5
+          ],
+          "initial_authoring_subtree_sha256": "89d3d0eb4b1acb8262f32a01cbe16b4a8b23a3d425c3f553bf2b6ba0b85fac2c",
+          "representation": "inline"
+        }
+      }
+    },
+    {
+      "source": "slide_08.svg",
+      "authoring": "slide_08.svg",
+      "source_sha256": "cbeabafd693ba9e00df831b28fde5a2e0a89ee51273166067973f94748785dc2",
+      "initial_authoring_sha256": "22277b4484474785c850e55300af50cf39f770d4e6feb14bfc7939a6cb204364",
+      "source_refs": {
+        "slide:10": {
+          "source_path": [
+            9
+          ],
+          "initial_authoring_subtree_sha256": "13dd3c4953a604b4bc133347812b2c97a6b51847ef86991e2b5b5436f12cb6cd",
+          "representation": "inline"
+        },
+        "slide:11": {
+          "source_path": [
+            10
+          ],
+          "initial_authoring_subtree_sha256": "e07d0a282ccad7fe48105b856c2d2e9706124b310fd8b7bebd62bd6de02d4d50",
+          "representation": "inline"
+        },
+        "slide:12": {
+          "source_path": [
+            11
+          ],
+          "initial_authoring_subtree_sha256": "0c06dd533c93fd27da2416d06f97b1344418612d71f8b7a7a2704787f3ce83d2",
+          "representation": "inline"
+        },
+        "slide:13": {
+          "source_path": [
+            12
+          ],
+          "initial_authoring_subtree_sha256": "93208ca529701bc2b8ad1b0803e8bc6b8d6ab48e29b3c98289ee4fc0702fd61b",
+          "representation": "inline"
+        },
+        "slide:14": {
+          "source_path": [
+            13
+          ],
+          "initial_authoring_subtree_sha256": "277080615c18c5ebabf7cb023f7ba02498d3189429db744f4f5d6dbf42b8c56b",
+          "representation": "inline"
+        },
+        "slide:15": {
+          "source_path": [
+            14
+          ],
+          "initial_authoring_subtree_sha256": "b9d56aa86584184cfedda048ffc6c8d260e58c7ad5159c084b0daf3d15c5b9e6",
+          "representation": "inline"
+        },
+        "slide:16": {
+          "source_path": [
+            15
+          ],
+          "initial_authoring_subtree_sha256": "bfaa55181d05d857d094723384b39ad2365112545498a680b02f9cd7716f162b",
+          "representation": "inline"
+        },
+        "slide:17": {
+          "source_path": [
+            16
+          ],
+          "initial_authoring_subtree_sha256": "ee833fddfc128750c176ca59dfd3660f219e6e0baf799ad748113d8bfd2952c8",
+          "representation": "inline"
+        },
+        "slide:18": {
+          "source_path": [
+            17
+          ],
+          "initial_authoring_subtree_sha256": "8ccac234ddefba269842d88f0108362d088246523ee5a8f25d77eba201f5ccc6",
+          "representation": "inline"
+        },
+        "slide:2": {
+          "source_path": [
+            1
+          ],
+          "initial_authoring_subtree_sha256": "355ef3f4edaab62398808c1a64f93d9c1e950496c2b126a1fa2e77c9a2a39487",
+          "representation": "inline"
+        },
+        "slide:3": {
+          "source_path": [
+            2
+          ],
+          "initial_authoring_subtree_sha256": "88c45ad668c247e94ec7864ec3b327bba896e5be954cefd01b8faeddfb12b0d4",
+          "representation": "inline"
+        },
+        "slide:4": {
+          "source_path": [
+            3
+          ],
+          "initial_authoring_subtree_sha256": "aa013efb6c4bebbc06e3fc019211cf9eb9b5c8aed7427eda28a2185bf468fb37",
+          "representation": "inline"
+        },
+        "slide:5": {
+          "source_path": [
+            4
+          ],
+          "initial_authoring_subtree_sha256": "cc85fbdcb974c1a0d4f0c5090e6c335587a8e43f9060174b94b01e74ea0da354",
+          "representation": "inline"
+        },
+        "slide:6": {
+          "source_path": [
+            5
+          ],
+          "initial_authoring_subtree_sha256": "4ce30e42ee7be19d411563471344bf53eff699aa301b8e29562b464602302b77",
+          "representation": "inline"
+        },
+        "slide:7": {
+          "source_path": [
+            6
+          ],
+          "initial_authoring_subtree_sha256": "b9a9fded9303bd17f2cc663f0e670e514bf873c0afe1aff42db12a15366e80c6",
+          "representation": "inline"
+        },
+        "slide:8": {
+          "source_path": [
+            7
+          ],
+          "initial_authoring_subtree_sha256": "437d44cbf0cc6602a817ff60075246cab9c77fb2c121a721fb41481df4b1b23d",
+          "representation": "inline"
+        },
+        "slide:9": {
+          "source_path": [
+            8
+          ],
+          "initial_authoring_subtree_sha256": "ec0974084a7cbf5ff6c3b2b2500c2e5166d88229a7fd571993ad8280572ad399",
+          "representation": "inline"
+        }
+      }
+    },
+    {
+      "source": "slide_09.svg",
+      "authoring": "slide_09.svg",
+      "source_sha256": "22b93b3b222b8e6683f3cff81bccc560f6bceae7d06107c58338f3599a97d9a3",
+      "initial_authoring_sha256": "bdce8fab1f626bcbe4a93e49bf939d5f947a4051beef3bb201cd2097d55afb73",
+      "source_refs": {
+        "slide:12": {
+          "source_path": [
+            5
+          ],
+          "initial_authoring_subtree_sha256": "c38d3e87143cc291fb39917ea63b71439367c84e8ac748bc95947b5b44eeed88",
+          "representation": "inline"
+        },
+        "slide:13": {
+          "source_path": [
+            6
+          ],
+          "initial_authoring_subtree_sha256": "1dfe8a356c31b9964326a08b56fae4224ed69cf7315e99f6e12da57de349f0c6",
+          "representation": "inline"
+        },
+        "slide:18": {
+          "source_path": [
+            7
+          ],
+          "initial_authoring_subtree_sha256": "b0e8dd72a223717f4c277e4daa7cea82004498b154c553a844a6e8c579efee87",
+          "representation": "inline"
+        },
+        "slide:19": {
+          "source_path": [
+            8
+          ],
+          "initial_authoring_subtree_sha256": "e0ae89c182470e9241adcc7acfa04854f3244b77f4f5984cd70dba341329dfa5",
+          "representation": "inline"
+        },
+        "slide:2": {
+          "source_path": [
+            1
+          ],
+          "initial_authoring_subtree_sha256": "8fa30c1904ae57c6a376eb57eff3e5cea00dc85c3d9a6679e5a90c1da821cdcb",
+          "representation": "inline"
+        },
+        "slide:20": {
+          "source_path": [
+            9
+          ],
+          "initial_authoring_subtree_sha256": "d0ed87871efc4a1f40c1647371069de227b04643d33dc9fd1567076bbe5e8cc3",
+          "representation": "inline"
+        },
+        "slide:21": {
+          "source_path": [
+            10
+          ],
+          "initial_authoring_subtree_sha256": "218c4c5b6a8b171dbbcfea5902a2b1ef21b8c4fa696cc7df25875ad091a15939",
+          "representation": "inline"
+        },
+        "slide:22": {
+          "source_path": [
+            11
+          ],
+          "initial_authoring_subtree_sha256": "00066f292917cc9b7e019c902698bac911fab7a94fb060c599b1376860bb6b31",
+          "representation": "inline"
+        },
+        "slide:23": {
+          "source_path": [
+            12
+          ],
+          "initial_authoring_subtree_sha256": "fe3ad21213a8d9e6a51ef7a7585045dfb659c093d9c74534bb1aa0cacadec53e",
+          "representation": "inline"
+        },
+        "slide:24": {
+          "source_path": [
+            13
+          ],
+          "initial_authoring_subtree_sha256": "37dfa84b64dfe15baa6b76d6070cbb3338aabf4fd072613b44fcc6f8327e0b23",
+          "representation": "inline"
+        },
+        "slide:25": {
+          "source_path": [
+            14
+          ],
+          "initial_authoring_subtree_sha256": "e68598ea345f343ddd7d93d37149425ea218c2e37f766e95e92cc1fddd0c6ee2",
+          "representation": "inline"
+        },
+        "slide:26": {
+          "source_path": [
+            15
+          ],
+          "initial_authoring_subtree_sha256": "633d1471794a507813296eb7ddfc38a50841f90adbe1ed01e1639a73299d42f5",
+          "representation": "inline"
+        },
+        "slide:27": {
+          "source_path": [
+            16
+          ],
+          "initial_authoring_subtree_sha256": "99d98607514fc0a0d761dfb728798675c5bf9876272c940c734e9f8c44a2960b",
+          "representation": "inline"
+        },
+        "slide:28": {
+          "source_path": [
+            17
+          ],
+          "initial_authoring_subtree_sha256": "c6b3895b865f50e6ac2fa92b8b9c8c4adc8d8712b003b5576187eb3bf5dc7701",
+          "representation": "inline"
+        },
+        "slide:29": {
+          "source_path": [
+            18
+          ],
+          "initial_authoring_subtree_sha256": "94c37ffc3c290abc1624660ef9ed5369f4af6fa497ec026b1b57b4191fcf0965",
+          "representation": "inline"
+        },
+        "slide:3": {
+          "source_path": [
+            2
+          ],
+          "initial_authoring_subtree_sha256": "97d4a03092d906ddac8b3e6aee79ecc6568889dcea8572dc8369d1b2d7453bd2",
+          "representation": "inline"
+        },
+        "slide:30": {
+          "source_path": [
+            19
+          ],
+          "initial_authoring_subtree_sha256": "3a8983477c3316c2ec26f6c3c2a668a266f990ab18c68f91042313773a307338",
+          "representation": "inline"
+        },
+        "slide:31": {
+          "source_path": [
+            20
+          ],
+          "initial_authoring_subtree_sha256": "10f2e761e77b79178ce2840944f185c94abb035afee3a8305b54d5d363be88ad",
+          "representation": "inline"
+        },
+        "slide:32": {
+          "source_path": [
+            21
+          ],
+          "initial_authoring_subtree_sha256": "3bbbd2bf513a0c1e075d109b967a4496e819d72de67cbc6f47ac4305fef89cde",
+          "representation": "inline"
+        },
+        "slide:33": {
+          "source_path": [
+            22
+          ],
+          "initial_authoring_subtree_sha256": "2846aa72413252367872681320d5ed6b779a824d0739edc53a12802301faf46e",
+          "representation": "inline"
+        },
+        "slide:34": {
+          "source_path": [
+            23
+          ],
+          "initial_authoring_subtree_sha256": "277348261877fca869458c8b4ad4af92fbe1a365a626d00850132a9c194d6bf4",
+          "representation": "inline"
+        },
+        "slide:35": {
+          "source_path": [
+            24
+          ],
+          "initial_authoring_subtree_sha256": "649a935c05e7b06282cd36bb7db11f3c1d8fe062aefebe0c30ef06e3f623d7b9",
+          "representation": "inline"
+        },
+        "slide:36": {
+          "source_path": [
+            25
+          ],
+          "initial_authoring_subtree_sha256": "06f20d85c7361380a741343d8f2a4cf6b84766fd51ca17761216d435f34ffa45",
+          "representation": "inline"
+        },
+        "slide:37": {
+          "source_path": [
+            26
+          ],
+          "initial_authoring_subtree_sha256": "f58a0fdb7ae4b0c7b3539839da98ce99c5544d708e7c736d7b783db2efa056fc",
+          "representation": "inline"
+        },
+        "slide:4": {
+          "source_path": [
+            3
+          ],
+          "initial_authoring_subtree_sha256": "b5ea8f7276cb4a7ed1e260c32a9b110467507e3f086a65ba4f11d42b80d3d07d",
+          "representation": "inline"
+        },
+        "slide:5": {
+          "source_path": [
+            4
+          ],
+          "initial_authoring_subtree_sha256": "e6e53e4b313b38fff050d1522f3808aef7458eb4fc37b8be9afe52af0645d217",
+          "representation": "inline"
+        }
+      }
+    },
+    {
+      "source": "slide_10.svg",
+      "authoring": "slide_10.svg",
+      "source_sha256": "8bec71571c6260cae41159fcc4c1a739e5fbddba2403a2bce2737fc568936f88",
+      "initial_authoring_sha256": "6f25ef2ab41ae17d2846629c6b35ec7e2fed09d2105d4c068660a5c0c1f3fbbe",
+      "source_refs": {
+        "slide:2": {
+          "source_path": [
+            1
+          ],
+          "initial_authoring_subtree_sha256": "525031a72d130a99d1111a3f54ab8e792f5ac636d6629cc3e2c683821d3add0e",
+          "representation": "inline"
+        },
+        "slide:3": {
+          "source_path": [
+            2
+          ],
+          "initial_authoring_subtree_sha256": "29c861cfb9f2499363c288dc6dff82a593153f0f8c500210eddb26707e0be2f4",
+          "representation": "inline"
+        },
+        "slide:4": {
+          "source_path": [
+            3
+          ],
+          "initial_authoring_subtree_sha256": "bb5bf391939b704c2365f9ede7525c36671110e44f18d873fdc0e1f9a02dda4a",
+          "representation": "inline"
+        },
+        "slide:5": {
+          "source_path": [
+            4
+          ],
+          "initial_authoring_subtree_sha256": "fc3a6e7d071adbb032f5b23379b3885af8704b5125b48543f9b518cd38b91de9",
+          "representation": "inline"
+        },
+        "slide:6": {
+          "source_path": [
+            5
+          ],
+          "initial_authoring_subtree_sha256": "89d3d0eb4b1acb8262f32a01cbe16b4a8b23a3d425c3f553bf2b6ba0b85fac2c",
+          "representation": "inline"
+        }
+      }
+    },
+    {
+      "source": "slide_11.svg",
+      "authoring": "slide_11.svg",
+      "source_sha256": "b5ddbc5b2ab8b38ca375f489d333f78b658db424d42fe5938de9b2253cdd4db3",
+      "initial_authoring_sha256": "30df3ff6cd5a24d42d02ccf7c68d26054432f658a837165b1918f7119ead67d4",
+      "source_refs": {
+        "slide:10": {
+          "source_path": [
+            9
+          ],
+          "initial_authoring_subtree_sha256": "b810b30a18bb9c851dea407149cdc6e6f914465ed34d1b168d7256ffb4c0d70c",
+          "representation": "inline"
+        },
+        "slide:11": {
+          "source_path": [
+            10
+          ],
+          "initial_authoring_subtree_sha256": "c14de44fc687edb34f74f5450510447a1d6648e1e2ee67d2cceac54def02eb00",
+          "representation": "inline"
+        },
+        "slide:12": {
+          "source_path": [
+            11
+          ],
+          "initial_authoring_subtree_sha256": "af090a81abd3ad629814e89058e3a2484c0b89c0e88a2b6d52d2d2859364309c",
+          "representation": "inline"
+        },
+        "slide:13": {
+          "source_path": [
+            12
+          ],
+          "initial_authoring_subtree_sha256": "b22204c1fe2fe308121bc4764d5ea6ecc8e43deabc76decab62ba98b7660f533",
+          "representation": "inline"
+        },
+        "slide:2": {
+          "source_path": [
+            1
+          ],
+          "initial_authoring_subtree_sha256": "d9e405e900cf19e564bb2922592de40922e1903b9beeafc5a223ef0312822c55",
+          "representation": "inline"
+        },
+        "slide:3": {
+          "source_path": [
+            2
+          ],
+          "initial_authoring_subtree_sha256": "611ac4cefd47652411e3a60b255c18ea30c6cb5a6245d3a0cd83081805245508",
+          "representation": "inline"
+        },
+        "slide:4": {
+          "source_path": [
+            3
+          ],
+          "initial_authoring_subtree_sha256": "095e472f063218cfcf7a90c21047bf4a39fc81d1022fccf8c387fc7c2bd8727a",
+          "representation": "inline"
+        },
+        "slide:5": {
+          "source_path": [
+            4
+          ],
+          "initial_authoring_subtree_sha256": "664d7f6d7a6e21f0185080bf15e15b7e487867a46fe2ba7f9f268da2530c9478",
+          "representation": "inline"
+        },
+        "slide:6": {
+          "source_path": [
+            5
+          ],
+          "initial_authoring_subtree_sha256": "d58178b9870fd96b9bc424fef44d1e5ce6727fe97cf90f2144e675e2b7623d4c",
+          "representation": "inline"
+        },
+        "slide:7": {
+          "source_path": [
+            6
+          ],
+          "initial_authoring_subtree_sha256": "caefe60569a6164ff8f5eda266862d3e0fccce2a21f78bcad8f9473013b34597",
+          "representation": "inline"
+        },
+        "slide:8": {
+          "source_path": [
+            7
+          ],
+          "initial_authoring_subtree_sha256": "0234cbb7e8881127215c09f6bd6e1a85a850352a066dd2b58baff201260c1c7a",
+          "representation": "inline"
+        },
+        "slide:9": {
+          "source_path": [
+            8
+          ],
+          "initial_authoring_subtree_sha256": "c7a6bf256d6a40114bfbd47540fed12531e54d840f74994ba9915ad1723c8dd3",
+          "representation": "inline"
+        }
+      }
+    },
+    {
+      "source": "slide_12.svg",
+      "authoring": "slide_12.svg",
+      "source_sha256": "4ab73a37192f1dfa7981089726349e9290a74e4043cc7c29717c64257fce64a3",
+      "initial_authoring_sha256": "9fe4c28f60fa8fbf2692ee63a52528ed553f2348fc8c1d56f0c05d0bde8e40c4",
+      "source_refs": {
+        "slide:10": {
+          "source_path": [
+            9
+          ],
+          "initial_authoring_subtree_sha256": "84a2acffcf45b8f457211c31cb7b230eeac76c6bb471a16d17ca06db69627f96",
+          "representation": "inline"
+        },
+        "slide:11": {
+          "source_path": [
+            10
+          ],
+          "initial_authoring_subtree_sha256": "6cefb7b357f9ed935223d56125e5f9ed23258bed995c7220597dceac7027e035",
+          "representation": "inline"
+        },
+        "slide:12": {
+          "source_path": [
+            11
+          ],
+          "initial_authoring_subtree_sha256": "94dfd47d67213414245a3924b260afb510bcb599bfdb2d96bd88830031c9e25c",
+          "representation": "inline"
+        },
+        "slide:2": {
+          "source_path": [
+            1
+          ],
+          "initial_authoring_subtree_sha256": "e734d106670d37dde625c9a6cb8f50b553456ed8254dabfc88d34aade01a34ae",
+          "representation": "inline"
+        },
+        "slide:3": {
+          "source_path": [
+            2
+          ],
+          "initial_authoring_subtree_sha256": "8098d0e009dbac5bdada55d77ede9b49bba7402602c33392044e695e2cf4cd67",
+          "representation": "inline"
+        },
+        "slide:4": {
+          "source_path": [
+            3
+          ],
+          "initial_authoring_subtree_sha256": "f1f7ff5dc93fdb5914ad76876785290e1c34ade89a1fde9992dc3941cfca1c13",
+          "representation": "inline"
+        },
+        "slide:5": {
+          "source_path": [
+            4
+          ],
+          "initial_authoring_subtree_sha256": "7bca03a5b3342897568790703e98fa38a3f2716668ecd3a4d2a0429ab47e1880",
+          "representation": "inline"
+        },
+        "slide:6": {
+          "source_path": [
+            5
+          ],
+          "initial_authoring_subtree_sha256": "9bc4dae44ba925b344ee2c99bc997e8374dd4c3d0b95a237a548045a150310ac",
+          "representation": "inline"
+        },
+        "slide:7": {
+          "source_path": [
+            6
+          ],
+          "initial_authoring_subtree_sha256": "2f9f62affd116275ae72af2c47d05fb6e22b58bcbbdaddba68fa67160761915e",
+          "representation": "inline"
+        },
+        "slide:8": {
+          "source_path": [
+            7
+          ],
+          "initial_authoring_subtree_sha256": "1db41362e65c9635a78610b10ec100da252ea6675c5060d68bd3a780b80b15ba",
+          "representation": "inline"
+        },
+        "slide:9": {
+          "source_path": [
+            8
+          ],
+          "initial_authoring_subtree_sha256": "b50365d12df35e1dae94a354caeca690d208dac72f2a43445269aa243b51fb95",
+          "representation": "inline"
+        }
+      }
+    },
+    {
+      "source": "slide_13.svg",
+      "authoring": "slide_13.svg",
+      "source_sha256": "388df34bd910d1900ac9261b21908179c340dabd4f950f65602bd184bc1322c8",
+      "initial_authoring_sha256": "e4bf26515adcb684ab66722c1a49af124b5688f4c45799d517055cdd3d51611d",
+      "source_refs": {
+        "slide:10": {
+          "source_path": [
+            8
+          ],
+          "initial_authoring_subtree_sha256": "7b03613ce79fd39ba0dca99e62e92b957d6c156232d9a8ea80cd68448c323886",
+          "representation": "inline"
+        },
+        "slide:11": {
+          "source_path": [
+            9
+          ],
+          "initial_authoring_subtree_sha256": "d08099f8056a1e767cee5e5c7d419c8b65a4b40d654a8925e21270699daf2323",
+          "representation": "inline"
+        },
+        "slide:12": {
+          "source_path": [
+            10
+          ],
+          "initial_authoring_subtree_sha256": "4b1c216f04b016d8b67e93a2ac2c0127777a16aa9807776187cce96038e0b066",
+          "representation": "inline"
+        },
+        "slide:13": {
+          "source_path": [
+            11
+          ],
+          "initial_authoring_subtree_sha256": "fc3fd10565c2935eb04ad8a265265f25479a9ec19a78b7fa3108e37896583f37",
+          "representation": "inline"
+        },
+        "slide:2": {
+          "source_path": [
+            1
+          ],
+          "initial_authoring_subtree_sha256": "b106b2b8942e9ebb3a0989870e56e66c7d635efb7dd0f87e87953b14fc4847a9",
+          "representation": "inline"
+        },
+        "slide:3": {
+          "source_path": [
+            2
+          ],
+          "initial_authoring_subtree_sha256": "9151dc60ada0a1517aca15c88379e728838e832a8b945e7ed772298c1cc28368",
+          "representation": "inline"
+        },
+        "slide:4": {
+          "source_path": [
+            3
+          ],
+          "initial_authoring_subtree_sha256": "bebb3bc6a153c6c93998abb0714b6a7bb2191b6ddcc9a6d1f1b11ec948eb387d",
+          "representation": "inline"
+        },
+        "slide:5": {
+          "source_path": [
+            4
+          ],
+          "initial_authoring_subtree_sha256": "3843c8ede1ea5a4891c9a309d9d1cfce673a4858f191f2ca207533553c9deecd",
+          "representation": "inline"
+        },
+        "slide:6": {
+          "source_path": [
+            5
+          ],
+          "initial_authoring_subtree_sha256": "53dea8f83998733dbb39586076a89fb1d5f15fbb8d395d6678d438612315022d",
+          "representation": "inline"
+        },
+        "slide:8": {
+          "source_path": [
+            6
+          ],
+          "initial_authoring_subtree_sha256": "57dcce3afd2c8ffbcecbe73b6dd116593a3fc88207938ca584560ace2c098e32",
+          "representation": "inline"
+        },
+        "slide:9": {
+          "source_path": [
+            7
+          ],
+          "initial_authoring_subtree_sha256": "80a1157ef40b4321a0fba639fc7fa9fac000f4ea87c0254d7aea251e97807c69",
+          "representation": "inline"
+        }
+      }
+    },
+    {
+      "source": "slide_14.svg",
+      "authoring": "slide_14.svg",
+      "source_sha256": "daa173f12a278653f5c033784c42b1e9154623aee1c94b0ab2cc681040e444d5",
+      "initial_authoring_sha256": "6d2bf0673579ec5d7c878667c8d950c4516e5c3d481275948c4f3230883c0c9a",
+      "source_refs": {
+        "slide:2": {
+          "source_path": [
+            1
+          ],
+          "initial_authoring_subtree_sha256": "11681791ff904cffac6f332af86f56285b212a55476e23cb5c36331f1929adaa",
+          "representation": "inline"
+        },
+        "slide:3": {
+          "source_path": [
+            2
+          ],
+          "initial_authoring_subtree_sha256": "839dfad4a3fc766339b1d23d09232b51a6213d8e9316fab42045e13f4186820f",
+          "representation": "inline"
+        },
+        "slide:4": {
+          "source_path": [
+            3
+          ],
+          "initial_authoring_subtree_sha256": "bb5bf391939b704c2365f9ede7525c36671110e44f18d873fdc0e1f9a02dda4a",
+          "representation": "inline"
+        },
+        "slide:5": {
+          "source_path": [
+            4
+          ],
+          "initial_authoring_subtree_sha256": "1a08388e198e89332fbe4261c07a0016243aa8972fd4fa8b4c8d4ed76ac18b5c",
+          "representation": "inline"
+        },
+        "slide:6": {
+          "source_path": [
+            5
+          ],
+          "initial_authoring_subtree_sha256": "89d3d0eb4b1acb8262f32a01cbe16b4a8b23a3d425c3f553bf2b6ba0b85fac2c",
+          "representation": "inline"
+        }
+      }
+    },
+    {
+      "source": "slide_15.svg",
+      "authoring": "slide_15.svg",
+      "source_sha256": "37a07a3b11a079e2937d266fd28bc6cf166f79b63c278455c293dd21f43da854",
+      "initial_authoring_sha256": "e7d09b2015ff3d102333172a6083d0ff7581d1aed9690eb591d6077df95ab634",
+      "source_refs": {
+        "slide:11": {
+          "source_path": [
+            7
+          ],
+          "initial_authoring_subtree_sha256": "eb57bab2bf6016c30ecb04ef44f952d0cfc053f197aef5d8b4a58469edaff608",
+          "representation": "inline"
+        },
+        "slide:2": {
+          "source_path": [
+            1
+          ],
+          "initial_authoring_subtree_sha256": "c4d230deac02825f2bb949c3970707ae7998070c7db9f4490a24c8067e01f122",
+          "representation": "inline"
+        },
+        "slide:3": {
+          "source_path": [
+            2
+          ],
+          "initial_authoring_subtree_sha256": "bc011ffab0fb8162c7bc0a00f313571d2647b53f76f7aa6c8055630e7d81dc51",
+          "representation": "inline"
+        },
+        "slide:4": {
+          "source_path": [
+            3
+          ],
+          "initial_authoring_subtree_sha256": "8aaabeb6e0d0328a5f807f9508cb37183a7ed420835a7d608f215e8d1393c662",
+          "representation": "inline"
+        },
+        "slide:5": {
+          "source_path": [
+            4
+          ],
+          "initial_authoring_subtree_sha256": "8331ff31e1a6b2bd4460b9a968c708321a332bb8c368a0674fb6f38fd950b4e4",
+          "representation": "inline"
+        },
+        "slide:6": {
+          "source_path": [
+            5
+          ],
+          "initial_authoring_subtree_sha256": "bb75ed2b8b03e6660da8472620664247c97b8054b9f0165abbd5516724976b58",
+          "representation": "inline"
+        },
+        "slide:8": {
+          "source_path": [
+            6
+          ],
+          "initial_authoring_subtree_sha256": "cfb75e79176a4ffab1a621aab1d031083ad7bc6cfcc358aaa6701a5172316a2f",
+          "representation": "inline"
+        }
+      }
+    },
+    {
+      "source": "slide_16.svg",
+      "authoring": "slide_16.svg",
+      "source_sha256": "52a0b1e50d9dd13dde609b6c87f79a36a57158f342996570d96c4b4e3db37078",
+      "initial_authoring_sha256": "edddae02da8cc34887e0d07a94c0b9a1799a0c941307c3f769e8c010ba5b166d",
+      "source_refs": {
+        "slide:2": {
+          "source_path": [
+            1
+          ],
+          "initial_authoring_subtree_sha256": "13f94bb587e593779ec03a2d7ec668f0ebf28016ae347ed8acd1621c39203da1",
+          "representation": "inline"
+        },
+        "slide:3": {
+          "source_path": [
+            2
+          ],
+          "initial_authoring_subtree_sha256": "1a695a167d299bc656b5a7a44a4885243dc666b94bca0ffb19b293074c513bdf",
+          "representation": "inline"
+        },
+        "slide:4": {
+          "source_path": [
+            3
+          ],
+          "initial_authoring_subtree_sha256": "c0cf30b89e3c931e6cc0a58b0468c3f654e33a1ad66235a572488c1a1db69ed4",
+          "representation": "inline"
+        },
+        "slide:5": {
+          "source_path": [
+            4
+          ],
+          "initial_authoring_subtree_sha256": "82ded95a551f394d98dcf22f5fad8c5f63ca907ecff7f6516de848893fad53d6",
+          "representation": "inline"
+        },
+        "slide:6": {
+          "source_path": [
+            5
+          ],
+          "initial_authoring_subtree_sha256": "2830b53e10a44cff56a3b0acf35b51bfb32684c72836cd2e30239db88095dbf6",
+          "representation": "inline"
+        },
+        "slide:7": {
+          "source_path": [
+            6
+          ],
+          "initial_authoring_subtree_sha256": "2e73850f9ab59c8adec769bb7210d2ce26c42f42edb9ddc7d3689ad6e698ebb6",
+          "representation": "inline"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="&quot;宋体&quot;, sans-serif"><image href="../images/image25.jpeg" x="0" y="0" width="1280" height="720" preserveAspectRatio="none" />
+<g id="shape-2" data-pptx-object="picture" data-pptx-frame="415.73 24.16 792.73 103.33" data-pptx-source-ref="slide:2">
+<image data-pptx-object="picture" data-pptx-frame="415.73 24.16 792.73 103.33" href="../images/image15.png" x="415.73" y="24.16" width="792.73" height="103.33" preserveAspectRatio="none" />
+</g>
+<g id="shape-3" data-pptx-object="picture" data-pptx-frame="14.73 136.88 1250.53 631.12" data-pptx-source-ref="slide:3">
+<image data-pptx-object="picture" data-pptx-frame="14.73 136.88 1250.53 631.12" href="../images/image26.png" x="14.73" y="136.88" width="1250.53" height="631.12" preserveAspectRatio="none" />
+</g>
+<g id="shape-4" data-pptx-object="shape" data-pptx-frame="476.28 22.7 560.8 83.7" data-pptx-prst="rect" data-pptx-source-ref="slide:4" data-pptx-semantic-object="shape">
+<path d="M 476.28 22.7 L 1037.09 22.7 L 1037.09 106.4 L 476.28 106.4 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="1027.49" y="88.54897638" text-anchor="end" xml:space="preserve" font-family="&quot;楷体&quot;, MiSans, sans-serif" font-size="53.33" fill="#0D0D0D" font-weight="bold" data-pptx-text-baseline="metrics-v1">项目难点与创新点</text>
+</g>
+<g id="shape-5" data-pptx-object="shape" data-pptx-frame="50.06 147.8 300.2 56.07" data-pptx-prst="rect" data-pptx-source-ref="slide:5" data-pptx-semantic-object="shape">
+<path d="M 50.06 147.8 L 350.27 147.8 L 350.27 203.87 L 50.06 203.87 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="50.06" y="187.3" text-anchor="start" xml:space="preserve" font-size="32" fill="#000000" data-pptx-text-baseline="metrics-v1">多角色业务流程复杂</text>
+</g>
+<g id="shape-6" data-pptx-object="shape" data-pptx-frame="50.06 204.47 524.27 137.73" data-pptx-prst="rect" data-pptx-source-ref="slide:6">
+
+<path d="M 50.06 204.47 L 574.33 204.47 L 574.33 342.2 L 50.06 342.2 Z" fill="none" />
+
+
+<text x="50.06" y="227.13228346" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>难点</tspan><tspan>：教师、学生、管理员权限和任务差异大，</tspan><tspan x="50.06" dy="28.8">业务流程容易割裂。</tspan></text>
+<text x="50.06" y="284.73228346" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>解决</tspan><tspan>：通过 RBAC 权限控制与角色分流工作台，统</tspan><tspan x="50.06" dy="28.8">一管理教师端、学生端和管理员端。</tspan></text>
+<text x="50.06" y="342.33228346" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>创新</tspan><tspan>：在同一平台内连接资料、图谱、作业、对</tspan><tspan x="50.06" dy="28.8">话和学习诊断，而不是分别做孤立工具。</tspan></text>
+</g>
+<g id="shape-7" data-pptx-object="shape" data-pptx-frame="50.06 424.41 370.19 56.07" data-pptx-prst="rect" data-pptx-source-ref="slide:7" data-pptx-semantic-object="shape">
+<path d="M 50.06 424.41 L 420.25 424.41 L 420.25 480.47 L 50.06 480.47 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="50.06" y="463.90524934" text-anchor="start" xml:space="preserve" font-size="32" fill="#000000" data-pptx-text-baseline="metrics-v1">课程资料解析与图谱生成</text>
+</g>
+<g id="shape-8" data-pptx-object="shape" data-pptx-frame="50.06 480.47 524.27 205.98" data-pptx-prst="rect" data-pptx-source-ref="slide:8">
+
+<path d="M 50.06 480.47 L 574.33 480.47 L 574.33 686.46 L 50.06 686.46 Z" fill="none" />
+
+
+<text x="50.06" y="503.13858268" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>难点</tspan><tspan>：教材 PDF、扫描版资料和多文件内容格式</tspan><tspan x="50.06" dy="28.8">不统一，直接处理容易失败或内容丢失。</tspan></text>
+<text x="50.06" y="560.73858268" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>解决</tspan><tspan>：采用分块上传、多层 PDF 解析、OCR 回退</tspan><tspan x="50.06" dy="28.8">和多文件融合策略，将资料转为可检索片段和知</tspan><tspan x="50.06" dy="28.8">识图谱。</tspan></text>
+<text x="50.06" y="647.13858268" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>创新</tspan><tspan>：实现从“教材文件”到“可交互知识图谱”的</tspan><tspan x="50.06" dy="28.8">自动化转换。</tspan></text>
+</g>
+<g id="shape-9" data-pptx-object="shape" data-pptx-frame="684.27 147.7 451.33 56.07" data-pptx-prst="rect" data-pptx-source-ref="slide:9" data-pptx-semantic-object="shape">
+<path d="M 684.27 147.7 L 1135.6 147.7 L 1135.6 203.76 L 684.27 203.76 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="684.27" y="187.19795276" text-anchor="start" xml:space="preserve" font-size="32" fill="#000000" data-pptx-text-baseline="metrics-v1">AI 回答贴合教学场景</text>
+</g>
+<g id="shape-10" data-pptx-object="shape" data-pptx-frame="684.2 203.58 524.27 175.67" data-pptx-prst="rect" data-pptx-source-ref="slide:10">
+
+<path d="M 684.2 203.58 L 1208.47 203.58 L 1208.47 379.25 L 684.2 379.25 Z" fill="none" />
+
+
+<text x="684.2" y="226.2464042" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>难点</tspan><tspan>：普通大模型回答容易泛化，缺少课程资料</tspan><tspan x="684.2" dy="28.8">、图谱节点和班级作业上下文。</tspan></text>
+<text x="684.2" y="283.8464042" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>解决</tspan><tspan>：后端统一入口 /api/ai/chat，按教师/学</tspan><tspan x="684.2" dy="28.8">生角色组织资料、图谱、作业和学习画像上下文</tspan><tspan x="684.2" dy="28.8">，对接 Dify 工作流。</tspan></text>
+<text x="684.2" y="370.2464042" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>创新</tspan><tspan>：将 AI 从通用聊天转为场景化教学智能体。</tspan></text>
+</g>
+<g id="shape-11" data-pptx-object="shape" data-pptx-frame="684.2 424.41 275.73 56.07" data-pptx-prst="rect" data-pptx-source-ref="slide:11" data-pptx-semantic-object="shape">
+<path d="M 684.2 424.41 L 959.93 424.41 L 959.93 480.47 L 684.2 480.47 Z" fill="none" data-pptx-part="geometry" />
+
+
+<text x="684.2" y="463.90514436" text-anchor="start" xml:space="preserve" font-size="32" fill="#000000" data-pptx-text-baseline="metrics-v1">工程化与安全保障</text>
+</g>
+<g id="shape-12" data-pptx-object="shape" data-pptx-frame="684.27 480.47 524.27 205.98" data-pptx-prst="rect" data-pptx-source-ref="slide:12">
+
+<path d="M 684.27 480.47 L 1208.53 480.47 L 1208.53 686.46 L 684.27 686.46 Z" fill="none" />
+
+
+<text x="684.27" y="503.13858268" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>难点</tspan><tspan>：原型系统也需要保证登录安全、权限隔离</tspan><tspan x="684.27" dy="28.8">、任务持久化和可恢复。</tspan></text>
+<text x="684.27" y="560.73858268" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>解决</tspan><tspan>：实现 HttpOnly Cookie、scrypt 密码哈希</tspan><tspan x="684.27" dy="28.8">、RBAC、审计日志、健康检查、Docker 部署和备</tspan><tspan x="684.27" dy="28.8">份脚本。</tspan></text>
+<text x="684.27" y="647.13858268" text-anchor="start" xml:space="preserve" font-size="24" fill="#000000" font-weight="bold" data-pptx-text-baseline="metrics-v1"><tspan>创新</tspan><tspan>：不仅完成演示页面，还补齐小范围内测所</tspan><tspan x="684.27" dy="28.8">需的基础工程保障。</tspan></text>
+</g></svg>
